@@ -47,6 +47,46 @@ def hashes(config):
         print(f"{digest}  {source} | {file_format} | {size}")
 
 
+def write(config, folder):
+    folder.mkdir(parents=True, exist_ok=True)
+    for number, (source, file_format, points) in enumerate(CASES):
+        text = bake(config, source, DISPLAY, VIEW, file_format, points)
+        (folder / f"case-{number}.txt").write_bytes(text.encode("utf-8"))
+
+
+def numbers(path):
+    """Every decimal number in the table part of a file, in order."""
+    import re
+
+    text = path.read_text(encoding="utf-8")
+    start = text.find("<Array")
+    if start >= 0:
+        start = text.find(">", start)
+        end = text.find("</Array", start)
+    else:
+        start = text.find("\n", text.find("LUT_3D_SIZE"))
+        end = len(text)
+    return [float(token) for token in re.findall(r"[-+0-9.eE]+", text[start + 1 : end])]
+
+
+def compare(folder):
+    """Print the largest difference of each platform's files from the reference's."""
+    reference = folder / "probe-ubuntu-24.04"
+    for other in sorted(path for path in folder.iterdir() if path != reference):
+        for case in sorted(reference.glob("case-*.txt")):
+            expected = numbers(case)
+            actual = numbers(other / case.name)
+            if len(expected) != len(actual):
+                print(f"{other.name} {case.name}: {len(actual)} numbers, expected {len(expected)}")
+                continue
+            differences = [abs(a - b) for a, b in zip(actual, expected)]
+            changed = sum(1 for difference in differences if difference > 0)
+            print(
+                f"{other.name} {case.name}: largest difference {max(differences):.7f}, "
+                f"{changed} of {len(differences)} numbers differ"
+            )
+
+
 def size(config, folder):
     folder.mkdir(parents=True, exist_ok=True)
     started = time.time()
@@ -67,6 +107,10 @@ def main(arguments):
     config = ocio.Config.CreateFromBuiltinConfig(CONFIG)
     if arguments[:1] == ["hashes"]:
         hashes(config)
+    elif arguments[:1] == ["write"] and len(arguments) == 2:
+        write(config, Path(arguments[1]))
+    elif arguments[:1] == ["compare"] and len(arguments) == 2:
+        compare(Path(arguments[1]))
     elif arguments[:1] == ["size"] and len(arguments) == 2:
         size(config, Path(arguments[1]))
     else:
