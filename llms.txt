@@ -1,11 +1,10 @@
 # luts-from-aces
 
-> LUT files baked from the official OpenColorIO Studio config for ACES, and the code that makes
-> them. In development: no LUT files yet. Not an official ACES or Academy product.
+> LUT files baked from the official OpenColorIO Studio config for ACES, and the code that makes them. Each file is a baked approximation of an ACES transform. Not an official ACES or Academy product.
 
 ## Documents
 
-- [README](README.md): what the repository is and its status
+- [README](README.md): what the repository is and how to rebuild the files
 - [Building and checking the files](docs/BUILDING.md): the build workflow, build.py and verify.py
 - [Accuracy](docs/ACCURACY.md): how each file's error is measured and what was measured
 - [Platforms](docs/PLATFORMS.md): the reference platform and how far others differ
@@ -14,3 +13,57 @@
 - [Notice](NOTICE): the works the files are baked from
 - [Contributing](CONTRIBUTING.md): how to report a problem
 - [Changelog](CHANGELOG.md)
+
+## Finding a LUT file
+
+- [index.json](index.json): every file with its official color space, display and view names, size, SHA-256 and measured error
+- [index.md](index.md): the same lists as tables
+- [SHA256SUMS](SHA256SUMS): the checksum of every LUT file
+
+A file's path is `aces-2.1/<input>/<input>_to_<display>_<view>_<size>.<extension>`.
+Each input and output pair comes as: `_33.cube`, `_65.cube`, `_65.clf`.
+
+## Inputs
+
+- [apple-log](aces-2.1/apple-log/README.md): Apple Log; all its files are listed in [aces-2.1/apple-log/index.json](aces-2.1/apple-log/index.json)
+- [apple-log-2](aces-2.1/apple-log-2/README.md): Apple Log 2; all its files are listed in [aces-2.1/apple-log-2/index.json](aces-2.1/apple-log-2/index.json)
+- [arri-logc3-ei800](aces-2.1/arri-logc3-ei800/README.md): ARRI LogC3 (EI800); all its files are listed in [aces-2.1/arri-logc3-ei800/index.json](aces-2.1/arri-logc3-ei800/index.json)
+- [arri-logc4](aces-2.1/arri-logc4/README.md): ARRI LogC4; all its files are listed in [aces-2.1/arri-logc4/index.json](aces-2.1/arri-logc4/index.json)
+- [bmdfilm-widegamut-gen5](aces-2.1/bmdfilm-widegamut-gen5/README.md): BMDFilm WideGamut Gen5; all its files are listed in [aces-2.1/bmdfilm-widegamut-gen5/index.json](aces-2.1/bmdfilm-widegamut-gen5/index.json)
+- [davinci-intermediate-widegamut](aces-2.1/davinci-intermediate-widegamut/README.md): DaVinci Intermediate WideGamut; all its files are listed in [aces-2.1/davinci-intermediate-widegamut/index.json](aces-2.1/davinci-intermediate-widegamut/index.json)
+- [canonlog2-cinemagamut-d55](aces-2.1/canonlog2-cinemagamut-d55/README.md): CanonLog2 CinemaGamut D55; all its files are listed in [aces-2.1/canonlog2-cinemagamut-d55/index.json](aces-2.1/canonlog2-cinemagamut-d55/index.json)
+- [canonlog3-cinemagamut-d55](aces-2.1/canonlog3-cinemagamut-d55/README.md): CanonLog3 CinemaGamut D55; all its files are listed in [aces-2.1/canonlog3-cinemagamut-d55/index.json](aces-2.1/canonlog3-cinemagamut-d55/index.json)
+- [dlog-dgamut](aces-2.1/dlog-dgamut/README.md): D-Log D-Gamut; all its files are listed in [aces-2.1/dlog-dgamut/index.json](aces-2.1/dlog-dgamut/index.json)
+- [vlog-vgamut](aces-2.1/vlog-vgamut/README.md): V-Log V-Gamut; all its files are listed in [aces-2.1/vlog-vgamut/index.json](aces-2.1/vlog-vgamut/index.json)
+- [log3g10-redwidegamutrgb](aces-2.1/log3g10-redwidegamutrgb/README.md): Log3G10 REDWideGamutRGB; all its files are listed in [aces-2.1/log3g10-redwidegamutrgb/index.json](aces-2.1/log3g10-redwidegamutrgb/index.json)
+- [slog3-sgamut3](aces-2.1/slog3-sgamut3/README.md): S-Log3 S-Gamut3; all its files are listed in [aces-2.1/slog3-sgamut3/index.json](aces-2.1/slog3-sgamut3/index.json)
+- [slog3-sgamut3cine](aces-2.1/slog3-sgamut3cine/README.md): S-Log3 S-Gamut3.Cine; all its files are listed in [aces-2.1/slog3-sgamut3cine/index.json](aces-2.1/slog3-sgamut3cine/index.json)
+- [slog3-venice-sgamut3](aces-2.1/slog3-venice-sgamut3/README.md): S-Log3 Venice S-Gamut3; all its files are listed in [aces-2.1/slog3-venice-sgamut3/index.json](aces-2.1/slog3-venice-sgamut3/index.json)
+- [slog3-venice-sgamut3cine](aces-2.1/slog3-venice-sgamut3cine/README.md): S-Log3 Venice S-Gamut3.Cine; all its files are listed in [aces-2.1/slog3-venice-sgamut3cine/index.json](aces-2.1/slog3-venice-sgamut3cine/index.json)
+
+## Outputs
+
+- `srgb_aces2-sdr-100nit-rec709`: display "sRGB - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `display-p3_aces2-sdr-100nit-p3d65`: display "Display P3 - Display", view "ACES 2.0 - SDR 100 nits (P3 D65)"
+- `display-p3-hdr_aces2-hdr-1000nit-p3d65`: display "Display P3 HDR - Display", view "ACES 2.0 - HDR 1000 nits (P3 D65)"
+- `display-p3-hdr_aces2-sdr-100nit-rec709`: display "Display P3 HDR - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `g22-rec709_aces2-sdr-100nit-rec709`: display "Gamma 2.2 Rec.709 - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `g26-p3d65_aces2-sdr-100nit-p3d65`: display "Gamma 2.6 P3-D65 - Display", view "ACES 2.0 - SDR 100 nits (P3 D65)"
+- `g26-p3d65_aces2-sdr-100nit-rec709`: display "Gamma 2.6 P3-D65 - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `rec709_aces2-sdr-100nit-rec709`: display "Rec.1886 Rec.709 - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `rec2100-hlg_aces2-hdr-1000nit-p3d65`: display "Rec.2100-HLG - Display", view "ACES 2.0 - HDR 1000 nits (P3 D65)"
+- `rec2100-pq_aces2-hdr-1000nit-p3d65`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 1000 nits (P3 D65)"
+- `rec2100-pq_aces2-hdr-1000nit-rec2020`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 1000 nits (Rec.2020)"
+- `rec2100-pq_aces2-hdr-2000nit-p3d65`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 2000 nits (P3 D65)"
+- `rec2100-pq_aces2-hdr-2000nit-rec2020`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 2000 nits (Rec.2020)"
+- `rec2100-pq_aces2-hdr-4000nit-p3d65`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 4000 nits (P3 D65)"
+- `rec2100-pq_aces2-hdr-4000nit-rec2020`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 4000 nits (Rec.2020)"
+- `rec2100-pq_aces2-hdr-500nit-p3d65`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 500 nits (P3 D65)"
+- `rec2100-pq_aces2-hdr-500nit-rec2020`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 500 nits (Rec.2020)"
+- `rec2100-pq_aces2-sdr-100nit-rec709`: display "Rec.2100-PQ - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `st2084-p3d65_aces2-hdr-1000nit-p3d65`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - HDR 1000 nits (P3 D65)"
+- `st2084-p3d65_aces2-hdr-2000nit-p3d65`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - HDR 2000 nits (P3 D65)"
+- `st2084-p3d65_aces2-hdr-4000nit-p3d65`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - HDR 4000 nits (P3 D65)"
+- `st2084-p3d65_aces2-hdr-500nit-p3d65`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - HDR 500 nits (P3 D65)"
+- `st2084-p3d65_aces2-hdr-108nit-p3d65`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - HDR 108 nits (P3 D65)"
+- `st2084-p3d65_aces2-sdr-100nit-rec709`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
