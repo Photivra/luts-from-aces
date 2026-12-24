@@ -251,9 +251,10 @@ view_name = "aces2-sdr-100nit-rec709"
 display = "ST2084-P3-D65 - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
-# Held outputs: display and view pairs of the config that build.py does not bake for now.
-# These two views have no tone mapping, and a cube follows them far less closely in the
-# shadows (docs/ACCURACY.md). Rename a block to [[outputs]] to bake it.
+# Held outputs: display and view pairs of the config that build.py does not bake (the
+# maintainer's decision of 2026-12-24). These two views have no tone mapping, and a cube
+# follows them far less closely in the shadows (docs/ACCURACY.md). Rename a block to
+# [[outputs]] to bake it.
 [[held_outputs]]
 display_name = "srgb"
 view_name = "untonemapped"
