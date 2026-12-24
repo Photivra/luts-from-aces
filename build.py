@@ -326,9 +326,6 @@ def header_lines(plan: Plan, source: Input, output: Output) -> list[str]:
 
     The last line says what the file is: a baked table, or, for a direct
     output, the transform's own steps.
-
-    The library's version is not among them: a release that changes no
-    table must not change the file. The indexes name the version.
     """
     return [
         f"Input: {source.colorspace}",
@@ -336,6 +333,7 @@ def header_lines(plan: Plan, source: Input, output: Output) -> list[str]:
         f"View: {output.view}",
         f"Config: {plan.config}",
         f"OpenColorIO: {ocio.__version__}",
+        f"Library: luts-from-aces {plan.version}",
         DISCLAIMER.format(kind=DIRECT_KIND if output.direct else BAKED_KIND),
     ]
 
