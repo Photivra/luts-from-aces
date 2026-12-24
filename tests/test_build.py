@@ -7,6 +7,7 @@ the calls to OpenColorIO work and that OpenColorIO reads the files back.
 
 import hashlib
 import json
+import tomllib
 from pathlib import Path
 
 import numpy
@@ -154,7 +155,15 @@ def test_the_repository_plan_is_valid_and_complete():
         for view in config.getViews(display)
         if view != "Raw"
     ]
-    assert [(output.display, output.view) for output in plan.outputs] == pairs
+    baked = [(output.display, output.view) for output in plan.outputs]
+    held = [(item["display"], item["view"]) for item in held_outputs()]
+    assert sorted(baked + held) == sorted(pairs)
+    assert [pair for pair in pairs if pair in baked] == baked
+
+
+def held_outputs() -> list[dict]:
+    """The outputs luts.toml lists but does not bake."""
+    return tomllib.loads((build.ROOT / "luts.toml").read_text(encoding="utf-8"))["held_outputs"]
 
 
 # --- names and headers ---------------------------------------------------------
@@ -433,10 +442,8 @@ def test_a_cube_is_three_dimensional_even_without_channel_crosstalk():
     # which a reader that expects LUT_3D_SIZE refuses; "iridas_cube" does not.
     plan = build.parse_plan((build.ROOT / "luts.toml").read_text(encoding="utf-8"))
     config = build.load_config(plan)
-    output = next(
-        output
-        for output in plan.outputs
-        if (output.display_name, output.view_name) == ("rec2100-pq", "untonemapped")
+    output = build.Output(
+        "rec2100-pq", "untonemapped", "Rec.2100-PQ - Display", "Un-tone-mapped", "not-tone-mapped"
     )
     text = build.bake(config, plan, plan.inputs[0], output, build.Variant("cube", 5))
     assert plan.inputs[0].colorspace == "Apple Log"
