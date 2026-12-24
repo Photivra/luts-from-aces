@@ -9,8 +9,8 @@ The **build** workflow (`.github/workflows/build.yml`) is started by hand and ha
 
 - **verify** bakes every file again, one job per input, and compares it with the committed file
   byte for byte. It then checks every committed file against the indexes.
-- **regenerate** bakes every file and pushes the files to the branch the workflow was started
-  on, one commit per input folder, then the indexes. It refuses to run on `main`: start it on a
+- **regenerate** bakes every file, one job per input, then one job pushes the files to the branch
+  the workflow was started on, one commit per input folder in turn, then the indexes. It refuses to run on `main`: start it on a
   work branch and open a pull request.
 
 Each job checks out only its own input folder, because the whole set is about 13 GB.
