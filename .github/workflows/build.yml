@@ -63,7 +63,7 @@ jobs:
       INPUT: ${{ matrix.input }}
       FOLDER: ${{ needs.inputs.outputs.folder }}
     steps:
-      # Only this input's folder is checked out: the whole set is about 13 GB.
+      # Only this input's folder is checked out: the whole set is about 7 GB.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           sparse-checkout: ${{ needs.inputs.outputs.folder }}/${{ matrix.input }}

@@ -25,29 +25,28 @@ than tetrahedral, and how any particular application reads the file.
 
 ## What was measured
 
-All 1,890 files, on Linux x86-64 with OpenColorIO 2.6.0, on 2026-12-24. Errors in 10-bit code
-values.
+On Linux x86-64 with OpenColorIO 2.6.0, on 2026-12-24. Errors in 10-bit code values.
 
 | Views | Size | Files | Largest mean | Largest 99th percentile | Largest single error |
 | --- | --- | --- | --- | --- | --- |
 | ACES 2.0 (tone-mapped) | 33 | 360 | 2.51 | 16.00 | 281.70 |
 | ACES 2.0 (tone-mapped) | 65 | 720 | 1.06 | 7.14 | 198.72 |
-| Un-tone-mapped, Video (colorimetric) | 33 | 270 | 29.04 | 96.89 | 522.43 |
-| Un-tone-mapped, Video (colorimetric) | 65 | 540 | 17.82 | 75.67 | 400.05 |
+| Un-tone-mapped, Video (colorimetric): not in the repository | 33 | 270 | 29.04 | 96.89 | 522.43 |
+| Un-tone-mapped, Video (colorimetric): not in the repository | 65 | 540 | 17.82 | 75.67 | 400.05 |
 
 The 65-point rows count the `.cube` and the CLF file of each pair; the two agree to within 0.001.
 
-- **ACES 2.0 views.** The typical file is within about 1 code value at 33 points and 0.4 at 65
-  points (over all files of every view, the median of the mean errors is 1.16 and 0.38). A few test colors per
-  file are far off: the largest single errors sit at the edges of the cube.
-- **Un-tone-mapped and Video (colorimetric) views.** These are much less exact, mostly in the
-  shadows: without tone mapping the output rises steeply near black, and a camera log format
-  packs the shadows into few points of the cube. CanonLog3 CinemaGamut D55 is the worst input
-  (mean 17.82 at 65 points); the others are between 2.25 (Apple Log) and 7.02 (ARRI LogC4) at
-  65 points. Check the file's own numbers before using one of these.
+- **ACES 2.0 views.** These are the files in the repository. No file's mean error is over 2.51
+  code values at 33 points or 1.06 at 65 points. A few test colors per file are far off: the
+  largest single errors sit at the edges of the cube.
+- **Un-tone-mapped and Video (colorimetric) views.** These were baked and measured once and are
+  held out of the repository (`[[held_outputs]]` in `luts.toml`). They are much less exact,
+  mostly in the shadows. CanonLog3 CinemaGamut D55 is the worst input (mean 17.82 at 65
+  points); the others are between 2.25 (Apple Log) and 7.02 (ARRI LogC4) at 65 points. The
+  cause was not established. One untuned test of a 1D shaper in front of the cube did not
+  lower the error.
 
 ## Table kinds
 
-Every `.cube` file holds a 3D table (`LUT_3D_SIZE`). Two outputs of Apple Log, the Rec.2100-PQ
-display's Un-tone-mapped and Video (colorimetric) views, work on each channel alone, and for
-those OpenColorIO writes the CLF file as a 1D table.
+Every `.cube` file holds a 3D table (`LUT_3D_SIZE`), and so does every CLF file in the
+repository.

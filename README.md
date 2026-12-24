@@ -3,7 +3,7 @@
 Ready-made LUT files baked from the official OpenColorIO (OCIO) Studio config for ACES, for
 people who want a LUT file without setting up OCIO, together with the code that makes them.
 
-**Status: in development.** The LUT files are being added. The plan is in
+**Status: in development.** No version has been released yet. The plan is in
 [Photivra/apps#484](https://github.com/Photivra/apps/issues/484).
 
 **Not an official ACES product.** This is not an official ACES, Academy of Motion Picture Arts
@@ -12,16 +12,21 @@ the source of the color transforms.
 
 ## What it holds
 
-- Every camera log input in the config (15) to every display and view in the config (42).
+- Every camera log input in the config (15) to every ACES 2.0 view of every display in the
+  config (24 display and view pairs).
 - Each as a `.cube` file at 33 points, a `.cube` file at 65 points, and a CLF file at 65 points:
-  1,890 files, in `aces-2.1/<input>/`.
+  1,080 files, in `aces-2.1/<input>/`.
 - An index of every file with its official color space, display and view names, its checksum and
-  its measured error against the live transform: `index.md` to read, `index.json` for programs.
-- `SHA256SUMS`, the checksum of every file.
+  its measured error against the live transform: [`index.md`](index.md) to read,
+  [`index.json`](index.json) for programs.
+- [`SHA256SUMS`](SHA256SUMS), the checksum of every file.
 
 A baked LUT is an approximation of the transform it comes from. The index says how close each
-file is, and [docs/ACCURACY.md](docs/ACCURACY.md) how that is measured. The Un-tone-mapped and
-Video (colorimetric) views are much less exact than the ACES 2.0 views.
+file is, and [docs/ACCURACY.md](docs/ACCURACY.md) how that is measured.
+
+The config's two views without tone mapping, Un-tone-mapped and Video (colorimetric), are not
+baked for now: a cube follows them much less closely in the shadows
+([docs/ACCURACY.md](docs/ACCURACY.md)).
 
 ## How the files are made
 

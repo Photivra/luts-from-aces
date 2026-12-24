@@ -8,6 +8,7 @@
 - [Building and checking the files](docs/BUILDING.md): the build workflow, build.py and verify.py
 - [Accuracy](docs/ACCURACY.md): how each file's error is measured and what was measured
 - [Platforms](docs/PLATFORMS.md): the reference platform and how far others differ
+- [Releasing](docs/RELEASING.md): versions, the release workflow, using a file in an app
 - [Agent rules](AGENTS.md): the rules every change follows
 - [Third-party material](THIRD_PARTY.md): versions, licences and sources
 - [Notice](NOTICE): the works the files are baked from

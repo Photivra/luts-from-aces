@@ -1,0 +1,64 @@
+name: release
+
+# Started by the maintainer, on main, for a version that luts.toml and CHANGELOG.md already
+# name. It checks every committed file, makes one ZIP per input folder, then creates the tag
+# vX.Y.Z and the GitHub release. An agent never starts this workflow (AGENTS.md, rule 8).
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "The version to release, as 1.0.0. It must be luts.toml's version."
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    env:
+      VERSION: ${{ inputs.version }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Refuse any branch but the default branch
+        if: github.ref_name != github.event.repository.default_branch
+        run: |
+          echo "::error::Start the release on the default branch."
+          exit 1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.13"
+      - run: python -m pip install --require-hashes -r requirements.txt
+      - name: The version is ready and not yet released
+        run: |
+          python tools/release_notes.py "$VERSION" > "$RUNNER_TEMP/notes.md"
+          if gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v$VERSION" > /dev/null 2>&1; then
+            echo "::error::The tag v$VERSION already exists."
+            exit 1
+          fi
+      - name: Every committed file matches the indexes
+        run: python verify.py
+      - name: One ZIP per input folder
+        run: |
+          folder=$(python build.py --folder)
+          mkdir "$RUNNER_TEMP/assets"
+          # A fixed file time and order, so the same commit gives the same ZIP.
+          find "$folder" -exec touch -d "2000-01-01T00:00:00Z" {} +
+          for input in $(python -c 'import json, sys; print(" ".join(json.load(sys.stdin)))' < <(python build.py --list-inputs)); do
+            (cd "$folder" && find "$input" -type f | LC_ALL=C sort | TZ=UTC zip -q -X -@ "$RUNNER_TEMP/assets/luts-from-aces-$VERSION-$input.zip")
+          done
+          cp SHA256SUMS index.json LICENSE NOTICE "$RUNNER_TEMP/assets/"
+          ls -l "$RUNNER_TEMP/assets"
+      - name: Create the tag and the release
+        run: |
+          gh release create "v$VERSION" --target "$GITHUB_SHA" --title "$VERSION" \
+            --notes-file "$RUNNER_TEMP/notes.md" "$RUNNER_TEMP"/assets/*
