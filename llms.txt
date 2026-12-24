@@ -23,6 +23,7 @@
 
 A file's path is `aces-2.1/<input>/<input>_to_<display>_<view>_<size>.<extension>`.
 Each input and output pair comes as: `_33.cube`, `_65.cube`, `_65.clf`.
+An output marked direct comes as one file, `aces-2.1/<input>/<input>_to_<display>_<view>.clf`: a CLF that holds the transform's own steps instead of a baked cube.
 
 ## Inputs
 
@@ -45,13 +46,25 @@ Each input and output pair comes as: `_33.cube`, `_65.cube`, `_65.clf`.
 ## Outputs
 
 - `srgb_aces2-sdr-100nit-rec709`: display "sRGB - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `srgb_untonemapped`: display "sRGB - Display", view "Un-tone-mapped"
+- `srgb_video-colorimetric`: display "sRGB - Display", view "Video (colorimetric)"
 - `display-p3_aces2-sdr-100nit-p3d65`: display "Display P3 - Display", view "ACES 2.0 - SDR 100 nits (P3 D65)"
+- `display-p3_untonemapped`: display "Display P3 - Display", view "Un-tone-mapped"
+- `display-p3_video-colorimetric`: display "Display P3 - Display", view "Video (colorimetric)"
 - `display-p3-hdr_aces2-hdr-1000nit-p3d65`: display "Display P3 HDR - Display", view "ACES 2.0 - HDR 1000 nits (P3 D65)"
 - `display-p3-hdr_aces2-sdr-100nit-rec709`: display "Display P3 HDR - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `display-p3-hdr_untonemapped`: display "Display P3 HDR - Display", view "Un-tone-mapped"
+- `display-p3-hdr_video-colorimetric`: display "Display P3 HDR - Display", view "Video (colorimetric)"
 - `g22-rec709_aces2-sdr-100nit-rec709`: display "Gamma 2.2 Rec.709 - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `g22-rec709_untonemapped`: display "Gamma 2.2 Rec.709 - Display", view "Un-tone-mapped"
+- `g22-rec709_video-colorimetric`: display "Gamma 2.2 Rec.709 - Display", view "Video (colorimetric)"
 - `g26-p3d65_aces2-sdr-100nit-p3d65`: display "Gamma 2.6 P3-D65 - Display", view "ACES 2.0 - SDR 100 nits (P3 D65)"
 - `g26-p3d65_aces2-sdr-100nit-rec709`: display "Gamma 2.6 P3-D65 - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `g26-p3d65_untonemapped`: display "Gamma 2.6 P3-D65 - Display", view "Un-tone-mapped"
+- `g26-p3d65_video-colorimetric`: display "Gamma 2.6 P3-D65 - Display", view "Video (colorimetric)"
 - `rec709_aces2-sdr-100nit-rec709`: display "Rec.1886 Rec.709 - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `rec709_untonemapped`: display "Rec.1886 Rec.709 - Display", view "Un-tone-mapped"
+- `rec709_video-colorimetric`: display "Rec.1886 Rec.709 - Display", view "Video (colorimetric)"
 - `rec2100-hlg_aces2-hdr-1000nit-p3d65`: display "Rec.2100-HLG - Display", view "ACES 2.0 - HDR 1000 nits (P3 D65)"
 - `rec2100-pq_aces2-hdr-1000nit-p3d65`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 1000 nits (P3 D65)"
 - `rec2100-pq_aces2-hdr-1000nit-rec2020`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 1000 nits (Rec.2020)"
@@ -62,9 +75,13 @@ Each input and output pair comes as: `_33.cube`, `_65.cube`, `_65.clf`.
 - `rec2100-pq_aces2-hdr-500nit-p3d65`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 500 nits (P3 D65)"
 - `rec2100-pq_aces2-hdr-500nit-rec2020`: display "Rec.2100-PQ - Display", view "ACES 2.0 - HDR 500 nits (Rec.2020)"
 - `rec2100-pq_aces2-sdr-100nit-rec709`: display "Rec.2100-PQ - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `rec2100-pq_untonemapped`: display "Rec.2100-PQ - Display", view "Un-tone-mapped"
+- `rec2100-pq_video-colorimetric`: display "Rec.2100-PQ - Display", view "Video (colorimetric)"
 - `st2084-p3d65_aces2-hdr-1000nit-p3d65`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - HDR 1000 nits (P3 D65)"
 - `st2084-p3d65_aces2-hdr-2000nit-p3d65`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - HDR 2000 nits (P3 D65)"
 - `st2084-p3d65_aces2-hdr-4000nit-p3d65`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - HDR 4000 nits (P3 D65)"
 - `st2084-p3d65_aces2-hdr-500nit-p3d65`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - HDR 500 nits (P3 D65)"
 - `st2084-p3d65_aces2-hdr-108nit-p3d65`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - HDR 108 nits (P3 D65)"
 - `st2084-p3d65_aces2-sdr-100nit-rec709`: display "ST2084-P3-D65 - Display", view "ACES 2.0 - SDR 100 nits (Rec.709)"
+- `st2084-p3d65_untonemapped`: display "ST2084-P3-D65 - Display", view "Un-tone-mapped"
+- `st2084-p3d65_video-colorimetric`: display "ST2084-P3-D65 - Display", view "Video (colorimetric)"
