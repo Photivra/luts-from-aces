@@ -1,0 +1,444 @@
+"""Tests of build.py.
+
+Most are unit tests of pure functions. The ones that take the ``built`` fixture
+run the real OpenColorIO baker on 5-point cubes: only a real bake can show that
+the calls to OpenColorIO work and that OpenColorIO reads the files back.
+"""
+
+import hashlib
+import json
+from pathlib import Path
+
+import numpy
+import pytest
+import PyOpenColorIO as ocio
+
+import build
+
+PLAN_TEXT = """
+version = "9.8.7"
+config = "studio-config-v5.0.0_aces-v2.1_ocio-v2.6"
+folder = "aces-2.1"
+
+[[variants]]
+format = "cube"
+size = 5
+
+[[variants]]
+format = "clf"
+size = 5
+
+[sampling]
+count = 400
+seed = 3
+stops_under = 4.0
+stops_over = 2.0
+
+[limits.tone-mapped]
+5 = 400.0
+
+[limits.loose]
+5 = 500.0
+
+[[inputs]]
+name = "apple-log"
+colorspace = "Apple Log"
+
+[[inputs]]
+name = "arri-logc4"
+colorspace = "ARRI LogC4"
+
+[[outputs]]
+display_name = "rec709"
+view_name = "aces2-sdr-100nit-rec709"
+display = "Rec.1886 Rec.709 - Display"
+view = "ACES 2.0 - SDR 100 nits (Rec.709)"
+
+[[outputs]]
+display_name = "srgb"
+view_name = "untonemapped"
+display = "sRGB - Display"
+view = "Un-tone-mapped"
+limits = "loose"
+"""
+
+
+@pytest.fixture(scope="module")
+def plan():
+    return build.parse_plan(PLAN_TEXT)
+
+
+@pytest.fixture(scope="module")
+def config(plan):
+    return build.load_config(plan)
+
+
+@pytest.fixture(scope="module")
+def built(tmp_path_factory):
+    """A full build of the small plan, shared by the tests that only read it."""
+    root = tmp_path_factory.mktemp("built")
+    (root / "luts.toml").write_text(PLAN_TEXT, encoding="utf-8")
+    assert build.main([], root=root) == 0
+    return root
+
+
+def changed(old: str, new: str) -> str:
+    assert old in PLAN_TEXT
+    return PLAN_TEXT.replace(old, new)
+
+
+# --- luts.toml ---------------------------------------------------------------
+
+
+def test_parse_plan_reads_everything(plan):
+    assert plan.version == "9.8.7"
+    assert plan.config == "studio-config-v5.0.0_aces-v2.1_ocio-v2.6"
+    assert plan.folder == "aces-2.1"
+    assert plan.inputs == (
+        build.Input("apple-log", "Apple Log"),
+        build.Input("arri-logc4", "ARRI LogC4"),
+    )
+    assert plan.outputs[1] == build.Output(
+        "srgb", "untonemapped", "sRGB - Display", "Un-tone-mapped", "loose"
+    )
+    assert plan.variants == (build.Variant("cube", 5), build.Variant("clf", 5))
+    assert plan.sampling == build.Sampling(400, 3, 4.0, 2.0)
+    assert plan.outputs[0].limits == "tone-mapped"
+    assert plan.mean_limits == {"tone-mapped": {5: 400.0}, "loose": {5: 500.0}}
+
+
+@pytest.mark.parametrize(
+    ("old", "new", "message"),
+    [
+        ('version = "9.8.7"\n', "", "missing key 'version'"),
+        ('name = "apple-log"', 'name = "Apple_Log"', "input name 'Apple_Log' is not a short name"),
+        ('name = "apple-log"', "name = 3", "input name 3 is not a short name"),
+        ('display_name = "srgb"', 'display_name = "../x"', "display name '../x' is not a short name"),
+        ('view_name = "untonemapped"', 'view_name = ""', "view name '' is not a short name"),
+        ('folder = "aces-2.1"', 'folder = "../aces"', "folder '../aces' is not a folder name"),
+        ('folder = "aces-2.1"', "folder = 2", "folder 2 is not a folder name"),
+        ('name = "arri-logc4"', 'name = "apple-log"', "input name 'apple-log' appears twice"),
+        (
+            'display_name = "srgb"\nview_name = "untonemapped"',
+            'display_name = "rec709"\nview_name = "aces2-sdr-100nit-rec709"',
+            "output 'rec709_aces2-sdr-100nit-rec709' appears twice",
+        ),
+        ('format = "clf"', 'format = "cube"', "variant 'cube 5' appears twice"),
+        ('format = "clf"', 'format = "spi1d"', "unknown format 'spi1d'"),
+        ('format = "clf"\nsize = 5', 'format = "clf"\nsize = 1', "size 1 is not a whole number from 2"),
+        ('format = "clf"\nsize = 5', 'format = "clf"\nsize = 2.5', "size 2.5 is not a whole number from 2"),
+        ('format = "clf"\nsize = 5', 'format = "clf"\nsize = 7', "no tone-mapped mean error limit for size 7"),
+        ('limits = "loose"', 'limits = "none"', "no group of limits named 'none'"),
+        ("[sampling]", "[sampling", "luts.toml: "),
+    ],
+)
+def test_parse_plan_refuses(old, new, message):
+    with pytest.raises(build.BuildError, match="luts.toml: ") as raised:
+        build.parse_plan(changed(old, new))
+    assert message in str(raised.value)
+
+
+def test_the_repository_plan_is_valid_and_complete():
+    plan = build.parse_plan((build.ROOT / "luts.toml").read_text(encoding="utf-8"))
+    config = build.load_config(plan)
+    build.check_plan_against_config(plan, config)
+    logs = [
+        space.getName()
+        for space in config.getColorSpaces()
+        if space.getEncoding() == "log" and space.getFamily().startswith("Input")
+    ]
+    assert [source.colorspace for source in plan.inputs] == logs
+    pairs = [
+        (display, view)
+        for display in config.getDisplays()
+        for view in config.getViews(display)
+        if view != "Raw"
+    ]
+    assert [(output.display, output.view) for output in plan.outputs] == pairs
+
+
+# --- names and headers ---------------------------------------------------------
+
+
+def test_file_name(plan):
+    assert (
+        build.file_name(plan.inputs[0], plan.outputs[0], plan.variants[0])
+        == "apple-log_to_rec709_aces2-sdr-100nit-rec709_5.cube"
+    )
+    assert (
+        build.file_name(plan.inputs[1], plan.outputs[1], plan.variants[1])
+        == "arri-logc4_to_srgb_untonemapped_5.clf"
+    )
+
+
+def test_cube_header_is_exact(plan):
+    assert build.cube_header(plan, plan.inputs[0], plan.outputs[0]) == (
+        'TITLE "Apple Log to Rec.1886 Rec.709 - Display, ACES 2.0 - SDR 100 nits (Rec.709)"\n'
+        "# Input: Apple Log\n"
+        "# Display: Rec.1886 Rec.709 - Display\n"
+        "# View: ACES 2.0 - SDR 100 nits (Rec.709)\n"
+        "# Config: studio-config-v5.0.0_aces-v2.1_ocio-v2.6\n"
+        f"# OpenColorIO: {ocio.__version__}\n"
+        "# Library: luts-from-aces 9.8.7\n"
+        "# Not an official ACES or Academy product. A baked approximation. "
+        "Licence and notices: https://github.com/Photivra/luts-from-aces\n"
+    )
+
+
+@pytest.mark.parametrize(
+    ("colorspace", "message"),
+    [
+        ('Apple "Log"', "title holds a double quote"),
+        ("Apple Lög", "not printable ASCII"),
+        ("Apple\tLog", "not printable ASCII"),
+        ("A" * 260, "over 250 bytes"),
+    ],
+)
+def test_cube_header_refuses(plan, colorspace, message):
+    with pytest.raises(build.BuildError, match=message):
+        build.cube_header(plan, build.Input("x", colorspace), plan.outputs[0])
+
+
+# --- the config ------------------------------------------------------------------
+
+
+def test_load_config_refuses_an_unknown_config(plan):
+    other = build.parse_plan(changed("studio-config-v5.0.0_aces-v2.1_ocio-v2.6", "no-such-config"))
+    with pytest.raises(build.BuildError, match="has no built-in config 'no-such-config'"):
+        build.load_config(other)
+
+
+@pytest.mark.parametrize(
+    ("old", "new", "message"),
+    [
+        ('"Apple Log"', '"Apple Log 9"', "config has no color space 'Apple Log 9'"),
+        ('"sRGB - Display"', '"sRGB"', "config has no display 'sRGB'"),
+        ('"Un-tone-mapped"', '"Untone"', "config has no view 'Untone' on display 'sRGB - Display'"),
+    ],
+)
+def test_check_plan_against_config_refuses(config, old, new, message):
+    with pytest.raises(build.BuildError, match=message):
+        build.check_plan_against_config(build.parse_plan(changed(old, new)), config)
+
+
+# --- measuring -------------------------------------------------------------------
+
+
+def test_sample_colors_are_repeatable_and_in_range(plan, config):
+    first = build.sample_colors(config, plan, plan.inputs[0])
+    second = build.sample_colors(config, plan, plan.inputs[0])
+    assert first.shape == (400, 3)
+    assert first.dtype == numpy.float32
+    assert numpy.array_equal(first, second)
+    assert first.min() >= 0.0 and first.max() <= 1.0
+    assert not numpy.array_equal(first, build.sample_colors(config, plan, plan.inputs[1]))
+
+
+def test_error_statistics():
+    expected = numpy.zeros((100, 3), dtype=numpy.float32)
+    measured = expected.copy()
+    measured[0, 0] = 1.0
+    statistics = build.error_statistics(measured, expected)
+    assert statistics == {"mean": 3.41, "p99": 0.0, "max": 1023.0}
+
+
+def test_a_baked_file_reads_back_close_to_the_live_transform(plan, config, built):
+    source, output = plan.inputs[0], plan.outputs[0]
+    samples = build.sample_colors(config, plan, source)
+    expected = build.reference(config, source, output, samples)
+    for variant in plan.variants:
+        path = built / "aces-2.1" / source.name / build.file_name(source, output, variant)
+        statistics = build.error_statistics(build.through_file(path, samples), expected)
+        # A 5-point cube is coarse, but it must be this transform and not another.
+        assert 0.0 < statistics["mean"] < 100.0
+    other = built / "aces-2.1" / "arri-logc4" / "arri-logc4_to_srgb_untonemapped_5.cube"
+    assert build.error_statistics(build.through_file(other, samples), expected)["mean"] > 100.0
+
+
+# --- the files -------------------------------------------------------------------
+
+
+def test_cube_file_has_the_header_then_the_table(plan, built):
+    path = built / "aces-2.1/apple-log/apple-log_to_rec709_aces2-sdr-100nit-rec709_5.cube"
+    data = path.read_bytes()
+    assert b"\r" not in data
+    text = data.decode("ascii")
+    header = build.cube_header(plan, plan.inputs[0], plan.outputs[0])
+    assert text.startswith(header + "LUT_3D_SIZE 5\n")
+    assert len(text[len(header) :].splitlines()) == 1 + 5**3
+
+
+def test_clf_file_carries_the_same_facts(plan, built):
+    text = (built / "aces-2.1/apple-log/apple-log_to_srgb_untonemapped_5.clf").read_text("utf-8")
+    assert "<Description>Apple Log to sRGB - Display, Un-tone-mapped</Description>" in text
+    for line in build.header_lines(plan, plan.inputs[0], plan.outputs[1]):
+        assert f"<Description>{line}</Description>" in text
+    assert "<LUT3D" in text
+
+
+def test_folder_index_lists_every_file_with_its_checksum(built):
+    index = json.loads((built / "aces-2.1/apple-log/index.json").read_text("utf-8"))
+    assert index["library"] == "9.8.7"
+    assert index["config"] == "studio-config-v5.0.0_aces-v2.1_ocio-v2.6"
+    assert index["opencolorio"] == ocio.__version__
+    assert index["input"] == {"name": "apple-log", "colorspace": "Apple Log"}
+    paths = [entry["path"] for entry in index["files"]]
+    assert paths == sorted(paths) and len(paths) == 4
+    first = index["files"][0]
+    data = (built / first["path"]).read_bytes()
+    assert first == {
+        "path": "aces-2.1/apple-log/apple-log_to_rec709_aces2-sdr-100nit-rec709_5.clf",
+        "format": "clf",
+        "size": 5,
+        "input": "Apple Log",
+        "display": "Rec.1886 Rec.709 - Display",
+        "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+        "bytes": len(data),
+        "sha256": hashlib.sha256(data).hexdigest(),
+        "error": first["error"],
+    }
+    assert set(first["error"]) == {"mean", "p99", "max"}
+
+
+def test_folder_readme_has_a_row_per_file(built):
+    text = (built / "aces-2.1/apple-log/README.md").read_text("utf-8")
+    assert text.startswith("# Apple Log\n")
+    assert "do not edit" in text and "approximation" in text
+    rows = [line for line in text.splitlines() if line.startswith("| [")]
+    assert len(rows) == 4
+    assert rows[0].startswith(
+        "| [apple-log_to_rec709_aces2-sdr-100nit-rec709_5.clf]"
+        "(apple-log_to_rec709_aces2-sdr-100nit-rec709_5.clf) | Rec.1886 Rec.709 - Display | "
+        "ACES 2.0 - SDR 100 nits (Rec.709) | clf | 5 | "
+    )
+
+
+def test_error_cell():
+    assert build.error_cell({"mean": 1.0, "p99": 2.345, "max": 10.0}) == "1.00 / 2.35 / 10.00"
+
+
+def test_root_index_joins_the_folders(built):
+    index = json.loads((built / "index.json").read_text("utf-8"))
+    assert index["inputs"] == [
+        {"name": "apple-log", "colorspace": "Apple Log"},
+        {"name": "arri-logc4", "colorspace": "ARRI LogC4"},
+    ]
+    assert len(index["files"]) == 8
+    assert index["error_unit"].startswith("10-bit code values")
+
+
+def test_checksums_match_the_files(built):
+    lines = (built / "SHA256SUMS").read_text("utf-8").splitlines()
+    assert len(lines) == 8
+    assert lines == sorted(lines, key=lambda line: line.split("  ", 1)[1])
+    for line in lines:
+        digest, path = line.split("  ", 1)
+        assert hashlib.sha256((built / path).read_bytes()).hexdigest() == digest
+
+
+def test_index_markdown(built):
+    text = (built / "index.md").read_text("utf-8")
+    assert "8 files, baked from the OpenColorIO config" in text
+    assert "`aces-2.1/<input>/<input>_to_<display>_<view>_<size>.<extension>`" in text
+    assert "Each input and output pair comes as: `_5.cube`, `_5.clf`." in text
+    assert "| [`apple-log`](aces-2.1/apple-log/README.md) | Apple Log | 4 |" in text
+    assert "| `srgb` | `untonemapped` | sRGB - Display | Un-tone-mapped |" in text
+
+
+def test_llms_text_links_exist(built):
+    text = (built / "llms.txt").read_text("utf-8")
+    assert "- [arri-logc4](aces-2.1/arri-logc4/README.md): ARRI LogC4; " in text
+    assert '- `srgb_untonemapped`: display "sRGB - Display", view "Un-tone-mapped"' in text
+    for target in ("index.json", "index.md", "SHA256SUMS", "aces-2.1/apple-log/index.json"):
+        assert f"]({target})" in text
+        assert (built / target).is_file()
+
+
+def test_a_rebuild_gives_the_same_bytes(built, tmp_path):
+    (tmp_path / "luts.toml").write_text(PLAN_TEXT, encoding="utf-8")
+    assert build.main([], root=tmp_path) == 0
+    for name in ("SHA256SUMS", "index.json", "index.md", "llms.txt"):
+        assert (tmp_path / name).read_bytes() == (built / name).read_bytes()
+
+
+# --- the command line --------------------------------------------------------------
+
+
+def write_plan(root: Path, text: str = PLAN_TEXT) -> Path:
+    (root / "luts.toml").write_text(text, encoding="utf-8")
+    return root
+
+
+def test_main_builds_one_input_without_the_root_indexes(tmp_path, capsys):
+    assert build.main(["--input", "arri-logc4"], root=write_plan(tmp_path)) == 0
+    assert capsys.readouterr().out == "aces-2.1/arri-logc4: 4 files\n"
+    assert (tmp_path / "aces-2.1/arri-logc4/index.json").is_file()
+    assert not (tmp_path / "aces-2.1/apple-log").exists()
+    assert not (tmp_path / "index.json").exists()
+
+
+def test_main_index_only_needs_the_folder_indexes(built, tmp_path, capsys):
+    write_plan(tmp_path)
+    for name in ("apple-log", "arri-logc4"):
+        (tmp_path / "aces-2.1" / name).mkdir(parents=True)
+        (tmp_path / "aces-2.1" / name / "index.json").write_bytes(
+            (built / "aces-2.1" / name / "index.json").read_bytes()
+        )
+    assert build.main(["--index"], root=tmp_path) == 0
+    assert capsys.readouterr().out == "indexes written\n"
+    assert (tmp_path / "SHA256SUMS").read_bytes() == (built / "SHA256SUMS").read_bytes()
+
+
+def test_main_index_refuses_a_missing_folder_index(tmp_path, capsys):
+    assert build.main(["--index"], root=write_plan(tmp_path)) == 1
+    assert "aces-2.1/apple-log/index.json is missing; build that input" in capsys.readouterr().err
+
+
+def test_main_index_refuses_a_folder_built_from_other_versions(built, tmp_path, capsys):
+    write_plan(tmp_path, changed('version = "9.8.7"', 'version = "9.8.8"'))
+    for name in ("apple-log", "arri-logc4"):
+        (tmp_path / "aces-2.1" / name).mkdir(parents=True)
+        (tmp_path / "aces-2.1" / name / "index.json").write_bytes(
+            (built / "aces-2.1" / name / "index.json").read_bytes()
+        )
+    assert build.main(["--index"], root=tmp_path) == 1
+    assert "was made from other versions; rebuild that input" in capsys.readouterr().err
+
+
+def test_main_lists_inputs(tmp_path, capsys):
+    assert build.main(["--list-inputs"], root=write_plan(tmp_path)) == 0
+    assert capsys.readouterr().out == '["apple-log", "arri-logc4"]\n'
+
+
+def test_main_prints_the_folder(tmp_path, capsys):
+    assert build.main(["--folder"], root=write_plan(tmp_path)) == 0
+    assert capsys.readouterr().out == "aces-2.1\n"
+
+
+def test_main_refuses_an_unknown_input(tmp_path, capsys):
+    assert build.main(["--input", "nope"], root=write_plan(tmp_path)) == 1
+    assert capsys.readouterr().err == "build.py: luts.toml has no input named 'nope'\n"
+
+
+def test_main_fails_when_a_file_is_over_its_limit(tmp_path, capsys):
+    write_plan(tmp_path, changed("5 = 500.0", "5 = 0.001"))
+    assert build.main(["--input", "apple-log"], root=tmp_path) == 1
+    error = capsys.readouterr().err
+    assert "mean error" in error and "is over the loose limit 0.001 for size 5" in error
+
+
+def test_a_cube_is_three_dimensional_even_without_channel_crosstalk():
+    # Apple Log and Rec.2100 share primaries, so this transform works on each
+    # channel alone. OpenColorIO's "resolve_cube" writer then writes a 1D table,
+    # which a reader that expects LUT_3D_SIZE refuses; "iridas_cube" does not.
+    plan = build.parse_plan((build.ROOT / "luts.toml").read_text(encoding="utf-8"))
+    config = build.load_config(plan)
+    output = next(
+        output
+        for output in plan.outputs
+        if (output.display_name, output.view_name) == ("rec2100-pq", "untonemapped")
+    )
+    text = build.bake(config, plan, plan.inputs[0], output, build.Variant("cube", 5))
+    assert plan.inputs[0].colorspace == "Apple Log"
+    assert "LUT_3D_SIZE 5\n" in text
+    assert "LUT_1D_SIZE" not in text

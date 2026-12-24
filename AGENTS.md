@@ -45,6 +45,8 @@ tests and those that never ran; a failing test is fixed, never rerun unchanged.
 python -m pip install --require-hashes -r requirements-dev.txt   # also installs requirements.txt's pins
 python -m pytest                 # unit tests with the 100% coverage gate
 python tools/check_repo.py       # repository checks
+python build.py --input apple-log   # bake one input folder (docs/BUILDING.md)
+python verify.py                 # the committed files against the indexes
 ```
 
 ## Pull requests
