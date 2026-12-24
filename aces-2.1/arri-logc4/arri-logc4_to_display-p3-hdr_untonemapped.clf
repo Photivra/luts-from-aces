@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProcessList compCLFversion="3" xmlns="http://www.smpte-ra.org/ns/2136-1/2024" id="urn:uuid:3d3aaeb6-c73c-b32d-acd8-6f2c84568ada">
+    <Description>ARRI LogC4 to Display P3 HDR - Display, Un-tone-mapped</Description>
+    <Description>Input: ARRI LogC4</Description>
+    <Description>Display: Display P3 HDR - Display</Description>
+    <Description>View: Un-tone-mapped</Description>
+    <Description>Config: studio-config-v5.0.0_aces-v2.1_ocio-v2.6</Description>
+    <Description>OpenColorIO: 2.6.0</Description>
+    <Description>Library: luts-from-aces 1.0.0</Description>
+    <Description>Not an official ACES or Academy product. A baked approximation. Licence and notices: https://github.com/Photivra/luts-from-aces</Description>
+    <Log inBitDepth="32f" outBitDepth="32f" style="cameraLogToLin">
+        <LogParams base="2" linSideSlope="2231.82630906769" linSideOffset="64" logSideSlope="0.0647954196341293" logSideOffset="-0.295908392682586" linSideBreak="-0.0180569961199113" />
+    </Log>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+  0.750957362824734   0.144422786709757   0.104619850465509
+0.000821837079380207       1.007397584885 -0.00821942196438358
+-0.000499952143533471 -0.000854177231436971      1.00135412937497
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+  0.938279849277255 -0.0044514458123614  0.0166275235867762
+  0.337368890787837   0.729521566690265 -0.0668904574781023
+0.00117395084968588 -0.00371070640205256     1.09159450631225
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+   2.49349691194143  -0.931383617919124  -0.402710784450717
+ -0.829488969561575    1.76266406031835  0.0236246858419436
+ 0.0358458302437845 -0.0761723892680418   0.956884524007688
+        </Array>
+    </Matrix>
+    <Exponent inBitDepth="32f" outBitDepth="32f" style="monCurveMirrorRev">
+        <ExponentParams exponent="2.4" offset="0.055" />
+    </Exponent>
+</ProcessList>

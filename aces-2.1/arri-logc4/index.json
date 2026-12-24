@@ -98,6 +98,36 @@
       }
     },
     {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_display-p3-hdr_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Display P3 HDR - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2067,
+      "sha256": "f1df54d4837d70240f42fb28b9a4a19e38263766aefad8d5179528207e3cd38d",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_display-p3-hdr_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Display P3 HDR - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2364,
+      "sha256": "71ff2556ecb4499d4c2651b54442470fdebe6758e0488a14c6aea3a68716e3cf",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
       "path": "aces-2.1/arri-logc4/arri-logc4_to_display-p3_aces2-sdr-100nit-p3d65_33.cube",
       "format": "cube",
       "size": 33,
@@ -143,6 +173,36 @@
       }
     },
     {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_display-p3_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Display P3 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2059,
+      "sha256": "542e3ce47a14ff09d48837effc2e7e63af04ce7e0aa77b6bb4026490855c9f5a",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_display-p3_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Display P3 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2356,
+      "sha256": "ef01a54730d82fd69cd2f395b4dea626ba6311033bba0499dd074f9e78cb4aed",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
       "path": "aces-2.1/arri-logc4/arri-logc4_to_g22-rec709_aces2-sdr-100nit-rec709_33.cube",
       "format": "cube",
       "size": 33,
@@ -185,6 +245,36 @@
         "mean": 0.657,
         "p99": 4.522,
         "max": 61.164
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_g22-rec709_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2055,
+      "sha256": "a0bf3c94532450124ca6e8eaa743acb07d17ba228828132dacd6db2829004f22",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_g22-rec709_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2352,
+      "sha256": "d4879ea5b75a45f2112dffa73e7d44c460422b12166c814f853a51d3373dd97e",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
       }
     },
     {
@@ -275,6 +365,36 @@
         "mean": 0.787,
         "p99": 4.924,
         "max": 109.444
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_g26-p3d65_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2053,
+      "sha256": "86278c0a70e1dc026cfaffed3e0a74017af1083323098376e35c7c582f46313f",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_g26-p3d65_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2350,
+      "sha256": "1c200910724bdf3409ecf6106ac823af303f19362ef54121a799420f998eee42",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
       }
     },
     {
@@ -379,7 +499,7 @@
       "error": {
         "mean": 1.049,
         "p99": 5.841,
-        "max": 99.086
+        "max": 99.087
       }
     },
     {
@@ -728,6 +848,36 @@
       }
     },
     {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_rec2100-pq_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Rec.2100-PQ - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 952332,
+      "sha256": "0daa75757d7a34072d3d85e5c3edf454a036ff2e6fe05f9eb2b3cb0aa0fb329f",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_rec2100-pq_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Rec.2100-PQ - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 952629,
+      "sha256": "99ce1bdc8b55ece4bfa727b7cce3396e3b83ac0b7ea400d92a8ce0b6ee93d22a",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
       "path": "aces-2.1/arri-logc4/arri-logc4_to_rec709_aces2-sdr-100nit-rec709_33.cube",
       "format": "cube",
       "size": 33,
@@ -773,6 +923,36 @@
       }
     },
     {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_rec709_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2053,
+      "sha256": "3ca31845f49f494669f3036e86b4ede5a26619c176467cdaf51c8cb42191e147",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_rec709_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2350,
+      "sha256": "c6ca5a881ca01bc656c415fb4695d031194b045738d916bbb794ec7c24ae82d3",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
       "path": "aces-2.1/arri-logc4/arri-logc4_to_srgb_aces2-sdr-100nit-rec709_33.cube",
       "format": "cube",
       "size": 33,
@@ -815,6 +995,36 @@
         "mean": 0.671,
         "p99": 4.614,
         "max": 52.877
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_srgb_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "sRGB - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2047,
+      "sha256": "6398195f858f2f2091b536eb8e7668b272071dbfd36e3e1a21b80ecaac347713",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_srgb_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "sRGB - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2344,
+      "sha256": "6dacfb64ea8034385603d295c915f84701a03dc3f0400d5d17b55971a9ae7552",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
       }
     },
     {
@@ -1085,6 +1295,36 @@
         "mean": 0.75,
         "p99": 4.737,
         "max": 103.359
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_st2084-p3d65_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 952336,
+      "sha256": "53bc629345db937b67a0ad051d05ff1e25fe8d7e044d80740a323c3e8b340a96",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_st2084-p3d65_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 952633,
+      "sha256": "9d6fb8b78566662175fca4c9ea57ecc08966af2d2a71bb512fd4d87561100830",
+      "error": {
+        "mean": 0.0,
+        "p99": 0.0,
+        "max": 0.0
       }
     }
   ]
