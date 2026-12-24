@@ -1,0 +1,378 @@
+# What build.py bakes. Every name on the right-hand side of `colorspace`, `display` and
+# `view` is the official name in the OpenColorIO config. The short names are written by hand,
+# never derived, so an upstream rename cannot silently rename a file.
+
+# This library's version (semantic versioning; see CHANGELOG.md).
+version = "1.0.0"
+
+# The built-in OpenColorIO config, by its full name. Never "latest".
+config = "studio-config-v5.0.0_aces-v2.1_ocio-v2.6"
+
+# The folder that holds one folder per input.
+folder = "aces-2.1"
+
+# The files made for each input and output pair.
+[[variants]]
+format = "cube"
+size = 33
+
+[[variants]]
+format = "cube"
+size = 65
+
+[[variants]]
+format = "clf"
+size = 65
+
+# How each file's error is measured: random linear Rec.709 colors around middle grey,
+# with a fixed seed so a rebuild measures the same colors.
+[sampling]
+count = 200000
+seed = 1
+stops_under = 7.0
+stops_over = 5.0
+
+# A regression guard, not a quality promise: the build fails when a file's mean error,
+# in 10-bit code values, is over the limit for its size. The limits sit just above the
+# largest value measured on 2026-12-24: 2.51 and 1.06 for the ACES 2.0 views, and 29.04
+# and 17.82 for the two views without tone mapping, which a cube follows far less
+# closely in the shadows (docs/ACCURACY.md).
+[limits.tone-mapped]
+33 = 3.0
+65 = 1.5
+
+[limits.not-tone-mapped]
+33 = 32.0
+65 = 20.0
+
+# The camera log formats: every color space the config marks as a camera log encoding.
+[[inputs]]
+name = "apple-log"
+colorspace = "Apple Log"
+
+[[inputs]]
+name = "apple-log-2"
+colorspace = "Apple Log 2"
+
+[[inputs]]
+name = "arri-logc3-ei800"
+colorspace = "ARRI LogC3 (EI800)"
+
+[[inputs]]
+name = "arri-logc4"
+colorspace = "ARRI LogC4"
+
+[[inputs]]
+name = "bmdfilm-widegamut-gen5"
+colorspace = "BMDFilm WideGamut Gen5"
+
+[[inputs]]
+name = "davinci-intermediate-widegamut"
+colorspace = "DaVinci Intermediate WideGamut"
+
+[[inputs]]
+name = "canonlog2-cinemagamut-d55"
+colorspace = "CanonLog2 CinemaGamut D55"
+
+[[inputs]]
+name = "canonlog3-cinemagamut-d55"
+colorspace = "CanonLog3 CinemaGamut D55"
+
+[[inputs]]
+name = "dlog-dgamut"
+colorspace = "D-Log D-Gamut"
+
+[[inputs]]
+name = "vlog-vgamut"
+colorspace = "V-Log V-Gamut"
+
+[[inputs]]
+name = "log3g10-redwidegamutrgb"
+colorspace = "Log3G10 REDWideGamutRGB"
+
+[[inputs]]
+name = "slog3-sgamut3"
+colorspace = "S-Log3 S-Gamut3"
+
+[[inputs]]
+name = "slog3-sgamut3cine"
+colorspace = "S-Log3 S-Gamut3.Cine"
+
+[[inputs]]
+name = "slog3-venice-sgamut3"
+colorspace = "S-Log3 Venice S-Gamut3"
+
+[[inputs]]
+name = "slog3-venice-sgamut3cine"
+colorspace = "S-Log3 Venice S-Gamut3.Cine"
+
+# The outputs: every display and view pair in the config except "Raw".
+[[outputs]]
+display_name = "srgb"
+view_name = "aces2-sdr-100nit-rec709"
+display = "sRGB - Display"
+view = "ACES 2.0 - SDR 100 nits (Rec.709)"
+
+[[outputs]]
+display_name = "srgb"
+view_name = "untonemapped"
+display = "sRGB - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "srgb"
+view_name = "video-colorimetric"
+display = "sRGB - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "display-p3"
+view_name = "aces2-sdr-100nit-p3d65"
+display = "Display P3 - Display"
+view = "ACES 2.0 - SDR 100 nits (P3 D65)"
+
+[[outputs]]
+display_name = "display-p3"
+view_name = "untonemapped"
+display = "Display P3 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "display-p3"
+view_name = "video-colorimetric"
+display = "Display P3 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "display-p3-hdr"
+view_name = "aces2-hdr-1000nit-p3d65"
+display = "Display P3 HDR - Display"
+view = "ACES 2.0 - HDR 1000 nits (P3 D65)"
+
+[[outputs]]
+display_name = "display-p3-hdr"
+view_name = "aces2-sdr-100nit-rec709"
+display = "Display P3 HDR - Display"
+view = "ACES 2.0 - SDR 100 nits (Rec.709)"
+
+[[outputs]]
+display_name = "display-p3-hdr"
+view_name = "untonemapped"
+display = "Display P3 HDR - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "display-p3-hdr"
+view_name = "video-colorimetric"
+display = "Display P3 HDR - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "g22-rec709"
+view_name = "aces2-sdr-100nit-rec709"
+display = "Gamma 2.2 Rec.709 - Display"
+view = "ACES 2.0 - SDR 100 nits (Rec.709)"
+
+[[outputs]]
+display_name = "g22-rec709"
+view_name = "untonemapped"
+display = "Gamma 2.2 Rec.709 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "g22-rec709"
+view_name = "video-colorimetric"
+display = "Gamma 2.2 Rec.709 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "g26-p3d65"
+view_name = "aces2-sdr-100nit-p3d65"
+display = "Gamma 2.6 P3-D65 - Display"
+view = "ACES 2.0 - SDR 100 nits (P3 D65)"
+
+[[outputs]]
+display_name = "g26-p3d65"
+view_name = "aces2-sdr-100nit-rec709"
+display = "Gamma 2.6 P3-D65 - Display"
+view = "ACES 2.0 - SDR 100 nits (Rec.709)"
+
+[[outputs]]
+display_name = "g26-p3d65"
+view_name = "untonemapped"
+display = "Gamma 2.6 P3-D65 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "g26-p3d65"
+view_name = "video-colorimetric"
+display = "Gamma 2.6 P3-D65 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "rec709"
+view_name = "aces2-sdr-100nit-rec709"
+display = "Rec.1886 Rec.709 - Display"
+view = "ACES 2.0 - SDR 100 nits (Rec.709)"
+
+[[outputs]]
+display_name = "rec709"
+view_name = "untonemapped"
+display = "Rec.1886 Rec.709 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "rec709"
+view_name = "video-colorimetric"
+display = "Rec.1886 Rec.709 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "rec2100-hlg"
+view_name = "aces2-hdr-1000nit-p3d65"
+display = "Rec.2100-HLG - Display"
+view = "ACES 2.0 - HDR 1000 nits (P3 D65)"
+
+[[outputs]]
+display_name = "rec2100-hlg"
+view_name = "untonemapped"
+display = "Rec.2100-HLG - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "rec2100-hlg"
+view_name = "video-colorimetric"
+display = "Rec.2100-HLG - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "aces2-hdr-1000nit-p3d65"
+display = "Rec.2100-PQ - Display"
+view = "ACES 2.0 - HDR 1000 nits (P3 D65)"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "aces2-hdr-1000nit-rec2020"
+display = "Rec.2100-PQ - Display"
+view = "ACES 2.0 - HDR 1000 nits (Rec.2020)"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "aces2-hdr-2000nit-p3d65"
+display = "Rec.2100-PQ - Display"
+view = "ACES 2.0 - HDR 2000 nits (P3 D65)"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "aces2-hdr-2000nit-rec2020"
+display = "Rec.2100-PQ - Display"
+view = "ACES 2.0 - HDR 2000 nits (Rec.2020)"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "aces2-hdr-4000nit-p3d65"
+display = "Rec.2100-PQ - Display"
+view = "ACES 2.0 - HDR 4000 nits (P3 D65)"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "aces2-hdr-4000nit-rec2020"
+display = "Rec.2100-PQ - Display"
+view = "ACES 2.0 - HDR 4000 nits (Rec.2020)"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "aces2-hdr-500nit-p3d65"
+display = "Rec.2100-PQ - Display"
+view = "ACES 2.0 - HDR 500 nits (P3 D65)"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "aces2-hdr-500nit-rec2020"
+display = "Rec.2100-PQ - Display"
+view = "ACES 2.0 - HDR 500 nits (Rec.2020)"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "aces2-sdr-100nit-rec709"
+display = "Rec.2100-PQ - Display"
+view = "ACES 2.0 - SDR 100 nits (Rec.709)"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "untonemapped"
+display = "Rec.2100-PQ - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "video-colorimetric"
+display = "Rec.2100-PQ - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "st2084-p3d65"
+view_name = "aces2-hdr-1000nit-p3d65"
+display = "ST2084-P3-D65 - Display"
+view = "ACES 2.0 - HDR 1000 nits (P3 D65)"
+
+[[outputs]]
+display_name = "st2084-p3d65"
+view_name = "aces2-hdr-2000nit-p3d65"
+display = "ST2084-P3-D65 - Display"
+view = "ACES 2.0 - HDR 2000 nits (P3 D65)"
+
+[[outputs]]
+display_name = "st2084-p3d65"
+view_name = "aces2-hdr-4000nit-p3d65"
+display = "ST2084-P3-D65 - Display"
+view = "ACES 2.0 - HDR 4000 nits (P3 D65)"
+
+[[outputs]]
+display_name = "st2084-p3d65"
+view_name = "aces2-hdr-500nit-p3d65"
+display = "ST2084-P3-D65 - Display"
+view = "ACES 2.0 - HDR 500 nits (P3 D65)"
+
+[[outputs]]
+display_name = "st2084-p3d65"
+view_name = "aces2-hdr-108nit-p3d65"
+display = "ST2084-P3-D65 - Display"
+view = "ACES 2.0 - HDR 108 nits (P3 D65)"
+
+[[outputs]]
+display_name = "st2084-p3d65"
+view_name = "aces2-sdr-100nit-rec709"
+display = "ST2084-P3-D65 - Display"
+view = "ACES 2.0 - SDR 100 nits (Rec.709)"
+
+[[outputs]]
+display_name = "st2084-p3d65"
+view_name = "untonemapped"
+display = "ST2084-P3-D65 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[outputs]]
+display_name = "st2084-p3d65"
+view_name = "video-colorimetric"
+display = "ST2084-P3-D65 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"

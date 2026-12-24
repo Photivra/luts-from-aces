@@ -1,0 +1,721 @@
+"""Bake the LUT files of this repository from the OpenColorIO config for ACES.
+
+This script is the only thing that makes a LUT file. The GitHub workflows and a
+person at home run it the same way::
+
+    python build.py                    # every input, then the indexes
+    python build.py --input apple-log  # one input folder
+    python build.py --index            # only the indexes, from the folders' own
+
+What it does for each input folder (one camera log format):
+
+1. bakes every output in ``luts.toml`` in every variant (format and size) with
+   OpenColorIO's ``Baker``;
+2. adds a header that names the official color space, display and view, the
+   config and the OpenColorIO version (OpenColorIO writes none);
+3. measures the file against OpenColorIO's live transform;
+4. writes the files and the folder's own ``index.json`` and ``README.md``.
+
+``--index`` then joins the folders' ``index.json`` files into the root
+``index.json``, ``index.md``, ``llms.txt`` and ``SHA256SUMS``. It reads no LUT
+file, so it runs on a checkout that holds only the small files.
+
+Nothing written here holds a date, a machine name or a path, so a rebuild from
+the same pinned inputs gives the same bytes.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import sys
+import tomllib
+from dataclasses import dataclass
+from pathlib import Path
+
+import numpy
+import PyOpenColorIO as ocio
+
+#: The repository's root folder.
+ROOT = Path(__file__).resolve().parent
+
+#: A short name: lowercase letters, digits and hyphens. Underscores separate the
+#: parts of a file name, so a short name never holds one.
+SHORT_NAME = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+
+#: A folder name: a short name that may also hold dots, as ``aces-2.1``.
+FOLDER_NAME = re.compile(r"[a-z0-9]+([.-][a-z0-9]+)*")
+
+#: The longest line a ``.cube`` file may hold, without its newline, in bytes
+#: (Adobe Cube LUT Specification 1.0, section 5.3).
+CUBE_LINE_LIMIT = 250
+
+#: The formats a variant may name, with OpenColorIO's baker name and the file
+#: extension of each.
+FORMATS = {
+    "cube": ("iridas_cube", "cube"),
+    "clf": ("Academy/ASC Common LUT Format", "clf"),
+}
+
+#: The color space the test colors are made in before they are encoded as the
+#: input's log format.
+SAMPLE_SPACE = "Linear Rec.709 (sRGB)"
+
+#: The disclaimer every file carries.
+DISCLAIMER = (
+    "Not an official ACES or Academy product. A baked approximation. "
+    "Licence and notices: https://github.com/Photivra/luts-from-aces"
+)
+
+
+class BuildError(Exception):
+    """A problem in ``luts.toml`` or in a bake, with a message for a person."""
+
+
+@dataclass(frozen=True)
+class Input:
+    """One camera log format.
+
+    :param name: the short name used in folder and file names.
+    :param colorspace: the official color space name in the config.
+    """
+
+    name: str
+    colorspace: str
+
+
+@dataclass(frozen=True)
+class Output:
+    """One display and view pair.
+
+    :param display_name: the display's short name.
+    :param view_name: the view's short name.
+    :param display: the official display name in the config.
+    :param view: the official view name in the config.
+    :param limits: the name of the group of mean error limits that applies.
+    """
+
+    display_name: str
+    view_name: str
+    display: str
+    view: str
+    limits: str = "tone-mapped"
+
+
+@dataclass(frozen=True)
+class Variant:
+    """One file kind: a format at a cube size.
+
+    :param format: a key of :data:`FORMATS`.
+    :param size: the number of points along each edge of the cube.
+    """
+
+    format: str
+    size: int
+
+
+@dataclass(frozen=True)
+class Sampling:
+    """How the error of a file is measured.
+
+    :param count: the number of test colors.
+    :param seed: the seed of the random generator, fixed so that a rebuild
+        measures the same colors.
+    :param stops_under: how many stops under middle grey the darkest color is.
+    :param stops_over: how many stops over middle grey the brightest color is.
+    """
+
+    count: int
+    seed: int
+    stops_under: float
+    stops_over: float
+
+
+@dataclass(frozen=True)
+class Plan:
+    """Everything ``luts.toml`` says.
+
+    :param version: this library's version.
+    :param config: the full name of the built-in OpenColorIO config.
+    :param folder: the folder that holds the input folders, as ``aces-2.1``.
+    :param inputs: the camera log formats.
+    :param outputs: the display and view pairs.
+    :param variants: the file kinds.
+    :param sampling: how the error is measured.
+    :param mean_limits: the largest mean error allowed, in 10-bit code values,
+        by group of outputs, then by cube size.
+    """
+
+    version: str
+    config: str
+    folder: str
+    inputs: tuple[Input, ...]
+    outputs: tuple[Output, ...]
+    variants: tuple[Variant, ...]
+    sampling: Sampling
+    mean_limits: dict[str, dict[int, float]]
+
+
+def _short(value: object, what: str) -> str:
+    """Return ``value`` if it is a valid short name, else raise."""
+    if not isinstance(value, str) or not SHORT_NAME.fullmatch(value):
+        raise BuildError(
+            f"luts.toml: {what} {value!r} is not a short name "
+            "(lowercase letters, digits and hyphens)"
+        )
+    return value
+
+
+def _folder(value: object) -> str:
+    """Return ``value`` if it is a valid folder name, as ``aces-2.1``, else raise."""
+    if not isinstance(value, str) or not FOLDER_NAME.fullmatch(value):
+        raise BuildError(f"luts.toml: folder {value!r} is not a folder name such as 'aces-2.1'")
+    return value
+
+
+def _unique(names: list[str], what: str) -> None:
+    """Raise if a name appears twice."""
+    seen = set()
+    for name in names:
+        if name in seen:
+            raise BuildError(f"luts.toml: {what} {name!r} appears twice")
+        seen.add(name)
+
+
+def parse_plan(text: str) -> Plan:
+    """Read ``luts.toml``.
+
+    :param text: the file's content.
+    :raises BuildError: for a missing key, an unsafe or repeated short name, an
+        unknown format or a size that is not a whole number from 2.
+    """
+    try:
+        data = tomllib.loads(text)
+        inputs = tuple(
+            Input(_short(item["name"], "input name"), item["colorspace"])
+            for item in data["inputs"]
+        )
+        outputs = tuple(
+            Output(
+                _short(item["display_name"], "display name"),
+                _short(item["view_name"], "view name"),
+                item["display"],
+                item["view"],
+                item.get("limits", "tone-mapped"),
+            )
+            for item in data["outputs"]
+        )
+        variants = tuple(Variant(item["format"], item["size"]) for item in data["variants"])
+        sampling = Sampling(
+            data["sampling"]["count"],
+            data["sampling"]["seed"],
+            data["sampling"]["stops_under"],
+            data["sampling"]["stops_over"],
+        )
+        mean_limits = {
+            group: {int(size): limit for size, limit in limits.items()}
+            for group, limits in data["limits"].items()
+        }
+        plan = Plan(
+            data["version"],
+            data["config"],
+            _folder(data["folder"]),
+            inputs,
+            outputs,
+            variants,
+            sampling,
+            mean_limits,
+        )
+    except KeyError as error:
+        raise BuildError(f"luts.toml: missing key {error.args[0]!r}") from error
+    except tomllib.TOMLDecodeError as error:
+        raise BuildError(f"luts.toml: {error}") from error
+    _unique([item.name for item in plan.inputs], "input name")
+    _unique([f"{item.display_name}_{item.view_name}" for item in plan.outputs], "output")
+    _unique([f"{item.format} {item.size}" for item in plan.variants], "variant")
+    for variant in plan.variants:
+        if variant.format not in FORMATS:
+            raise BuildError(f"luts.toml: unknown format {variant.format!r}")
+        if not isinstance(variant.size, int) or variant.size < 2:
+            raise BuildError(f"luts.toml: size {variant.size!r} is not a whole number from 2")
+    for output in plan.outputs:
+        if output.limits not in plan.mean_limits:
+            raise BuildError(f"luts.toml: no group of limits named {output.limits!r}")
+        for variant in plan.variants:
+            if variant.size not in plan.mean_limits[output.limits]:
+                raise BuildError(
+                    f"luts.toml: no {output.limits} mean error limit for size {variant.size}"
+                )
+    return plan
+
+
+def file_name(source: Input, output: Output, variant: Variant) -> str:
+    """Return a LUT's file name: input, ``to``, display, view and size."""
+    extension = FORMATS[variant.format][1]
+    return (
+        f"{source.name}_to_{output.display_name}_{output.view_name}"
+        f"_{variant.size}.{extension}"
+    )
+
+
+def load_config(plan: Plan):
+    """Return the built-in OpenColorIO config that the plan names.
+
+    :raises BuildError: when this OpenColorIO has no such config.
+    """
+    try:
+        return ocio.Config.CreateFromBuiltinConfig(plan.config)
+    except ocio.Exception as error:
+        raise BuildError(
+            f"OpenColorIO {ocio.__version__} has no built-in config {plan.config!r}"
+        ) from error
+
+
+def check_plan_against_config(plan: Plan, config) -> None:
+    """Check that every name in the plan exists in the config.
+
+    :raises BuildError: naming the first input, display or view that does not.
+    """
+    spaces = set(config.getColorSpaceNames())
+    for source in plan.inputs:
+        if source.colorspace not in spaces:
+            raise BuildError(f"config has no color space {source.colorspace!r}")
+    displays = set(config.getDisplays())
+    for output in plan.outputs:
+        if output.display not in displays:
+            raise BuildError(f"config has no display {output.display!r}")
+        if output.view not in set(config.getViews(output.display)):
+            raise BuildError(
+                f"config has no view {output.view!r} on display {output.display!r}"
+            )
+
+
+def title(source: Input, output: Output) -> str:
+    """Return the one-line title of a LUT."""
+    return f"{source.colorspace} to {output.display}, {output.view}"
+
+
+def header_lines(plan: Plan, source: Input, output: Output) -> list[str]:
+    """Return the facts every file carries, one per line, without markup."""
+    return [
+        f"Input: {source.colorspace}",
+        f"Display: {output.display}",
+        f"View: {output.view}",
+        f"Config: {plan.config}",
+        f"OpenColorIO: {ocio.__version__}",
+        f"Library: luts-from-aces {plan.version}",
+        DISCLAIMER,
+    ]
+
+
+def cube_header(plan: Plan, source: Input, output: Output) -> str:
+    """Return the ``TITLE`` and comment lines that go in front of a ``.cube``.
+
+    Only ``TITLE`` and ``#`` comments are used; both are in the Cube LUT
+    specification. Every line is printable ASCII and at most
+    :data:`CUBE_LINE_LIMIT` bytes.
+
+    :raises BuildError: for a line that is too long, not ASCII, or a title that
+        holds a double quote.
+    """
+    name = title(source, output)
+    if '"' in name:
+        raise BuildError(f"title holds a double quote: {name}")
+    lines = [f'TITLE "{name}"'] + [f"# {line}" for line in header_lines(plan, source, output)]
+    for line in lines:
+        if not line.isascii() or not line.isprintable():
+            raise BuildError(f"header line is not printable ASCII: {line}")
+        if len(line) > CUBE_LINE_LIMIT:
+            raise BuildError(f"header line is over {CUBE_LINE_LIMIT} bytes: {line}")
+    return "\n".join(lines) + "\n"
+
+
+def bake(config, plan: Plan, source: Input, output: Output, variant: Variant) -> str:
+    """Bake one file and return its text, header included.
+
+    A ``.cube`` gets :func:`cube_header` in front. A CLF carries the same facts
+    in ``Description`` elements, written by OpenColorIO.
+    """
+    baker = ocio.Baker()
+    baker.setConfig(config)
+    baker.setFormat(FORMATS[variant.format][0])
+    baker.setInputSpace(source.colorspace)
+    baker.setDisplayView(output.display, output.view)
+    baker.setCubeSize(variant.size)
+    if variant.format == "clf":
+        metadata = baker.getFormatMetadata()
+        metadata.addChildElement("Description", title(source, output))
+        for line in header_lines(plan, source, output):
+            metadata.addChildElement("Description", line)
+        return baker.bake()
+    return cube_header(plan, source, output) + baker.bake()
+
+
+def sample_colors(config, plan: Plan, source: Input) -> numpy.ndarray:
+    """Return the test colors of an input, encoded in its log format.
+
+    The colors are random linear Rec.709 colors from ``stops_under`` stops under
+    middle grey (0.18) to ``stops_over`` stops over it, encoded with the config
+    and clipped to the 0 to 1 range a LUT covers. They stand in for real
+    footage; they are not footage.
+    """
+    sampling = plan.sampling
+    generator = numpy.random.default_rng(sampling.seed)
+    colors = generator.random((sampling.count, 3))
+    stops = generator.uniform(-sampling.stops_under, sampling.stops_over, (sampling.count, 1))
+    linear = (colors * 0.18 * 2.0**stops).astype(numpy.float32)
+    config.getProcessor(SAMPLE_SPACE, source.colorspace).getDefaultCPUProcessor().applyRGB(linear)
+    return numpy.clip(linear, 0.0, 1.0)
+
+
+def reference(config, source: Input, output: Output, samples: numpy.ndarray) -> numpy.ndarray:
+    """Return what OpenColorIO's live transform gives for the test colors."""
+    values = samples.copy()
+    processor = config.getProcessor(
+        source.colorspace, output.display, output.view, ocio.TRANSFORM_DIR_FORWARD
+    )
+    processor.getDefaultCPUProcessor().applyRGB(values)
+    return values
+
+
+def through_file(path: Path, samples: numpy.ndarray) -> numpy.ndarray:
+    """Return what a LUT file gives for the test colors.
+
+    The file is read back from disk and applied with tetrahedral interpolation,
+    so the measurement covers the file as written, header included.
+    """
+    values = samples.copy()
+    # OpenColorIO keeps files it has read by path; a file written again under
+    # the same path would otherwise be measured from the old content.
+    ocio.ClearAllCaches()
+    transform = ocio.FileTransform(str(path), interpolation=ocio.INTERP_TETRAHEDRAL)
+    ocio.Config.CreateRaw().getProcessor(transform).getDefaultCPUProcessor().applyRGB(values)
+    return values
+
+
+def error_statistics(measured: numpy.ndarray, expected: numpy.ndarray) -> dict[str, float]:
+    """Return the mean, 99th percentile and largest error in 10-bit code values.
+
+    One code value is 1/1023 of the output range.
+    """
+    difference = numpy.abs(measured.astype(numpy.float64) - expected.astype(numpy.float64))
+    difference *= 1023.0
+    return {
+        "mean": round(float(difference.mean()), 3),
+        "p99": round(float(numpy.percentile(difference, 99)), 3),
+        "max": round(float(difference.max()), 3),
+    }
+
+
+def build_input(plan: Plan, config, source: Input, root: Path) -> list[dict]:
+    """Bake, write and measure every file of one input folder.
+
+    Writes the LUT files, the folder's ``index.json`` and its ``README.md``.
+
+    :returns: the folder's index entries, one per file, in file-name order.
+    :raises BuildError: when a file's mean error is over the limit for its size.
+    """
+    folder = root / plan.folder / source.name
+    folder.mkdir(parents=True, exist_ok=True)
+    samples = sample_colors(config, plan, source)
+    entries = []
+    for output in plan.outputs:
+        expected = reference(config, source, output, samples)
+        for variant in plan.variants:
+            name = file_name(source, output, variant)
+            data = bake(config, plan, source, output, variant).encode("utf-8")
+            path = folder / name
+            path.write_bytes(data)
+            error = error_statistics(through_file(path, samples), expected)
+            limit = plan.mean_limits[output.limits][variant.size]
+            if error["mean"] > limit:
+                raise BuildError(
+                    f"{name}: mean error {error['mean']} is over the {output.limits} limit "
+                    f"{limit} for size {variant.size}"
+                )
+            entries.append(
+                {
+                    "path": f"{plan.folder}/{source.name}/{name}",
+                    "format": variant.format,
+                    "size": variant.size,
+                    "input": source.colorspace,
+                    "display": output.display,
+                    "view": output.view,
+                    "bytes": len(data),
+                    "sha256": hashlib.sha256(data).hexdigest(),
+                    "error": error,
+                }
+            )
+    entries.sort(key=lambda entry: entry["path"])
+    write_text(folder / "index.json", to_json(folder_index(plan, source, entries)))
+    write_text(folder / "README.md", folder_readme(plan, source, entries))
+    return entries
+
+
+def folder_index(plan: Plan, source: Input, entries: list[dict]) -> dict:
+    """Return the content of an input folder's ``index.json``."""
+    return {
+        "library": plan.version,
+        "config": plan.config,
+        "opencolorio": ocio.__version__,
+        "input": {"name": source.name, "colorspace": source.colorspace},
+        "files": entries,
+    }
+
+
+def to_json(value: object) -> str:
+    """Return JSON text with a fixed layout, so that a rebuild gives the same bytes."""
+    return json.dumps(value, indent=2, ensure_ascii=True, sort_keys=False) + "\n"
+
+
+def write_text(path: Path, text: str) -> None:
+    """Write text as UTF-8 with ``\\n`` line ends on every operating system."""
+    path.write_bytes(text.encode("utf-8"))
+
+
+def error_cell(error: dict[str, float]) -> str:
+    """Return a file's error as ``mean / 99th percentile / largest``."""
+    return f"{error['mean']:.2f} / {error['p99']:.2f} / {error['max']:.2f}"
+
+
+def folder_readme(plan: Plan, source: Input, entries: list[dict]) -> str:
+    """Return the ``README.md`` of an input folder: one table row per file."""
+    lines = [
+        f"# {source.colorspace}",
+        "",
+        f"LUT files that convert **{source.colorspace}** to each display and view of the "
+        f"OpenColorIO config `{plan.config}`. Generated by `build.py`; do not edit.",
+        "",
+        "Error is against OpenColorIO's live transform, in 10-bit code values, as mean / 99th "
+        "percentile / largest, on synthetic test colors with tetrahedral interpolation. "
+        "A baked LUT is an approximation; the Un-tone-mapped and Video (colorimetric) views are "
+        "much less exact than the ACES 2.0 views (docs/ACCURACY.md).",
+        "",
+        "| File | Display | View | Format | Size | Error |",
+        "| --- | --- | --- | --- | --- | --- |",
+    ]
+    for entry in entries:
+        name = entry["path"].rsplit("/", 1)[-1]
+        lines.append(
+            f"| [{name}]({name}) | {entry['display']} | {entry['view']} | "
+            f"{entry['format']} | {entry['size']} | {error_cell(entry['error'])} |"
+        )
+    return "\n".join(lines) + "\n"
+
+
+def read_folder_indexes(plan: Plan, root: Path) -> list[dict]:
+    """Read each input folder's ``index.json``, in the plan's order.
+
+    :raises BuildError: when a folder has none, or when one was made from a
+        different config, library version or OpenColorIO than this build.
+    """
+    indexes = []
+    for source in plan.inputs:
+        path = root / plan.folder / source.name / "index.json"
+        if not path.is_file():
+            raise BuildError(f"{plan.folder}/{source.name}/index.json is missing; build that input")
+        index = json.loads(path.read_text(encoding="utf-8"))
+        expected = (plan.version, plan.config, ocio.__version__)
+        if (index["library"], index["config"], index["opencolorio"]) != expected:
+            raise BuildError(
+                f"{plan.folder}/{source.name}/index.json was made from other versions; "
+                "rebuild that input"
+            )
+        indexes.append(index)
+    return indexes
+
+
+def root_index(plan: Plan, indexes: list[dict]) -> dict:
+    """Return the content of the root ``index.json``: every file of every input."""
+    return {
+        "library": plan.version,
+        "config": plan.config,
+        "opencolorio": ocio.__version__,
+        "error_unit": "10-bit code values, against the live transform, tetrahedral interpolation",
+        "inputs": [index["input"] for index in indexes],
+        "files": [entry for index in indexes for entry in index["files"]],
+    }
+
+
+def checksums(indexes: list[dict]) -> str:
+    """Return ``SHA256SUMS``: one ``sha256sum`` line per LUT file, in path order."""
+    files = sorted(
+        (entry for index in indexes for entry in index["files"]), key=lambda entry: entry["path"]
+    )
+    return "".join(f"{entry['sha256']}  {entry['path']}\n" for entry in files)
+
+
+def naming_lines(plan: Plan) -> list[str]:
+    """Return the Markdown that explains how a file's path is put together."""
+    variants = ", ".join(
+        f"`_{variant.size}.{FORMATS[variant.format][1]}`" for variant in plan.variants
+    )
+    return [
+        "A file's path is "
+        f"`{plan.folder}/<input>/<input>_to_<display>_<view>_<size>.<extension>`.",
+        f"Each input and output pair comes as: {variants}.",
+    ]
+
+
+def output_table(plan: Plan) -> list[str]:
+    """Return a Markdown table of the outputs: short names and official names."""
+    lines = [
+        "| `<display>` | `<view>` | Display in the config | View in the config |",
+        "| --- | --- | --- | --- |",
+    ]
+    for output in plan.outputs:
+        lines.append(
+            f"| `{output.display_name}` | `{output.view_name}` | {output.display} | {output.view} |"
+        )
+    return lines
+
+
+def index_markdown(plan: Plan, indexes: list[dict]) -> str:
+    """Return ``index.md``: the inputs, the outputs and how to find a file."""
+    count = sum(len(index["files"]) for index in indexes)
+    lines = [
+        "# Index of LUT files",
+        "",
+        f"{count} files, baked from the OpenColorIO config `{plan.config}` with OpenColorIO "
+        f"{ocio.__version__}. Generated by `build.py`; do not edit. Every file with its "
+        "checksum and measured error is in [`index.json`](index.json).",
+        "",
+        *naming_lines(plan),
+        "",
+        "## Inputs",
+        "",
+        "| `<input>` | Color space in the config | Files |",
+        "| --- | --- | --- |",
+    ]
+    for index in indexes:
+        name = index["input"]["name"]
+        lines.append(
+            f"| [`{name}`]({plan.folder}/{name}/README.md) | {index['input']['colorspace']} | "
+            f"{len(index['files'])} |"
+        )
+    lines += ["", "## Outputs", "", *output_table(plan)]
+    return "\n".join(lines) + "\n"
+
+
+def llms_text(plan: Plan, indexes: list[dict]) -> str:
+    """Return ``llms.txt``: the documents, then how an agent finds a LUT file."""
+    lines = [
+        "# luts-from-aces",
+        "",
+        "> LUT files baked from the official OpenColorIO Studio config for ACES, and the code "
+        "that makes them. Each file is a baked approximation of an ACES transform. Not an "
+        "official ACES or Academy product.",
+        "",
+        "## Documents",
+        "",
+        "- [README](README.md): what the repository is and how to rebuild the files",
+        "- [Building and checking the files](docs/BUILDING.md): the build workflow, build.py "
+        "and verify.py",
+        "- [Accuracy](docs/ACCURACY.md): how each file's error is measured and what was measured",
+        "- [Platforms](docs/PLATFORMS.md): the reference platform and how far others differ",
+        "- [Agent rules](AGENTS.md): the rules every change follows",
+        "- [Third-party material](THIRD_PARTY.md): versions, licences and sources",
+        "- [Notice](NOTICE): the works the files are baked from",
+        "- [Contributing](CONTRIBUTING.md): how to report a problem",
+        "- [Changelog](CHANGELOG.md)",
+        "",
+        "## Finding a LUT file",
+        "",
+        "- [index.json](index.json): every file with its official color space, display and "
+        "view names, size, SHA-256 and measured error",
+        "- [index.md](index.md): the same lists as tables",
+        "- [SHA256SUMS](SHA256SUMS): the checksum of every LUT file",
+        "",
+        *naming_lines(plan),
+        "",
+        "## Inputs",
+        "",
+    ]
+    for index in indexes:
+        name = index["input"]["name"]
+        lines.append(
+            f"- [{name}]({plan.folder}/{name}/README.md): {index['input']['colorspace']}; "
+            f"all its files are listed in [{plan.folder}/{name}/index.json]"
+            f"({plan.folder}/{name}/index.json)"
+        )
+    lines += ["", "## Outputs", ""]
+    for output in plan.outputs:
+        lines.append(
+            f"- `{output.display_name}_{output.view_name}`: display \"{output.display}\", "
+            f"view \"{output.view}\""
+        )
+    return "\n".join(lines) + "\n"
+
+
+def build_indexes(plan: Plan, root: Path) -> None:
+    """Write the root ``index.json``, ``index.md``, ``llms.txt`` and ``SHA256SUMS``."""
+    indexes = read_folder_indexes(plan, root)
+    write_text(root / "index.json", to_json(root_index(plan, indexes)))
+    write_text(root / "index.md", index_markdown(plan, indexes))
+    write_text(root / "llms.txt", llms_text(plan, indexes))
+    write_text(root / "SHA256SUMS", checksums(indexes))
+
+
+def select_inputs(plan: Plan, names: list[str]) -> list[Input]:
+    """Return the plan's inputs with the given short names, in the plan's order.
+
+    :raises BuildError: for a name the plan does not have.
+    """
+    known = {source.name for source in plan.inputs}
+    for name in names:
+        if name not in known:
+            raise BuildError(f"luts.toml has no input named {name!r}")
+    return [source for source in plan.inputs if source.name in names]
+
+
+def main(arguments: list[str] | None = None, root: Path = ROOT) -> int:
+    """Run the build.
+
+    :param arguments: the command line, without the program name.
+    :param root: the folder that holds ``luts.toml`` and receives the files.
+    :returns: 0 on success, 1 on a :class:`BuildError`, with its message printed.
+    """
+    parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
+    parser.add_argument(
+        "--input", action="append", default=[], metavar="NAME",
+        help="build only this input folder (may be given more than once)",
+    )
+    parser.add_argument(
+        "--index", action="store_true",
+        help="write only the root indexes, from the input folders' own index.json files",
+    )
+    parser.add_argument(
+        "--list-inputs", action="store_true", help="print the inputs' short names as JSON"
+    )
+    parser.add_argument(
+        "--folder", action="store_true", help="print the folder that holds the input folders"
+    )
+    options = parser.parse_args(arguments)
+    try:
+        plan = parse_plan((root / "luts.toml").read_text(encoding="utf-8"))
+        if options.list_inputs:
+            print(json.dumps([source.name for source in plan.inputs]))
+            return 0
+        if options.folder:
+            print(plan.folder)
+            return 0
+        if not options.index:
+            config = load_config(plan)
+            check_plan_against_config(plan, config)
+            chosen = select_inputs(plan, options.input) if options.input else list(plan.inputs)
+            for source in chosen:
+                entries = build_input(plan, config, source, root)
+                print(f"{plan.folder}/{source.name}: {len(entries)} files")
+        if options.index or not options.input:
+            build_indexes(plan, root)
+            print("indexes written")
+    except BuildError as error:
+        print(f"build.py: {error}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":  # pragma: no cover
+    sys.exit(main())
