@@ -3,8 +3,8 @@
 Ready-made LUT files baked from the official OpenColorIO (OCIO) Studio config for ACES, for
 people who want a LUT file without setting up OCIO, together with the code that makes them.
 
-**Status: in development.** No version has been released yet. The plan is in
-[Photivra/apps#484](https://github.com/Photivra/apps/issues/484).
+The files are in [`aces-2.1/`](aces-2.1), listed in [`index.md`](index.md). Each release has
+one ZIP per camera log input ([docs/RELEASING.md](docs/RELEASING.md)).
 
 **Not an official ACES product.** This is not an official ACES, Academy of Motion Picture Arts
 and Sciences or Academy Software Foundation product, and it is not endorsed by them. "ACES" names
