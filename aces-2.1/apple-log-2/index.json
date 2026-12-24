@@ -1,0 +1,1091 @@
+{
+  "library": "1.0.0",
+  "config": "studio-config-v5.0.0_aces-v2.1_ocio-v2.6",
+  "opencolorio": "2.6.0",
+  "input": {
+    "name": "apple-log-2",
+    "colorspace": "Apple Log 2"
+  },
+  "files": [
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 970730,
+      "sha256": "1c168a5cb3e6d726fd9a22175104048c43da4f73bcbfbfa9c79f8b2eaac1fe90",
+      "error": {
+        "mean": 0.712,
+        "p99": 4.812,
+        "max": 132.732
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 11535129,
+      "sha256": "f38af1333d30ea05ea25d4193a6f914b2e70b386519dd78709ff0cad7ebdc75b",
+      "error": {
+        "mean": 0.21,
+        "p99": 1.623,
+        "max": 106.743
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7415306,
+      "sha256": "6e9cdf80f041354e78b27f46902327c426cf01b69385f0e2a31fda8865d544c3",
+      "error": {
+        "mean": 0.21,
+        "p99": 1.623,
+        "max": 106.743
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_display-p3-hdr_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970730,
+      "sha256": "70088e99d69108c4f1353c403ba49467f0dac724600d0fa4a5da8e4ddd056ee8",
+      "error": {
+        "mean": 0.606,
+        "p99": 4.581,
+        "max": 50.626
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_display-p3-hdr_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535133,
+      "sha256": "423e4fb11dee6d814bbd3a166dc3645d8b315475b9982f9ea2f2612c340e2d0d",
+      "error": {
+        "mean": 0.169,
+        "p99": 1.385,
+        "max": 29.179
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_display-p3-hdr_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415306,
+      "sha256": "fe5e22e9adceb62e35b03136acc5ba733431a4943886ee14f9cebd0f6087b69d",
+      "error": {
+        "mean": 0.169,
+        "p99": 1.385,
+        "max": 29.179
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_display-p3_aces2-sdr-100nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 970720,
+      "sha256": "401623edf59feff14ec3cf864b5395f15aeb9abcdbcc1fae864f8494b5fdb07f",
+      "error": {
+        "mean": 0.538,
+        "p99": 3.668,
+        "max": 36.962
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_display-p3_aces2-sdr-100nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 11535121,
+      "sha256": "07013881275c4d04a6cef8f2c2e4a5fb42d4052abb1a6aa2c1e233b25f752306",
+      "error": {
+        "mean": 0.152,
+        "p99": 1.152,
+        "max": 35.149
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_display-p3_aces2-sdr-100nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 7415296,
+      "sha256": "075f8cfdddaaec3c328d8f4cf3351a1c1d957d43c7208b61180bf982f52f975e",
+      "error": {
+        "mean": 0.152,
+        "p99": 1.152,
+        "max": 35.149
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_g22-rec709_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970736,
+      "sha256": "d362f11943dccce0fdfbf28d1e62d340131de3271441cf86198f8766299d50d8",
+      "error": {
+        "mean": 0.841,
+        "p99": 5.215,
+        "max": 43.839
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_g22-rec709_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535137,
+      "sha256": "6c949d6e13270baa1e8d1f836618526052f5f9ea106549c421d4be07ba8c6dc9",
+      "error": {
+        "mean": 0.31,
+        "p99": 2.052,
+        "max": 29.708
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_g22-rec709_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415312,
+      "sha256": "0a55f24a1cb4069d1ccdf382fa82a406c7f3f3669ddac9939d1d039f2b8e845f",
+      "error": {
+        "mean": 0.31,
+        "p99": 2.052,
+        "max": 29.708
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_g26-p3d65_aces2-sdr-100nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 970732,
+      "sha256": "b4c2e6ffa8ea515d65123a3965a476519b263c0ffa1b85137adb0910665859f6",
+      "error": {
+        "mean": 1.015,
+        "p99": 5.434,
+        "max": 60.419
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_g26-p3d65_aces2-sdr-100nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 11535133,
+      "sha256": "b3c826ab1162477f6f3b534e70f9bf27c910660c3963e51739d448609e2436a7",
+      "error": {
+        "mean": 0.399,
+        "p99": 3.39,
+        "max": 36.785
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_g26-p3d65_aces2-sdr-100nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 7415308,
+      "sha256": "f2824a45c103fd2bff3de19323c0ae053c4298f72725e8ef333dd43141c97f2b",
+      "error": {
+        "mean": 0.399,
+        "p99": 3.39,
+        "max": 36.785
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_g26-p3d65_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970734,
+      "sha256": "f36c8679c3977d8a02fb587c46f79f1c7f617d97b142a664361ede8d9987e33c",
+      "error": {
+        "mean": 1.023,
+        "p99": 5.399,
+        "max": 49.984
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_g26-p3d65_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535136,
+      "sha256": "a05cc45edd574e3a960c3529b4e3f46aaf5a1325dc0a0b4ff28677908d34dd26",
+      "error": {
+        "mean": 0.416,
+        "p99": 3.544,
+        "max": 34.389
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_g26-p3d65_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415310,
+      "sha256": "9770bc92cde0c3b00b0e1441d2c9d0aa2234a7aad0b28d007e2c089c09a157d9",
+      "error": {
+        "mean": 0.416,
+        "p99": 3.545,
+        "max": 34.389
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 971782,
+      "sha256": "62d0650ada10e80fa37d9c6606cd691f2eb85c9ace0a101d6dfa86055cb1f0bc",
+      "error": {
+        "mean": 0.504,
+        "p99": 2.534,
+        "max": 29.113
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 12256430,
+      "sha256": "f96ed3ca36b920a5ad7878112d85c5d0143cf43a60ae1572aa7d214ad6efc5ba",
+      "error": {
+        "mean": 0.201,
+        "p99": 1.566,
+        "max": 24.608
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7423489,
+      "sha256": "d0a89bb507dad9d2c7753ec2b734ce13d9d16a85184fe18f72677431e4f65e8a",
+      "error": {
+        "mean": 0.201,
+        "p99": 1.566,
+        "max": 24.608
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 971780,
+      "sha256": "a37c2596638090570a7b31dc1d71defde2c349201e059efcc8a05f40584300f4",
+      "error": {
+        "mean": 0.541,
+        "p99": 3.433,
+        "max": 19.469
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 12256457,
+      "sha256": "70068bcdd26b645ea64028ec01e9a79ca167d3ff23db662a86238ce421fc3c94",
+      "error": {
+        "mean": 0.245,
+        "p99": 2.474,
+        "max": 18.59
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7423487,
+      "sha256": "f4919530a8c8455bef5d3e44ae9a34d84de58ff2f6ecf0a8869e241b8fcf341a",
+      "error": {
+        "mean": 0.245,
+        "p99": 2.474,
+        "max": 18.59
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-1000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 970728,
+      "sha256": "e9836679ace2670d90ef8fd7b2404a6722304e853ba9e67a5cde7d57af11b710",
+      "error": {
+        "mean": 0.547,
+        "p99": 3.465,
+        "max": 36.286
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-1000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 11535156,
+      "sha256": "fb6734f27399d367c0d0d1febb4a239c38bf8733752ee192bcdb16495a3f7a6b",
+      "error": {
+        "mean": 0.236,
+        "p99": 2.416,
+        "max": 12.833
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-1000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 7415304,
+      "sha256": "c50e4089fc242e9d30bc4abdbc9376c041965a4c4850bfdd3ed779e027af72d8",
+      "error": {
+        "mean": 0.236,
+        "p99": 2.416,
+        "max": 12.833
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-2000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 972142,
+      "sha256": "1e5d2b1d6d259f43d4794c4194267015f54632d1a087a6fe08aef09000773b09",
+      "error": {
+        "mean": 0.534,
+        "p99": 3.573,
+        "max": 25.232
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-2000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 12256457,
+      "sha256": "d86772ce3274bc1c79d7b04d797e1f2efb903c559bc9d79815a461e1583e654a",
+      "error": {
+        "mean": 0.246,
+        "p99": 2.611,
+        "max": 19.154
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-2000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 7425919,
+      "sha256": "161670daf530db2b9b0427382d46b1497454f2e30b99229324caabd6440e6df5",
+      "error": {
+        "mean": 0.246,
+        "p99": 2.611,
+        "max": 19.155
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-2000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 970728,
+      "sha256": "9fdd7c8d4988ede818e02cd7474cf74f9322fb91233e098ac4ad80f566ed498b",
+      "error": {
+        "mean": 0.549,
+        "p99": 3.658,
+        "max": 26.109
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-2000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 11535156,
+      "sha256": "37ffcd0ede3c7258133d593b0b6283c8e322ffd4c733fdb2e27f25b4b900ba8f",
+      "error": {
+        "mean": 0.24,
+        "p99": 2.563,
+        "max": 9.862
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-2000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 7415304,
+      "sha256": "4245c57a853ca8d1fcb41ff42efd51038e5feaea780b5ef9be83ca1ec677d90b",
+      "error": {
+        "mean": 0.24,
+        "p99": 2.563,
+        "max": 9.861
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-4000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 972035,
+      "sha256": "5d89619baad826f8e35f02a8fa4fa2d860e8fb64b4e1eae4a3605af48bc9309a",
+      "error": {
+        "mean": 0.564,
+        "p99": 3.726,
+        "max": 26.624
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-4000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 12256457,
+      "sha256": "f50bd39ba31573a4b0cc672748673823eb3de35844e19fb70a97baa4aa6c34c1",
+      "error": {
+        "mean": 0.26,
+        "p99": 2.733,
+        "max": 10.284
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-4000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 7425486,
+      "sha256": "df84c65b5167bccc82f310402366e023e395579bcdabdc33c7cc55458c910cf5",
+      "error": {
+        "mean": 0.26,
+        "p99": 2.733,
+        "max": 10.284
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-4000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 970728,
+      "sha256": "0e496076999653bcc9a1d11324ce786b3db94fac172293e45a60bcf46186d0d5",
+      "error": {
+        "mean": 0.578,
+        "p99": 3.817,
+        "max": 15.705
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-4000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 11535156,
+      "sha256": "3a35664a3b97e5de38b73983bbac79df13f00964eecf8043ec5397aa2a23ab2e",
+      "error": {
+        "mean": 0.254,
+        "p99": 2.689,
+        "max": 6.358
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-4000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 7415304,
+      "sha256": "0974ab4773b0daaf97eae5ba96fb3a756b404421f719689c8c6d81ecf2930a30",
+      "error": {
+        "mean": 0.255,
+        "p99": 2.689,
+        "max": 6.358
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-500nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 971482,
+      "sha256": "ee6353746a31c34fc743db3dbb32fc7fa7b8f71384f00a34f4e03f8a64faf91a",
+      "error": {
+        "mean": 0.534,
+        "p99": 3.308,
+        "max": 19.693
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-500nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 12256455,
+      "sha256": "ab5861a7a4e496c7082efed4f5a944ad571a05a2ba4565345d9131fbca838454",
+      "error": {
+        "mean": 0.239,
+        "p99": 2.338,
+        "max": 15.436
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-500nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 7420949,
+      "sha256": "14ff65a723dacb5d29c05d9afcde219d4c7e2d7c8417c0676c3ba1bade16ec25",
+      "error": {
+        "mean": 0.239,
+        "p99": 2.338,
+        "max": 15.436
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-500nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 970726,
+      "sha256": "335aac30b7001aa47d936f1aede47a217dd2c2682597835bd29405561c3b6b4a",
+      "error": {
+        "mean": 0.535,
+        "p99": 3.284,
+        "max": 26.803
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-500nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 11535154,
+      "sha256": "9beb61b6b9abe34cc8d34106ed1e15772c040e6426a91c8e44c8867285d04699",
+      "error": {
+        "mean": 0.229,
+        "p99": 2.278,
+        "max": 13.173
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-hdr-500nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 7415302,
+      "sha256": "7dc2485c8bebbdd239472d9c12bf1e2a00cbdca1ce4c78a9bac4c20b40305967",
+      "error": {
+        "mean": 0.229,
+        "p99": 2.279,
+        "max": 13.173
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970724,
+      "sha256": "a4f38e15772c61e3f353533c2633413806c7564b32e1d8a26a9a1d6571128534",
+      "error": {
+        "mean": 0.553,
+        "p99": 3.15,
+        "max": 16.863
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535154,
+      "sha256": "bc9bb7fb0900b2401246abc30a82f40cb225df37e278d19566772bc62ff9997b",
+      "error": {
+        "mean": 0.243,
+        "p99": 2.171,
+        "max": 12.503
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec2100-pq_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415300,
+      "sha256": "1fd8cd5b018c3eb845e1ea146b14bf535d679607ff2eb1ef59d4510e3b68f5de",
+      "error": {
+        "mean": 0.243,
+        "p99": 2.171,
+        "max": 12.503
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec709_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970734,
+      "sha256": "6097f813a156d266fcb3ed3e246e8c12a40d3f53035399c8b1c684ef13b32cd4",
+      "error": {
+        "mean": 1.02,
+        "p99": 5.364,
+        "max": 46.007
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec709_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535135,
+      "sha256": "39c1fbf2b80112a065907ebdd3eb4865963215e273cafad178c0007d318d1151",
+      "error": {
+        "mean": 0.392,
+        "p99": 2.802,
+        "max": 33.494
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_rec709_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415310,
+      "sha256": "41dce8c935d9feb990d61f04e9d4ffb7f08e4a7abf081c22f609778182c9d39a",
+      "error": {
+        "mean": 0.392,
+        "p99": 2.802,
+        "max": 33.494
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_srgb_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970710,
+      "sha256": "8d658ce9aa2a38cfdaec0a558ac6791e997a18fe03e96b00f3fd939aeb8eab69",
+      "error": {
+        "mean": 0.719,
+        "p99": 5.653,
+        "max": 56.747
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_srgb_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535111,
+      "sha256": "fe406079ad98347ad118223c5e8630775eef50b4a500830679c757517c69ae1b",
+      "error": {
+        "mean": 0.203,
+        "p99": 1.707,
+        "max": 33.889
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_srgb_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415286,
+      "sha256": "eea5cb5b12a9d7d7cbb9ac3e913ebbac0fb791a827400ed59c8ff0ad3ee8fba9",
+      "error": {
+        "mean": 0.203,
+        "p99": 1.707,
+        "max": 33.889
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 970728,
+      "sha256": "490432392b8e637e770100f1b9dd61dbba6c299ffb34b453281e2bb0e95a6fcb",
+      "error": {
+        "mean": 0.813,
+        "p99": 5.047,
+        "max": 152.852
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 11535156,
+      "sha256": "c6fdb4704c3039374b8c6596487fcf707a1fdabee48497b5d78311e630dcf0b0",
+      "error": {
+        "mean": 0.348,
+        "p99": 2.818,
+        "max": 106.735
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7415304,
+      "sha256": "d8b7933cd198e66ee49c2723415014a1e105de29f1431bbb327a63a720cca03f",
+      "error": {
+        "mean": 0.348,
+        "p99": 2.818,
+        "max": 106.735
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-108nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 970726,
+      "sha256": "7a603f0fb5b0bd194a51b11d5aef01e8bc37fe0971229c4861495a756f22d183",
+      "error": {
+        "mean": 0.493,
+        "p99": 2.767,
+        "max": 93.534
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-108nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 11535155,
+      "sha256": "703d7396ec8ee8ca83b0ddb4b7dc343f6702388052cfcbbceb1d1d7d7217e2a7",
+      "error": {
+        "mean": 0.205,
+        "p99": 1.582,
+        "max": 85.174
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-108nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 7415302,
+      "sha256": "2bb575802b31d93ebca26fedbf02c6381e3032213469c34bce31d15597c2487f",
+      "error": {
+        "mean": 0.205,
+        "p99": 1.582,
+        "max": 85.174
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 970728,
+      "sha256": "60e421d01cbd5ae5d0d81a2dda585168c1ba294851a2bbef9c6a45a9298bd1ff",
+      "error": {
+        "mean": 0.82,
+        "p99": 5.307,
+        "max": 145.404
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 11534961,
+      "sha256": "166e0fcb8c9fb49b4ed35d7ec697491724557d8b036d28c4b7fa2bd6319555a8",
+      "error": {
+        "mean": 0.353,
+        "p99": 2.955,
+        "max": 141.053
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 7415304,
+      "sha256": "d7d12767d7d132b9a872839eeda5cd7176e0b820231acecee98c5cfba44bd6e1",
+      "error": {
+        "mean": 0.353,
+        "p99": 2.954,
+        "max": 141.053
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 970728,
+      "sha256": "ff4a2eb2a48ffab8918bb4c39c099237df1b1dd60dbd540ced04691e16869ac6",
+      "error": {
+        "mean": 0.878,
+        "p99": 5.577,
+        "max": 139.381
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 11535156,
+      "sha256": "225ad06744472641131c0186477c983ab00ea630dad287f7fc9851779826fc04",
+      "error": {
+        "mean": 0.374,
+        "p99": 3.092,
+        "max": 102.981
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 7415304,
+      "sha256": "6ecd441e5bba9ad8fa6b0d5f7c67121435e2b01521855534cc62ac8e41c833ff",
+      "error": {
+        "mean": 0.374,
+        "p99": 3.092,
+        "max": 102.98
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-500nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 970726,
+      "sha256": "6f6199514ec384dbe3ec63b2b45fdfd3e8c30e7a7cb41562d5c35312f24eb080",
+      "error": {
+        "mean": 0.773,
+        "p99": 4.572,
+        "max": 159.941
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-500nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 11535154,
+      "sha256": "4df0fcc3b22418d249b1ff3afbe5cf948d797daec9c3c5a6bc6b58da709e9ed7",
+      "error": {
+        "mean": 0.329,
+        "p99": 2.602,
+        "max": 134.281
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-hdr-500nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 7415302,
+      "sha256": "67584557bec53c9ce142e2fa4c6fe58cb3ff53a594872d3695f91fb53f5d2889",
+      "error": {
+        "mean": 0.329,
+        "p99": 2.602,
+        "max": 134.28
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970728,
+      "sha256": "1328724597b44b86671a15f4776f4dc9e27dd049c7b5d18f64767b8fc6c9fdc9",
+      "error": {
+        "mean": 0.674,
+        "p99": 3.668,
+        "max": 49.381
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535158,
+      "sha256": "ab12e1cb734592a26540d129b7ab4b02e128bb75379113c8b0afd985d308c3e2",
+      "error": {
+        "mean": 0.282,
+        "p99": 2.268,
+        "max": 35.065
+      }
+    },
+    {
+      "path": "aces-2.1/apple-log-2/apple-log-2_to_st2084-p3d65_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "Apple Log 2",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415304,
+      "sha256": "91a70096f156ea39e0970f8a04a651fa6317b4634a25c9653bc34201a3ee326e",
+      "error": {
+        "mean": 0.282,
+        "p99": 2.269,
+        "max": 35.065
+      }
+    }
+  ]
+}
