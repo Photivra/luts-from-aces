@@ -212,7 +212,6 @@ def test_cube_header_is_exact(plan):
         "# View: ACES 2.0 - SDR 100 nits (Rec.709)\n"
         "# Config: studio-config-v5.0.0_aces-v2.1_ocio-v2.6\n"
         f"# OpenColorIO: {ocio.__version__}\n"
-        "# Library: luts-from-aces 9.8.7\n"
         "# Not an official ACES or Academy product. A baked approximation. "
         "Licence and notices: https://github.com/Photivra/luts-from-aces\n"
     )
