@@ -12,21 +12,40 @@ the source of the color transforms.
 
 ## What it holds
 
-- Every camera log input in the config (15) to every ACES 2.0 view of every display in the
-  config (24 display and view pairs).
-- Each as a `.cube` file at 33 points, a `.cube` file at 65 points, and a CLF file at 65 points:
-  1,080 files, in `aces-2.1/<input>/`.
-- An index of every file with its official color space, display and view names, its checksum and
-  its measured error against the live transform: [`index.md`](index.md) to read,
-  [`index.json`](index.json) for programs.
-- [`SHA256SUMS`](SHA256SUMS), the checksum of every file.
+For each of the 15 camera log inputs in the config, in `aces-2.1/<input>/`:
 
-A baked LUT is an approximation of the transform it comes from. The index says how close each
-file is, and [docs/ACCURACY.md](docs/ACCURACY.md) how that is measured.
+- **The 24 ACES 2.0 views** of the config's displays, each as a baked table: a `.cube` file at
+  33 points, a `.cube` file at 65 points, and a CLF file at 65 points.
+- **16 views without tone mapping** (Un-tone-mapped and Video (colorimetric)), each as one CLF
+  file that holds the transform's own steps instead of a table. There is no `.cube` for these:
+  a table follows them badly.
 
-The config's two views without tone mapping, Un-tone-mapped and Video (colorimetric), are not
-baked for now: a cube follows them much less closely in the shadows
-([docs/ACCURACY.md](docs/ACCURACY.md)).
+That is 1,320 files. Not included: the two views without tone mapping of the Rec.2100-HLG
+display, which cannot be written as CLF, and the config's "Raw" view.
+
+Beside the files: an index of every file with its official color space, display and view names,
+its checksum and its measured error ([`index.md`](index.md) to read, [`index.json`](index.json)
+for programs), and [`SHA256SUMS`](SHA256SUMS).
+
+## How accurate the files are
+
+A baked table is an approximation of the transform it comes from. Before you rely on a file,
+read [docs/ACCURACY.md](docs/ACCURACY.md). In short, measured against OpenColorIO's live
+transform in 10-bit code values (4 code values are one step of an 8-bit picture):
+
+- **Use the 65-point file** when accuracy matters. It is two to three times closer than the
+  33-point file.
+- **Greys and ordinary colors are close.** At 65 points the typical file is within 3 code
+  values for 99% of ordinary test colors, and no file is more than 5.8 off on greys.
+- **Very saturated colors are the weak spot.** For pure primaries and secondaries, the typical
+  65-point file has 5% of colors more than 10 code values off, and the worst file 26%. At 33
+  points: 13% and 46%.
+- **Read `.cube` files with tetrahedral interpolation** where the program lets you choose.
+  Trilinear is less exact, most of all on greys.
+- **The direct CLF files** are within 0.003 code values on ordinary colors.
+
+No file has been tested in an editing application yet; every figure comes from OpenColorIO
+reading the file.
 
 ## How the files are made
 

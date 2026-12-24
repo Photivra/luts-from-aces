@@ -43,7 +43,8 @@ stops_over = 5.0
 [limits.not-tone-mapped]
 direct = 0.01
 
-# The camera log formats: every color space the config marks as a camera log encoding.
+# The camera log formats: every color space of the config with encoding "log" and a family
+# under "Input/". ACEScc, ACEScct, ADX10 and ADX16 are log too, but not camera formats.
 [[inputs]]
 name = "apple-log"
 colorspace = "Apple Log"
