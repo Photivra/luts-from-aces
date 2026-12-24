@@ -1,0 +1,22 @@
+luts-from-aces
+Copyright (c) 2026 Shackelford Creative, LLC
+
+The code and the LUT files in this repository are made available under the
+BSD 3-Clause License (see LICENSE).
+
+This is not an official ACES, Academy of Motion Picture Arts and Sciences or
+Academy Software Foundation product, and it is not endorsed by them. "ACES"
+names the source of the color transforms. The ACES logo is not used.
+
+The LUT files are baked from the following works. Their licence texts are kept
+whole in the licenses/ folder.
+
+OpenColorIO and the OpenColorIO configs for ACES
+  Copyright Contributors to the OpenColorIO Project.
+  BSD 3-Clause License: licenses/OpenColorIO-BSD-3-Clause.txt
+  https://github.com/AcademySoftwareFoundation/OpenColorIO
+  https://github.com/AcademySoftwareFoundation/OpenColorIO-Config-ACES
+
+Academy Color Encoding System (ACES)
+  Apache License, Version 2.0: licenses/ACES-Apache-2.0.txt
+  https://github.com/aces-aswf/aces-core

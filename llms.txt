@@ -1,0 +1,13 @@
+# luts-from-aces
+
+> LUT files baked from the official OpenColorIO Studio config for ACES, and the code that makes
+> them. In development: no LUT files yet. Not an official ACES or Academy product.
+
+## Documents
+
+- [README](README.md): what the repository is and its status
+- [Agent rules](AGENTS.md): the rules every change follows
+- [Third-party material](THIRD_PARTY.md): versions, licences and sources
+- [Notice](NOTICE): the works the files are baked from
+- [Contributing](CONTRIBUTING.md): how to report a problem
+- [Changelog](CHANGELOG.md)

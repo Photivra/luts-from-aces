@@ -1,0 +1,5 @@
+3d1d3016c098d1af7d7dd540417f0aead530b4832caf22499b7be96d6c5dd3f4  Apple Log | resolve_cube | 33
+347943fd669f4457557cd89980c81431e375fcd10854257be69d389117fcfc48  Apple Log | resolve_cube | 65
+b8f5d981f6e536ea0938729e8a87b9360cde945db62f700c8a6ea01ec51e26ea  S-Log3 S-Gamut3.Cine | resolve_cube | 33
+652fc3c7e7d4d4043e024d0b8dea418cf08d5ddc7c6733adef880f652a777870  ARRI LogC4 | resolve_cube | 33
+434e3dd777e817f7edc04141652ece28a7c7d083f49495a3c8f9dbc43d2a53cc  Apple Log | Academy/ASC Common LUT Format | 33
