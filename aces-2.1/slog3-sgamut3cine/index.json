@@ -1,0 +1,1091 @@
+{
+  "library": "1.0.0",
+  "config": "studio-config-v5.0.0_aces-v2.1_ocio-v2.6",
+  "opencolorio": "2.6.0",
+  "input": {
+    "name": "slog3-sgamut3cine",
+    "colorspace": "S-Log3 S-Gamut3.Cine"
+  },
+  "files": [
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 970748,
+      "sha256": "19b5a7269bb6a3b2509006278f6402a73a17aa0940da49a0265640be5b2cbd2a",
+      "error": {
+        "mean": 0.916,
+        "p99": 6.39,
+        "max": 180.301
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 11535165,
+      "sha256": "6226fb246e7df82e1f5a3da98f406548226d7fee62dbcbd40ba81a80cbb16741",
+      "error": {
+        "mean": 0.266,
+        "p99": 2.119,
+        "max": 176.725
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7415324,
+      "sha256": "476991782ecd434eba3cbe114666a049ed55a2806b6c7c497ee4f41dcb829aec",
+      "error": {
+        "mean": 0.266,
+        "p99": 2.119,
+        "max": 176.725
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_display-p3-hdr_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970748,
+      "sha256": "db6abbbb7a60be3b50409bd4dd85ce6a7b485c9fe260b0b2cebfff6b410c669a",
+      "error": {
+        "mean": 0.778,
+        "p99": 5.395,
+        "max": 87.4
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_display-p3-hdr_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535169,
+      "sha256": "5dab49dbe32ae08f26a6a9a94a2b056feb26874f958cb2e2e73e88fda049a64d",
+      "error": {
+        "mean": 0.211,
+        "p99": 1.695,
+        "max": 26.804
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_display-p3-hdr_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415324,
+      "sha256": "5f03eb97597a5ca9d4118b4844434cc0e3f1eb8e2ed5af72caf835dfdcdad5bd",
+      "error": {
+        "mean": 0.211,
+        "p99": 1.695,
+        "max": 26.805
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_display-p3_aces2-sdr-100nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 970738,
+      "sha256": "0fe0cebb69fd61c53e05835d0a952962da8b4a05712269cfcf9569adac8fadb2",
+      "error": {
+        "mean": 0.703,
+        "p99": 4.646,
+        "max": 74.502
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_display-p3_aces2-sdr-100nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 11535157,
+      "sha256": "6b29f72cf32f534b2b5da2b83cb991d5f576e1ce05251f09976e71c308f93127",
+      "error": {
+        "mean": 0.191,
+        "p99": 1.472,
+        "max": 45.774
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_display-p3_aces2-sdr-100nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 7415314,
+      "sha256": "dc0bbdf924f7dde36d9cfa70d63dd4d26b99b6f9c1a2c265f20220cb4af22fe8",
+      "error": {
+        "mean": 0.191,
+        "p99": 1.472,
+        "max": 45.775
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_g22-rec709_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970754,
+      "sha256": "43fc93812bff47170a33f7af1f15545fa6862dfe53fb7ce6b3c5fd300cc99e26",
+      "error": {
+        "mean": 0.877,
+        "p99": 6.092,
+        "max": 84.362
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_g22-rec709_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535173,
+      "sha256": "ff2446ca37d2e6a5db856483fb75c16dfbab63e4f69a0eec7c9cc9b8ed6ab96f",
+      "error": {
+        "mean": 0.292,
+        "p99": 2.03,
+        "max": 32.769
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_g22-rec709_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415330,
+      "sha256": "3f499344406f157c2a5c9d65d842359cfad83fa9f0e59c16a583fefa3aecd80e",
+      "error": {
+        "mean": 0.292,
+        "p99": 2.029,
+        "max": 32.77
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_g26-p3d65_aces2-sdr-100nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 970750,
+      "sha256": "9b8f8b0ea37e35d2fee1428d9989bcfc83e4c3647c635407ecfb74aefdd61723",
+      "error": {
+        "mean": 1.042,
+        "p99": 5.417,
+        "max": 102.805
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_g26-p3d65_aces2-sdr-100nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 11535169,
+      "sha256": "959bb5ad0c87a5c29314e8a5c246d21723bfab501060313950343f87ea48581f",
+      "error": {
+        "mean": 0.39,
+        "p99": 2.898,
+        "max": 55.994
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_g26-p3d65_aces2-sdr-100nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 7415326,
+      "sha256": "7890b09d0b9a56b14bc12360f5da74319c09de4cc5437a04a59dbf52113b07f8",
+      "error": {
+        "mean": 0.39,
+        "p99": 2.898,
+        "max": 55.993
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_g26-p3d65_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970752,
+      "sha256": "e6886a69ce87f0310ab3348a8da2e1691db9820b8e4fa228eecb5e9e0a668c69",
+      "error": {
+        "mean": 1.015,
+        "p99": 5.471,
+        "max": 135.914
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_g26-p3d65_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535173,
+      "sha256": "2a141ee5fc1fbfd1ebf45321338e171a0dfe5cfdb1400d66cf03568ace6326a8",
+      "error": {
+        "mean": 0.354,
+        "p99": 2.067,
+        "max": 54.112
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_g26-p3d65_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415328,
+      "sha256": "1504ec556a658ce76d52a0bac66a3a408a839f3ac19304c47d7760bf4e59174a",
+      "error": {
+        "mean": 0.354,
+        "p99": 2.067,
+        "max": 54.112
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 971201,
+      "sha256": "dad446d895b0418980f9624e69a46e97cc07fb63574d06d84e48592966d70cfa",
+      "error": {
+        "mean": 0.593,
+        "p99": 3.095,
+        "max": 64.458
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 12282402,
+      "sha256": "7323be812f1740425d84a1585b240fe8b44dbc016636504412a5ac8ff7f7cbff",
+      "error": {
+        "mean": 0.19,
+        "p99": 1.139,
+        "max": 40.062
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7418774,
+      "sha256": "1b345330be858a76b6331b58ca21d7d35a27514427ff647ca32730a1dd4dc75f",
+      "error": {
+        "mean": 0.19,
+        "p99": 1.139,
+        "max": 40.062
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 971199,
+      "sha256": "31b3403415aef42c50a857391e1368d8c98648bb2c03d8e18c3943cf05320f44",
+      "error": {
+        "mean": 0.592,
+        "p99": 3.428,
+        "max": 41.589
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 12282419,
+      "sha256": "a18efb8dc1c804d2592c2c7259425895a9b31e034b613684dc2c776fdada518a",
+      "error": {
+        "mean": 0.222,
+        "p99": 1.509,
+        "max": 29.38
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7418772,
+      "sha256": "fe50fcfc9203554a00a0f9fa8bbfa9f7951cce3595f59b1fc82dcedb20b434bd",
+      "error": {
+        "mean": 0.222,
+        "p99": 1.509,
+        "max": 29.38
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-1000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 970746,
+      "sha256": "629d8faa621baa90775ff7ab5d97f03d5a23df725f44c5b897ccbc27be96c83f",
+      "error": {
+        "mean": 0.549,
+        "p99": 2.887,
+        "max": 152.694
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-1000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 11535183,
+      "sha256": "82d8e7181a79f6dd5110f8b8b4dcb6059bf6d4698da8567bae7c2040f1da16be",
+      "error": {
+        "mean": 0.205,
+        "p99": 1.417,
+        "max": 51.855
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-1000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 7415322,
+      "sha256": "447a98ee3ce81d6f4a0f838fdc549153ec555a44c7c46f52b7edc54e7bb19538",
+      "error": {
+        "mean": 0.205,
+        "p99": 1.417,
+        "max": 51.855
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-2000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 971374,
+      "sha256": "e25c540fa9db61c7fa6764a93960d396d565c86b566324e5864c6b1be4fa284b",
+      "error": {
+        "mean": 0.566,
+        "p99": 3.383,
+        "max": 44.394
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-2000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 12282419,
+      "sha256": "36f960611a08d7527cb1a443e54eb32aec236089379ccc6be975edd92cabbd79",
+      "error": {
+        "mean": 0.217,
+        "p99": 1.517,
+        "max": 22.831
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-2000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 7420138,
+      "sha256": "1078cf31f929e467d64339a5587acb09e0d0b598e181b4cc00e3799688784f1a",
+      "error": {
+        "mean": 0.217,
+        "p99": 1.517,
+        "max": 22.831
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-2000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 970746,
+      "sha256": "cf4625a39923cbb1d19cd6531dcc9f1ded980d0d652e91bef8cae4af9a840347",
+      "error": {
+        "mean": 0.533,
+        "p99": 2.982,
+        "max": 153.062
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-2000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 11535172,
+      "sha256": "d12d5b092245e6eb5d80ccc65d8dab28a9422bd56cd1126003f5b515bc62b3b4",
+      "error": {
+        "mean": 0.203,
+        "p99": 1.481,
+        "max": 62.818
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-2000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 7415322,
+      "sha256": "e135352e91e886ae383d482109a163a643e7edd4d8a42ecb6f373d78640ca2ea",
+      "error": {
+        "mean": 0.203,
+        "p99": 1.481,
+        "max": 62.818
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-4000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 971467,
+      "sha256": "162a1b974228f0aa34c0fbfa264c172c150975a9d2320701bb6c51175c56bc01",
+      "error": {
+        "mean": 0.579,
+        "p99": 3.389,
+        "max": 34.117
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-4000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 12282419,
+      "sha256": "173ba7f288ad1fba0123f189e3b9f9ee1e7637f3ab1ade089bb18eecfa281ac4",
+      "error": {
+        "mean": 0.227,
+        "p99": 1.543,
+        "max": 19.424
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-4000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 7420880,
+      "sha256": "9d82560eadd0950100770663a78daef7d2a95f6833ba3136ac2d098a5112ae72",
+      "error": {
+        "mean": 0.227,
+        "p99": 1.543,
+        "max": 19.424
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-4000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 970746,
+      "sha256": "7701cb43fd3a908e4a6d86128148d405151c36edf94144b2132d7fa0f5b89049",
+      "error": {
+        "mean": 0.546,
+        "p99": 3.051,
+        "max": 117.249
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-4000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 11535173,
+      "sha256": "f4634fab4e7f084f03e7ee2f259d15d90eba2514ed57ed1869c3c953a8fd3822",
+      "error": {
+        "mean": 0.213,
+        "p99": 1.547,
+        "max": 25.197
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-4000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 7415322,
+      "sha256": "fb5db9c40390eecfecc26f0dafb3386af8f13b57c85c7ef8d36732ee12c58535",
+      "error": {
+        "mean": 0.213,
+        "p99": 1.547,
+        "max": 25.197
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-500nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 971064,
+      "sha256": "d6b751c3a2f6f94f7605b6ca1b4f9e0c9acd0932c2d0eecefce4437f310d4c13",
+      "error": {
+        "mean": 0.6,
+        "p99": 3.423,
+        "max": 41.953
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-500nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 12282417,
+      "sha256": "6bdbb079f375c19135bf52db5c00884780514e181ddba276022a5d5c4cbe10b7",
+      "error": {
+        "mean": 0.22,
+        "p99": 1.476,
+        "max": 29.043
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-500nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 7417780,
+      "sha256": "fda74b5ade7b173f000d5a13e7015f2f73fdc408ca29f20f336c28bff3d29a7d",
+      "error": {
+        "mean": 0.22,
+        "p99": 1.476,
+        "max": 29.043
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-500nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 970744,
+      "sha256": "bad7d41781f1101fe359d1372106056ad6ef871fe3e3b71710b432917e105d87",
+      "error": {
+        "mean": 0.557,
+        "p99": 2.841,
+        "max": 165.29
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-500nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 11535181,
+      "sha256": "467b697728849b5db53a6e9bfe63d01d27a511996e606d2b8903f63dcd5e199e",
+      "error": {
+        "mean": 0.203,
+        "p99": 1.368,
+        "max": 81.683
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-hdr-500nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 7415320,
+      "sha256": "dee042dc7f1bf8bd31d48029377a5590a4d5d4c334db8d13d669a8037d102937",
+      "error": {
+        "mean": 0.203,
+        "p99": 1.367,
+        "max": 81.683
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970742,
+      "sha256": "f3fabd7507737b875932d897c668a99d8027838bcc1bf9ba689f2667684e5f8a",
+      "error": {
+        "mean": 0.659,
+        "p99": 3.402,
+        "max": 37.531
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535180,
+      "sha256": "315df0390335d4503bb2331ec6f98460bb0bd8ad7c5050bc6976715cb44f0379",
+      "error": {
+        "mean": 0.233,
+        "p99": 1.512,
+        "max": 13.354
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec2100-pq_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415318,
+      "sha256": "f5c68f6b75760bbac04379fabe65a9142f72e7babe73618cf6aa0316a10a45dc",
+      "error": {
+        "mean": 0.233,
+        "p99": 1.513,
+        "max": 13.355
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec709_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970752,
+      "sha256": "484061ffbc5f0152fef64681d650e3720aca73e9491ac152d9fa886d0032a611",
+      "error": {
+        "mean": 1.023,
+        "p99": 6.252,
+        "max": 98.072
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec709_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535171,
+      "sha256": "d18d52dc13e0a91d627cf15279eca1dfbf2b7a5fec9047d61d63fe89f8a20b02",
+      "error": {
+        "mean": 0.359,
+        "p99": 2.143,
+        "max": 40.492
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_rec709_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415328,
+      "sha256": "e1e54a3da0afb99ad1ead677f594164ade4aa313c5932b5bb208354e505119c0",
+      "error": {
+        "mean": 0.359,
+        "p99": 2.143,
+        "max": 40.492
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_srgb_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970728,
+      "sha256": "64a94cf1c213fcb875debd64414d99f204f7f7178a3cfe6d05def2d9ef6274c5",
+      "error": {
+        "mean": 0.91,
+        "p99": 6.618,
+        "max": 84.296
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_srgb_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535147,
+      "sha256": "ec88a4394bcc6393ce45cfc2b9ce2b843a42a4daa5686342092c56dbd0a28236",
+      "error": {
+        "mean": 0.251,
+        "p99": 2.083,
+        "max": 31.893
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_srgb_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415304,
+      "sha256": "842619d9a6c202729dde9b34f6d1c81beeaf68c444ee52609238df8b1bd00ca1",
+      "error": {
+        "mean": 0.251,
+        "p99": 2.083,
+        "max": 31.892
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 970746,
+      "sha256": "f59ed03a4c34ba042ac4e66fab10c28d8f3f9ce61dc114fb613935fea3d6362a",
+      "error": {
+        "mean": 0.8,
+        "p99": 5.491,
+        "max": 153.862
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 11535183,
+      "sha256": "7212c5066c023e4fc38a836c6de5fa5f463f156d17f8a9d3ca7b1e22b472f04c",
+      "error": {
+        "mean": 0.313,
+        "p99": 2.139,
+        "max": 175.586
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7415322,
+      "sha256": "e77645f08a3dca14c616bd04ab02a29ec653a13f93e8952544cf13081a3b93e8",
+      "error": {
+        "mean": 0.313,
+        "p99": 2.14,
+        "max": 175.586
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-108nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 970744,
+      "sha256": "e89af9e2cd039db4b1b9605ded4c94ceaa9cabdd94b71502c0ab513085ea1d26",
+      "error": {
+        "mean": 0.563,
+        "p99": 3.216,
+        "max": 123.369
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-108nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 11535182,
+      "sha256": "215460b2c9573a89bec6ae05c4705c100cefa2264e8ef72aa9831549e2f9f6ad",
+      "error": {
+        "mean": 0.196,
+        "p99": 1.24,
+        "max": 104.716
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-108nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 7415320,
+      "sha256": "ee4a907157fe1473bb201fefd23c10b061a9521b07ea301faf24a1f92645048b",
+      "error": {
+        "mean": 0.195,
+        "p99": 1.24,
+        "max": 104.716
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 970746,
+      "sha256": "3a9ae9391b9c58f28d3137843fe4be8097bab7d69313c9d1ff5b93a23d4d7fb7",
+      "error": {
+        "mean": 0.794,
+        "p99": 5.577,
+        "max": 185.796
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 11534988,
+      "sha256": "bbd51a2117ac1953434be0912bf94f638e8ee39bfe36367eb8cb6dfa9b61d4a0",
+      "error": {
+        "mean": 0.305,
+        "p99": 2.145,
+        "max": 164.646
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 7415322,
+      "sha256": "10d3bf4e71698dd149c616202347674cf52a4c23ad8c2a0e3825f1640edcc3aa",
+      "error": {
+        "mean": 0.305,
+        "p99": 2.145,
+        "max": 164.646
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 970746,
+      "sha256": "b2ed563e4cb2b8a09398e6baeae5ce985bb039bc7e0b76f323d5272041ea8fb3",
+      "error": {
+        "mean": 0.839,
+        "p99": 5.887,
+        "max": 204.259
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 11534988,
+      "sha256": "4f364227849999c9e6019ead8cbed8dd7e322d611d3b79382d6fa0cbc4c34008",
+      "error": {
+        "mean": 0.32,
+        "p99": 2.204,
+        "max": 104.096
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 7415322,
+      "sha256": "95e96b24fe748a8aae10daf25d1385f755fddcb2b3c921a11145f128ce56323c",
+      "error": {
+        "mean": 0.32,
+        "p99": 2.204,
+        "max": 104.096
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-500nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 970744,
+      "sha256": "88a822bd95df289bbf6aab3063952f533e776c29acddbb2217124e1d0ea13bdf",
+      "error": {
+        "mean": 0.779,
+        "p99": 4.966,
+        "max": 159.469
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-500nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 11535181,
+      "sha256": "555e964b786afa61e79fffb0b1aaf8dc83cc8b48ef9617e142868fb339222213",
+      "error": {
+        "mean": 0.297,
+        "p99": 1.94,
+        "max": 150.878
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-hdr-500nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 7415320,
+      "sha256": "fdedf1bcf51ad7ffb306192a6de9ba32de8ce42e043b02bbda65cb2dce899409",
+      "error": {
+        "mean": 0.297,
+        "p99": 1.94,
+        "max": 150.878
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970746,
+      "sha256": "c720e3e06a6fbb23eda1a5e12a1e1c4fe65e690d1628914733316e3f4c4773f0",
+      "error": {
+        "mean": 0.771,
+        "p99": 4.157,
+        "max": 123.666
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535185,
+      "sha256": "e99dfa0af6f5157ae31edb04859ea40c0df2cc56dd6f58db290fff76c4283ed9",
+      "error": {
+        "mean": 0.273,
+        "p99": 1.759,
+        "max": 53.141
+      }
+    },
+    {
+      "path": "aces-2.1/slog3-sgamut3cine/slog3-sgamut3cine_to_st2084-p3d65_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "S-Log3 S-Gamut3.Cine",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415322,
+      "sha256": "f446262e4f7cf897806a088fc054ba944069f8d21a052109e5f88c1edcc12429",
+      "error": {
+        "mean": 0.273,
+        "p99": 1.759,
+        "max": 53.141
+      }
+    }
+  ]
+}

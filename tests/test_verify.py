@@ -76,6 +76,18 @@ def test_an_unlisted_lut_file_is_reported_and_other_files_are_not(copy, capsys):
     ]
 
 
+def test_a_folder_readme_must_be_what_build_writes(copy, capsys):
+    readme = copy / "aces-2.1/apple-log/README.md"
+    readme.write_text(readme.read_text("utf-8") + "edited by hand\n", encoding="utf-8")
+    (copy / "aces-2.1/arri-logc4/README.md").unlink()
+    assert verify.main([], root=copy) == 1
+    assert errors(capsys) == [
+        "verify.py: aces-2.1/apple-log/README.md: differs from what build.py writes",
+        "verify.py: aces-2.1/arri-logc4/README.md: missing",
+        "verify.py: 2 problems",
+    ]
+
+
 def test_root_indexes_are_checked_only_for_a_whole_check(copy, capsys):
     (copy / "SHA256SUMS").unlink()
     with (copy / "index.md").open("a") as file:

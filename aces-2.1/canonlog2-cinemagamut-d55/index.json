@@ -1,0 +1,1091 @@
+{
+  "library": "1.0.0",
+  "config": "studio-config-v5.0.0_aces-v2.1_ocio-v2.6",
+  "opencolorio": "2.6.0",
+  "input": {
+    "name": "canonlog2-cinemagamut-d55",
+    "colorspace": "CanonLog2 CinemaGamut D55"
+  },
+  "files": [
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 970758,
+      "sha256": "8185c1342bedeca4a33b3630fd5dbc60105a2dc311c4b44dc28c3335626c393a",
+      "error": {
+        "mean": 1.197,
+        "p99": 9.133,
+        "max": 144.003
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 11535181,
+      "sha256": "cbd5d7c6a04c30d4677c953d304ab73f3cf5ebb23aaaa437377e2dfb341c482e",
+      "error": {
+        "mean": 0.36,
+        "p99": 3.22,
+        "max": 153.804
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7415334,
+      "sha256": "f4a86d0f7ad5bc81e87fad8c983c9ab3d7051dfd7fcff5caf4b322de85df8b89",
+      "error": {
+        "mean": 0.36,
+        "p99": 3.22,
+        "max": 153.804
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3-hdr_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970758,
+      "sha256": "2965b73bdd97908123b3a33f0395c91e5ed5a84020fb76975bfde08e4bc5a017",
+      "error": {
+        "mean": 1.087,
+        "p99": 7.991,
+        "max": 53.904
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3-hdr_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535185,
+      "sha256": "deb4d9c9c4ebb2c1af6901c1cbcee6e3ef0f5aefb6c8e18ae5e61b56d0892fdb",
+      "error": {
+        "mean": 0.305,
+        "p99": 2.616,
+        "max": 39.642
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3-hdr_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415334,
+      "sha256": "d7d4d19d32f9c0cf126192cf79a35e00ddd21ec70ac249db1fc7f44ff2addd8c",
+      "error": {
+        "mean": 0.305,
+        "p99": 2.616,
+        "max": 39.643
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3_aces2-sdr-100nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 970748,
+      "sha256": "b643f386ae5b8f48db31cba3d1d8f4fe3d34924eb6474885e117456d8af2c6f6",
+      "error": {
+        "mean": 0.975,
+        "p99": 6.611,
+        "max": 80.854
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3_aces2-sdr-100nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 11535173,
+      "sha256": "ce37fb9951cf7f9c1ccde0317b7a6dcfa0705263d1be129ef32cd3802c439a0d",
+      "error": {
+        "mean": 0.274,
+        "p99": 2.2,
+        "max": 54.461
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3_aces2-sdr-100nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 7415324,
+      "sha256": "d7df772ea35b1f35aaf7475440b86f11a7d6122d82e1cb0bcc1b333acac96b13",
+      "error": {
+        "mean": 0.274,
+        "p99": 2.2,
+        "max": 54.46
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g22-rec709_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970764,
+      "sha256": "9dbf6e4bccaf96bb0bbdda91fe0654c2f9a890511b97998ce35ef638336bc1fe",
+      "error": {
+        "mean": 1.289,
+        "p99": 9.214,
+        "max": 57.711
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g22-rec709_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535189,
+      "sha256": "d4748823efe8c309e314183780ad68e2be71993ca9c609ef31b015cbc9748231",
+      "error": {
+        "mean": 0.401,
+        "p99": 3.114,
+        "max": 46.036
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g22-rec709_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415340,
+      "sha256": "a4deb93017fcdeb6801d26e75c2dd999b0f9669a8754aac23c9610fd61de2c00",
+      "error": {
+        "mean": 0.401,
+        "p99": 3.114,
+        "max": 46.036
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g26-p3d65_aces2-sdr-100nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 970760,
+      "sha256": "5978792a41fa3eba8b2f06946ac53015b3b983372861e1bbdf86142a052b2c21",
+      "error": {
+        "mean": 1.01,
+        "p99": 6.096,
+        "max": 87.963
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g26-p3d65_aces2-sdr-100nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 11534990,
+      "sha256": "d13f220731bf57b0af1db7093daaf05a157efb20be0f25fc7578375f2238f94e",
+      "error": {
+        "mean": 0.358,
+        "p99": 2.221,
+        "max": 53.351
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g26-p3d65_aces2-sdr-100nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 7415336,
+      "sha256": "acee4eaad29f07c51ea3c9a3dcb49c22dda204eac699a5bc79659769ca1e71d2",
+      "error": {
+        "mean": 0.358,
+        "p99": 2.221,
+        "max": 53.351
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g26-p3d65_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970762,
+      "sha256": "6ca3e4c99fd81202e77974319ddc4097b4e7e368125cde24b0f81860f47797cf",
+      "error": {
+        "mean": 1.23,
+        "p99": 7.769,
+        "max": 65.06
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g26-p3d65_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535189,
+      "sha256": "2ee2d05228087d026bb776337194f6eb798c8d1da6858d241f5528358f8d307c",
+      "error": {
+        "mean": 0.403,
+        "p99": 2.666,
+        "max": 50.013
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g26-p3d65_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415338,
+      "sha256": "bdb47ab0e08dfcdaf53f2a96bdab85c73348c1ab5b4bfc208243aa8a5485d1ce",
+      "error": {
+        "mean": 0.403,
+        "p99": 2.666,
+        "max": 50.012
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 971106,
+      "sha256": "2e08449cc5298ffad808eecb741772d694abb8a927558109bfef671646b95164",
+      "error": {
+        "mean": 0.752,
+        "p99": 4.343,
+        "max": 53.106
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 12283003,
+      "sha256": "e0c771292b95d96048819e91002c3e68db4882e0c024f253b70c84f1b5c756ff",
+      "error": {
+        "mean": 0.218,
+        "p99": 1.483,
+        "max": 44.52
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7418194,
+      "sha256": "002d8006d711ecc28a6bcbee8a46cfb54aabdbec76296e264b30a62cf468cc75",
+      "error": {
+        "mean": 0.218,
+        "p99": 1.483,
+        "max": 44.521
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 971104,
+      "sha256": "e5dd893d6b8df95e99d71d1b2e0200869b5db7cc8e6ef60796d382ee834d36ec",
+      "error": {
+        "mean": 0.792,
+        "p99": 3.986,
+        "max": 34.136
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 12283016,
+      "sha256": "40d138300dc4a11ba17c68b6b95e280c58da744935581d4d55257cc57eba3063",
+      "error": {
+        "mean": 0.231,
+        "p99": 1.49,
+        "max": 30.977
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7418192,
+      "sha256": "93eaeb29bf0ec98153009b261b082ae334e03d68961b76ea8040e9620f0d593d",
+      "error": {
+        "mean": 0.231,
+        "p99": 1.49,
+        "max": 30.977
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-1000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 970756,
+      "sha256": "06699979475cc6ab2d718f6ceeed5e6770d1838a2477447502706f689c43f93e",
+      "error": {
+        "mean": 0.696,
+        "p99": 3.264,
+        "max": 162.018
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-1000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 11535174,
+      "sha256": "8242f5d4efcf41c863dacba3671d221dfa4fcad2b6e61a864aba73e77c554cff",
+      "error": {
+        "mean": 0.198,
+        "p99": 1.174,
+        "max": 44.726
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-1000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 7415332,
+      "sha256": "52d88755cf364f988dfd37afed11698678653c2474543bb2bb946efc0d8addbd",
+      "error": {
+        "mean": 0.198,
+        "p99": 1.174,
+        "max": 44.725
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-2000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 971220,
+      "sha256": "7544a267a1f076fdaf2130db666196444b13f25bd191fd5e10737764c63f06b4",
+      "error": {
+        "mean": 0.759,
+        "p99": 3.977,
+        "max": 40.678
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-2000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 12283017,
+      "sha256": "ec696df615116735a6f27b3ea8e37700c19c3f9e2847c26eb68b62346bde2b85",
+      "error": {
+        "mean": 0.22,
+        "p99": 1.458,
+        "max": 29.365
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-2000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 7419110,
+      "sha256": "4757fb40c27bbd71e494e7342e081798d9409d76eab55613a883c733262f2d99",
+      "error": {
+        "mean": 0.22,
+        "p99": 1.458,
+        "max": 29.365
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-2000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 970756,
+      "sha256": "dcebad4c56b6ded9f3899139f8214be691c5209d30aab9f4579d321d382e081b",
+      "error": {
+        "mean": 0.67,
+        "p99": 3.275,
+        "max": 152.848
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-2000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 11535185,
+      "sha256": "1730ebeed35f48b1b9c904fda724d1475ac504547698ff46ca4db8b4b50dfb6b",
+      "error": {
+        "mean": 0.191,
+        "p99": 1.151,
+        "max": 44.279
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-2000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 7415332,
+      "sha256": "71385ec5cd98d79c30aee77f8f079feeb93b610e7bb7b5e4ab987f5615225dd1",
+      "error": {
+        "mean": 0.191,
+        "p99": 1.151,
+        "max": 44.279
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-4000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 971286,
+      "sha256": "5c42fa139931068afe7861b5be59c9591fca41a01e8d6bec16d6abfb86a705a4",
+      "error": {
+        "mean": 0.793,
+        "p99": 4.025,
+        "max": 42.29
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-4000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 12283017,
+      "sha256": "98d396235c64bd300b76be8f7198432178e5d978c4444b95e9175e7499c1d179",
+      "error": {
+        "mean": 0.233,
+        "p99": 1.502,
+        "max": 21.351
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-4000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 7419695,
+      "sha256": "040bf32950f5953d679b24a96c538c5dcb298bbf2c781ccc315702b6776f069b",
+      "error": {
+        "mean": 0.233,
+        "p99": 1.502,
+        "max": 21.351
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-4000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 970756,
+      "sha256": "61761e1537c328f7887e996ffda7bf19db2484af8ac380b0085f892de05db673",
+      "error": {
+        "mean": 0.691,
+        "p99": 3.308,
+        "max": 155.739
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-4000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 11535188,
+      "sha256": "3352379617e49128e6d78f7ec92358128a56f23376a36cbca255403f6c061ec2",
+      "error": {
+        "mean": 0.204,
+        "p99": 1.209,
+        "max": 29.976
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-4000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 7415332,
+      "sha256": "f57b29b09cade925fc87e11a910e341910b74131393c9de671db472dfd3cd22e",
+      "error": {
+        "mean": 0.204,
+        "p99": 1.21,
+        "max": 29.976
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-500nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 971001,
+      "sha256": "1a09f26ddcf6762b27288c33ec30c3d09272baed9aade1b15177f27d7d2d905b",
+      "error": {
+        "mean": 0.803,
+        "p99": 3.945,
+        "max": 27.771
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-500nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 12283015,
+      "sha256": "dc9a34958a0007b49fd6f6e8a00f87faec75ea0a76c4391d86ff6e82244f2e87",
+      "error": {
+        "mean": 0.233,
+        "p99": 1.47,
+        "max": 28.387
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-500nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 7417351,
+      "sha256": "afddb3feb87383765809e939daae214d99db154049f80703987dd14e15f468ca",
+      "error": {
+        "mean": 0.233,
+        "p99": 1.47,
+        "max": 28.388
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-500nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 970754,
+      "sha256": "9476d084e5db072cb7f600811b17d86b2233b4e175582129f07ee353c79695b4",
+      "error": {
+        "mean": 0.71,
+        "p99": 3.25,
+        "max": 167.671
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-500nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 11534999,
+      "sha256": "9c6b047427ddcaeab2b9f73af0feff82870edd465f6bfe666b0945c642588ade",
+      "error": {
+        "mean": 0.2,
+        "p99": 1.183,
+        "max": 70.189
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-hdr-500nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 7415330,
+      "sha256": "b8ef98738686e1cc98ac5450e0e52aa99a5fca452d279e075a345597f5f38910",
+      "error": {
+        "mean": 0.2,
+        "p99": 1.183,
+        "max": 70.189
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970752,
+      "sha256": "f08fa503b6b5a831d30a45ae5bd8cf9965a5e8fe1c10da7fdb4acd863374a321",
+      "error": {
+        "mean": 0.902,
+        "p99": 4.112,
+        "max": 30.941
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535194,
+      "sha256": "ff4c8701fe94495c0fca8cb828b39ad34551decdb3bb3d9c59eb090eb485c687",
+      "error": {
+        "mean": 0.258,
+        "p99": 1.51,
+        "max": 19.046
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415328,
+      "sha256": "01a0eed1cfc1449f62de992df8f8faa19929c30a74ba8813746cdb7df4f4334e",
+      "error": {
+        "mean": 0.258,
+        "p99": 1.51,
+        "max": 19.046
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec709_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970762,
+      "sha256": "c05a67b9686e5e41fe8c0524d8efeb48ad2a94b10e62b1653c3582aea9316b88",
+      "error": {
+        "mean": 1.349,
+        "p99": 9.348,
+        "max": 66.647
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec709_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535187,
+      "sha256": "9962fcaf0143872444b45febe7858ba3fa1ad9742d7b72b58e5212ba03db9f7c",
+      "error": {
+        "mean": 0.443,
+        "p99": 3.179,
+        "max": 52.58
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec709_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415338,
+      "sha256": "c07d2e26a13001e4ebc4e07a8953b4ad3d1df2e5083a7f7724ac4a4759ef23d0",
+      "error": {
+        "mean": 0.443,
+        "p99": 3.179,
+        "max": 52.58
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_srgb_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970738,
+      "sha256": "0cab5fe89e8914246d88a7a5dea387d612c13d0adca82d1e741ed615af25662b",
+      "error": {
+        "mean": 1.345,
+        "p99": 10.04,
+        "max": 65.096
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_srgb_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535163,
+      "sha256": "6cbb1e9b0dd3c00a1403287b4d21d1fffba33bcef6c21b66dc6fefb67c8f9981",
+      "error": {
+        "mean": 0.383,
+        "p99": 3.301,
+        "max": 49.63
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_srgb_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415314,
+      "sha256": "d9df9b2f0a2f23f9e359d94b3624c4e72df1b1e0574ce2eb3cc2d40f6e632d21",
+      "error": {
+        "mean": 0.383,
+        "p99": 3.301,
+        "max": 49.63
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 970756,
+      "sha256": "9d27affe61ea44cee85dcc4599a1477f57d8dd6bfe7f294e59d9e412277d3036",
+      "error": {
+        "mean": 1.155,
+        "p99": 7.378,
+        "max": 157.771
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 11535001,
+      "sha256": "fd2d60b9ba4c41be9d7c0b9df4699e82f02bdd5968fb702394cedb188c0d0312",
+      "error": {
+        "mean": 0.358,
+        "p99": 2.59,
+        "max": 146.575
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7415332,
+      "sha256": "a53badb47fea6f6f1a1749762185977921e16121224fb6ca64582005ef222a66",
+      "error": {
+        "mean": 0.358,
+        "p99": 2.59,
+        "max": 146.576
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-108nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 970754,
+      "sha256": "5e5b4aee424d4da2437392936c7d01074df2c4edfaf2a7b3f9e3fb0d9f9629bb",
+      "error": {
+        "mean": 0.784,
+        "p99": 4.085,
+        "max": 87.793
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-108nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 11535195,
+      "sha256": "ff2caf814df5e6dbe73e81d3ef4c99156344e113c4aa08086c841f1dc34c7e31",
+      "error": {
+        "mean": 0.23,
+        "p99": 1.43,
+        "max": 93.219
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-108nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 7415330,
+      "sha256": "a6ddab55f5f2cff9f5c8bc4757629785550c6865288d705b24563bdb3f6c1e82",
+      "error": {
+        "mean": 0.23,
+        "p99": 1.43,
+        "max": 93.219
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 970756,
+      "sha256": "f392cafb69e51f4b07eef81be48b18517392b4354cf1b4000214dcc407526438",
+      "error": {
+        "mean": 1.16,
+        "p99": 8.363,
+        "max": 149.334
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 11534591,
+      "sha256": "3a1816541d7c4af4b3f8bdcfab05ffa19bca0a81fb1b09d175f4db10fb938b91",
+      "error": {
+        "mean": 0.355,
+        "p99": 2.669,
+        "max": 159.726
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 7415332,
+      "sha256": "79774bb2046e0439bdd71a44b443d4da01f14b0b10b35994f82bb38ba9304804",
+      "error": {
+        "mean": 0.355,
+        "p99": 2.669,
+        "max": 159.726
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 970756,
+      "sha256": "985ac6e9f31f9884beee80838fc1fbb6e3975ba61b061ad64d13ea37c4810a1a",
+      "error": {
+        "mean": 1.248,
+        "p99": 9.117,
+        "max": 189.52
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 11535001,
+      "sha256": "49385e4ac9fe9d2e84d2c5cbf5e7fb3b82a3e0c2e8b507a7414ce20460b2376f",
+      "error": {
+        "mean": 0.382,
+        "p99": 2.824,
+        "max": 129.873
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 7415332,
+      "sha256": "e7d1f805feb610291c04d45e28520c4fa28b15e52f0b12cedef7d5e0dfd2d1da",
+      "error": {
+        "mean": 0.382,
+        "p99": 2.824,
+        "max": 129.873
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-500nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 970754,
+      "sha256": "ce8e5f933a47ee2cce25e6222e9cd3834c1844fd151fbc023947bd46ce7880a1",
+      "error": {
+        "mean": 1.097,
+        "p99": 6.336,
+        "max": 163.309
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-500nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 11535192,
+      "sha256": "8cbed24679a72c69f10ffe423f8fddc4f001425869405fc2a9a963fbd60e2a86",
+      "error": {
+        "mean": 0.337,
+        "p99": 2.227,
+        "max": 141.892
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-hdr-500nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 7415330,
+      "sha256": "206cf76efda43f634d5448e68c2c1f077e34f9947ace36f82737b93d6446e863",
+      "error": {
+        "mean": 0.337,
+        "p99": 2.226,
+        "max": 141.892
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970756,
+      "sha256": "26391dcf0e9c426c28d04e0fbc1bea17caf798d35cae10ab78f4d2d7a98416b7",
+      "error": {
+        "mean": 1.064,
+        "p99": 5.097,
+        "max": 68.132
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535198,
+      "sha256": "6189b59a723e84b70f0a2a380fa8b580e9ccb4b712055c1f69a81ee2c17d0dd6",
+      "error": {
+        "mean": 0.314,
+        "p99": 1.864,
+        "max": 48.852
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415332,
+      "sha256": "322c248d730185cc89c4c520cfae2ac6420232a1edd793d3c1c43890b2b4de8c",
+      "error": {
+        "mean": 0.314,
+        "p99": 1.864,
+        "max": 48.852
+      }
+    }
+  ]
+}

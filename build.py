@@ -490,8 +490,7 @@ def folder_readme(plan: Plan, source: Input, entries: list[dict]) -> str:
         "",
         "Error is against OpenColorIO's live transform, in 10-bit code values, as mean / 99th "
         "percentile / largest, on synthetic test colors with tetrahedral interpolation. "
-        "A baked LUT is an approximation; the Un-tone-mapped and Video (colorimetric) views are "
-        "much less exact than the ACES 2.0 views (docs/ACCURACY.md).",
+        "A baked LUT is an approximation (docs/ACCURACY.md).",
         "",
         "| File | Display | View | Format | Size | Error |",
         "| --- | --- | --- | --- | --- | --- |",
@@ -615,6 +614,7 @@ def llms_text(plan: Plan, indexes: list[dict]) -> str:
         "and verify.py",
         "- [Accuracy](docs/ACCURACY.md): how each file's error is measured and what was measured",
         "- [Platforms](docs/PLATFORMS.md): the reference platform and how far others differ",
+        "- [Releasing](docs/RELEASING.md): versions, the release workflow, using a file in an app",
         "- [Agent rules](AGENTS.md): the rules every change follows",
         "- [Third-party material](THIRD_PARTY.md): versions, licences and sources",
         "- [Notice](NOTICE): the works the files are baked from",

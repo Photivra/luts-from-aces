@@ -47,6 +47,8 @@ python -m pytest                 # unit tests with the 100% coverage gate
 python tools/check_repo.py       # repository checks
 python build.py --input apple-log   # bake one input folder (docs/BUILDING.md)
 python verify.py                 # the committed files against the indexes
+python tools/check_upstream.py   # newer OpenColorIO on PyPI? (exit 10 if so)
+python tools/release_notes.py 1.0.0   # is this version ready to release?
 ```
 
 ## Pull requests

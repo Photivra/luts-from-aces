@@ -1,0 +1,1091 @@
+{
+  "library": "1.0.0",
+  "config": "studio-config-v5.0.0_aces-v2.1_ocio-v2.6",
+  "opencolorio": "2.6.0",
+  "input": {
+    "name": "davinci-intermediate-widegamut",
+    "colorspace": "DaVinci Intermediate WideGamut"
+  },
+  "files": [
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 970768,
+      "sha256": "05349aa4478bb90278446c2483b9d58d6505d282aa10b4098ed1fe70b313720c",
+      "error": {
+        "mean": 1.094,
+        "p99": 9.112,
+        "max": 233.977
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 11535225,
+      "sha256": "d51957fe1b554172f4a84f2f0486f00fa25ae311a86b751d00104cce3fcbe817",
+      "error": {
+        "mean": 0.325,
+        "p99": 2.928,
+        "max": 198.716
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7415344,
+      "sha256": "792af6a0a6ca30bf88aa80653e9faa617284761fc253333478172ef1fd76777b",
+      "error": {
+        "mean": 0.325,
+        "p99": 2.928,
+        "max": 198.716
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_display-p3-hdr_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970768,
+      "sha256": "821b5e172e98b3461de562219efca461eb7bfae3633f0604ed14a96245ddd6de",
+      "error": {
+        "mean": 0.972,
+        "p99": 7.598,
+        "max": 107.416
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_display-p3-hdr_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535225,
+      "sha256": "27a9cec06f01bada93bb3629815d3392d9ca80671851d46098c4e1e2b8d76371",
+      "error": {
+        "mean": 0.271,
+        "p99": 2.423,
+        "max": 62.249
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_display-p3-hdr_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415344,
+      "sha256": "0a9109260dab234151bfce447491b3bfaa6f3a9b86ce2dbe5002f5cd7a6494dc",
+      "error": {
+        "mean": 0.271,
+        "p99": 2.423,
+        "max": 62.249
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_display-p3_aces2-sdr-100nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 970758,
+      "sha256": "6cf56f4754af385d402e66a4a2b9c0d2becec8e4757b45f0f3bbd6926ca2b10f",
+      "error": {
+        "mean": 0.873,
+        "p99": 6.313,
+        "max": 87.68
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_display-p3_aces2-sdr-100nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 11535215,
+      "sha256": "b44c6f2c2895ea699e79bc1b1ad31d4a8b3a5b4db0d995cc9fb0195b7d1454ac",
+      "error": {
+        "mean": 0.245,
+        "p99": 2.034,
+        "max": 63.586
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_display-p3_aces2-sdr-100nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 7415334,
+      "sha256": "0bdbaa94a4fc4870577dd7b253eb3638d2fde374b3bc25ad530472f6dd753aac",
+      "error": {
+        "mean": 0.245,
+        "p99": 2.034,
+        "max": 63.586
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_g22-rec709_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970774,
+      "sha256": "be5a5ff7c54a42a7ff7edcaceae622ea963874517254f6d37c790732a047c0e5",
+      "error": {
+        "mean": 1.145,
+        "p99": 8.821,
+        "max": 105.549
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_g22-rec709_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535231,
+      "sha256": "dc72a7f40a10b4319aedae40c91d92ddef2be3e1d78ed87a5020be46dff1b046",
+      "error": {
+        "mean": 0.357,
+        "p99": 2.853,
+        "max": 76.687
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_g22-rec709_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415350,
+      "sha256": "a3a455f16aea9b42a5085b78a0a03a1b723691df29ca493cab0096d606d011d3",
+      "error": {
+        "mean": 0.357,
+        "p99": 2.853,
+        "max": 76.687
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_g26-p3d65_aces2-sdr-100nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 970770,
+      "sha256": "1253a1d99791ecc9e79888741723bef21f5d68775c30c05b18241e0669317583",
+      "error": {
+        "mean": 1.001,
+        "p99": 5.856,
+        "max": 137.916
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_g26-p3d65_aces2-sdr-100nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 11535227,
+      "sha256": "5651476d88245889e0872e112cefcbbe2ca55d28971cfaae6f203e36cfb8c34b",
+      "error": {
+        "mean": 0.326,
+        "p99": 2.043,
+        "max": 93.557
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_g26-p3d65_aces2-sdr-100nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 7415346,
+      "sha256": "b32314236d7bfb8de770bc4ab8b76dbb02f63c165036d74c02b485b1d56f15ba",
+      "error": {
+        "mean": 0.326,
+        "p99": 2.043,
+        "max": 93.557
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_g26-p3d65_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970772,
+      "sha256": "b3c1c6a043d8ececb76e1bfc6b9928cda6c6d333b5dcce5482915adb51e51ee1",
+      "error": {
+        "mean": 1.124,
+        "p99": 7.318,
+        "max": 157.561
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_g26-p3d65_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535229,
+      "sha256": "fa197760f24340e95f29ccae12f21d0010daa5631fa483d60af391a0f709ff59",
+      "error": {
+        "mean": 0.358,
+        "p99": 2.445,
+        "max": 118.26
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_g26-p3d65_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415348,
+      "sha256": "550e42628f40ef06f6f86dfcb78f6ce62e491310359da451345f9d6be4df3f45",
+      "error": {
+        "mean": 0.358,
+        "p99": 2.445,
+        "max": 118.26
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 971220,
+      "sha256": "6303fee267fa17622feab58781d2d279342afe4556a4af15fc7d46a9bd8fabf9",
+      "error": {
+        "mean": 0.639,
+        "p99": 4.242,
+        "max": 77.17
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 12346413,
+      "sha256": "8b66139f922138885ea2d2841e72d11760005f70486b9f800d03d3679e08d3c3",
+      "error": {
+        "mean": 0.191,
+        "p99": 1.32,
+        "max": 50.633
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7418593,
+      "sha256": "6359c126f564811fb8807bc10f18e0996eca1bfdf0b6ddfe21c81ab272d68501",
+      "error": {
+        "mean": 0.191,
+        "p99": 1.32,
+        "max": 50.633
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 971218,
+      "sha256": "e8e12624a190de7d11907a03aa27d2694493ae2e1fd939a83eb046ed72d6b5fd",
+      "error": {
+        "mean": 0.613,
+        "p99": 3.33,
+        "max": 45.663
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 12346414,
+      "sha256": "74d3565a890b42a1497c7f245aae15b6bdd1f31866d583820d19df216432ffec",
+      "error": {
+        "mean": 0.19,
+        "p99": 1.315,
+        "max": 36.984
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7418591,
+      "sha256": "4460ff8a3d6a9300834f86f2d6a5b173d819d1e0c66ea948ff3a0a830cb93e17",
+      "error": {
+        "mean": 0.19,
+        "p99": 1.315,
+        "max": 36.983
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-1000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 970766,
+      "sha256": "f19b710e1db497a299df5caa667fe09db9ac2fa1d8d97aee36ce8db0290b6712",
+      "error": {
+        "mean": 0.553,
+        "p99": 2.711,
+        "max": 151.188
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-1000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 11535204,
+      "sha256": "b45c77ffc6aa1395505121ea9acca573389576a05f96f0b61ae5740f28f43387",
+      "error": {
+        "mean": 0.167,
+        "p99": 1.084,
+        "max": 87.703
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-1000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 7415342,
+      "sha256": "9eb4c7b49c880d4d21f9aca5e511bcbdc824746fc8dac1cc66ba6b3c45639af2",
+      "error": {
+        "mean": 0.167,
+        "p99": 1.085,
+        "max": 87.703
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-2000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 971365,
+      "sha256": "0a1da8976108aff755d7d31c059d9fdc7bf69ceba9ab0373b290765c4c5b9a90",
+      "error": {
+        "mean": 0.578,
+        "p99": 3.23,
+        "max": 48.467
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-2000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 12346414,
+      "sha256": "53c027e856968ec39cd4f8c351fbb827a6e0fd88df83337110e5ff6e9b93e3c3",
+      "error": {
+        "mean": 0.179,
+        "p99": 1.301,
+        "max": 30.526
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-2000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 7419726,
+      "sha256": "d4c98765f122933341c5fc83453f2f9d015c2297b2b9af2957a42e501756527f",
+      "error": {
+        "mean": 0.179,
+        "p99": 1.302,
+        "max": 30.526
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-2000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 970766,
+      "sha256": "7b659ff08bb50feae6471dffaa879add38a2c1db4c987df56c3aa8582f7a3720",
+      "error": {
+        "mean": 0.526,
+        "p99": 2.634,
+        "max": 151.186
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-2000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 11535207,
+      "sha256": "2a933329ca6358bfcfd60aad37ccc1cd063d91f498c4dea654467f27ca4b42f8",
+      "error": {
+        "mean": 0.161,
+        "p99": 1.059,
+        "max": 99.061
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-2000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 7415342,
+      "sha256": "5ab16348544d3016abe6724a64e674ad2dd83742ec6dd4f584850a6c8b7a1ab0",
+      "error": {
+        "mean": 0.161,
+        "p99": 1.059,
+        "max": 99.061
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-4000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 971530,
+      "sha256": "44eb9efea291fda761b3d615ff749d93c9885570ed3938503ef4d761f9d62410",
+      "error": {
+        "mean": 0.6,
+        "p99": 3.211,
+        "max": 46.742
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-4000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 12346414,
+      "sha256": "6e62b287dcccb955f9bec2ccd53e285981bff6ea8c1d71f17755f2cdd5a3f1d1",
+      "error": {
+        "mean": 0.189,
+        "p99": 1.339,
+        "max": 24.712
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-4000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 7421040,
+      "sha256": "a6ee7a6335580f4700ec73c6f8995f6b7d88a475a92aff5429769649bfafd54e",
+      "error": {
+        "mean": 0.189,
+        "p99": 1.339,
+        "max": 24.712
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-4000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 970766,
+      "sha256": "4afe7bd907f494358edb404a906c039529159b92ec95952edf8655324b7cfd3f",
+      "error": {
+        "mean": 0.538,
+        "p99": 2.652,
+        "max": 170.51
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-4000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 11535210,
+      "sha256": "f602be9099ec596a86e8c00fa4825c35d70f6406861ba0234614c9dadbf5d543",
+      "error": {
+        "mean": 0.169,
+        "p99": 1.101,
+        "max": 75.053
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-4000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 7415342,
+      "sha256": "e12f01b5d21952c21c5ca87e6168b60c3f1bc8bb637e0d3a449ed7298e4ce23e",
+      "error": {
+        "mean": 0.169,
+        "p99": 1.101,
+        "max": 75.053
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-500nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 971094,
+      "sha256": "e59b7924eae40e26b4bb0002cf0c8e9131658cb0c9cc976c715ba645e0fbac92",
+      "error": {
+        "mean": 0.628,
+        "p99": 3.291,
+        "max": 43.321
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-500nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 12346412,
+      "sha256": "e162e58b54d5be1b6ba8942f304ecaf4c93f611782a022eea452ea498b991bcf",
+      "error": {
+        "mean": 0.194,
+        "p99": 1.3,
+        "max": 33.941
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-500nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 7417750,
+      "sha256": "044060d456576e16613e3ebd5af6a1f2820a67662fb2f07cf1b53816694c53ba",
+      "error": {
+        "mean": 0.194,
+        "p99": 1.3,
+        "max": 33.941
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-500nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 970764,
+      "sha256": "2aacd6f2c499969b6b5cccdbf1c8a016d68c4ecbdce7585b920c0b542b10c2b5",
+      "error": {
+        "mean": 0.567,
+        "p99": 2.779,
+        "max": 147.498
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-500nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 11522545,
+      "sha256": "742629807fd89ffa8db22c2e28ffba98e67426eb9b49c4b921a3bae0c964f597",
+      "error": {
+        "mean": 0.169,
+        "p99": 1.09,
+        "max": 67.71
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-hdr-500nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 7415340,
+      "sha256": "39673e39f20ed5489c46abeb369d3514b3e726f8ae3c79f3dc21b9124d79bb89",
+      "error": {
+        "mean": 0.169,
+        "p99": 1.09,
+        "max": 67.71
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970762,
+      "sha256": "72f82b1f3370c6f88bd2a8cf0cac05bcee24e702f2262f29d4f7fa7793b21d54",
+      "error": {
+        "mean": 0.707,
+        "p99": 3.424,
+        "max": 36.687
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535216,
+      "sha256": "f774b592ac8893c682983302c36f5dcaaf8aef753e689fd9c6b39b57e8ddec71",
+      "error": {
+        "mean": 0.21,
+        "p99": 1.31,
+        "max": 29.503
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec2100-pq_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415338,
+      "sha256": "2ee0773d88c74a752ed50878630ff1b0c780cc9c6e2e18c768f5f78e4005231a",
+      "error": {
+        "mean": 0.21,
+        "p99": 1.31,
+        "max": 29.503
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec709_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970772,
+      "sha256": "c12080f4f6ebb6bbaa1c893b56a295bc0cd99828dfb49ea1306afabebfe01af6",
+      "error": {
+        "mean": 1.237,
+        "p99": 8.925,
+        "max": 121.341
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec709_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535229,
+      "sha256": "17c95597d3cec05c5775fe4a8e1fd30de66c43f400715b991522e868af933668",
+      "error": {
+        "mean": 0.397,
+        "p99": 2.9,
+        "max": 91.005
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_rec709_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415348,
+      "sha256": "c61eabaa304b21a2542dfbc449378b8ad9caa3101fcc04a1bcadcd0c10a66787",
+      "error": {
+        "mean": 0.397,
+        "p99": 2.9,
+        "max": 91.005
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_srgb_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970748,
+      "sha256": "ee2d80b713742e0f2194d14c0445196c122521fc0f273b1c2e9648950efbe4a6",
+      "error": {
+        "mean": 1.208,
+        "p99": 9.558,
+        "max": 96.543
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_srgb_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535205,
+      "sha256": "5c1ef7e81bfaa891b9d6895803a287c7448bfbb8d98a333fde8779ed284e1cff",
+      "error": {
+        "mean": 0.34,
+        "p99": 3.01,
+        "max": 61.016
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_srgb_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415324,
+      "sha256": "db13df2c6750c1e2bc307c1501e5e46acd6cef40689678ea0364743bef9a905b",
+      "error": {
+        "mean": 0.34,
+        "p99": 3.011,
+        "max": 61.016
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 970766,
+      "sha256": "4f229e2e8d366539e0cc1be55c24697e575892c2ab10a72825763e1084884311",
+      "error": {
+        "mean": 0.916,
+        "p99": 6.921,
+        "max": 206.414
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 11509264,
+      "sha256": "d3cbb834820633760ad30f9086daaff67f7740b5fefc041c2245c4d523458849",
+      "error": {
+        "mean": 0.311,
+        "p99": 2.197,
+        "max": 183.179
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7415342,
+      "sha256": "bfccd2ed772a37f6863ab0b4ebea7a29c06d7fe56c650c0dc8dbde3e4f9325bb",
+      "error": {
+        "mean": 0.311,
+        "p99": 2.197,
+        "max": 183.179
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-108nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 970764,
+      "sha256": "38cd3d2f42b8d99923243f8f8f3069a42fa9c9d824603bfb340ebbde68d5b21a",
+      "error": {
+        "mean": 0.64,
+        "p99": 3.765,
+        "max": 165.147
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-108nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 11535217,
+      "sha256": "34639f95e33151cfaebdbd168b6d15fd53f4f96bb77796878bf6c43a530865cf",
+      "error": {
+        "mean": 0.197,
+        "p99": 1.275,
+        "max": 109.697
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-108nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 7415340,
+      "sha256": "f99924b4ef37e71fdf8b905d1f35484a4981a6cfa80117e65790748ae9cd2d19",
+      "error": {
+        "mean": 0.197,
+        "p99": 1.275,
+        "max": 109.697
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 970766,
+      "sha256": "01bc700a980a4f2583d8e34d154ba4028a08f5e1fd31ae3b3c38be831f0764cb",
+      "error": {
+        "mean": 0.907,
+        "p99": 7.654,
+        "max": 197.709
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 11446496,
+      "sha256": "d602fc2ba7a6f216655a8f959d6379d22f90f641225b9809fbce647208070711",
+      "error": {
+        "mean": 0.307,
+        "p99": 2.226,
+        "max": 173.878
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 7415342,
+      "sha256": "4296f22dacf1e69993e95dd249396d641ee9f2077eec264b2e5f214b19ed31e0",
+      "error": {
+        "mean": 0.307,
+        "p99": 2.226,
+        "max": 173.879
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 970766,
+      "sha256": "f9c3a03d33cba47c7f258e122880eb9be964bb3e91276b7f189e67161fba9f13",
+      "error": {
+        "mean": 0.99,
+        "p99": 8.573,
+        "max": 135.768
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 11535015,
+      "sha256": "874b3cc0926e7e75026d061866370124c67f36fe03b060ccff94e555bddca17c",
+      "error": {
+        "mean": 0.323,
+        "p99": 2.367,
+        "max": 145.076
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 7415342,
+      "sha256": "466fffc01d7ebbda9a503f8225112178eae5724c50ffca7bb2fd8e5a2e699bb3",
+      "error": {
+        "mean": 0.323,
+        "p99": 2.366,
+        "max": 145.076
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-500nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 970764,
+      "sha256": "a813019d53bfdc1634ec1ae2e179e18718692547570795064d702a0760d3e4d8",
+      "error": {
+        "mean": 0.879,
+        "p99": 5.904,
+        "max": 220.854
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-500nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 11535214,
+      "sha256": "be48091993071a4624208e99e0d2c4534628e6812f83eab9a743dd67eea4a5f8",
+      "error": {
+        "mean": 0.292,
+        "p99": 1.918,
+        "max": 131.143
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-hdr-500nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 7415340,
+      "sha256": "8ef19c62a57f0d524abeec2de49080eaf69be37a05bafa43709a08a2d8ee3add",
+      "error": {
+        "mean": 0.292,
+        "p99": 1.917,
+        "max": 131.143
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970766,
+      "sha256": "caf507472027f784cb8332492bcf9cb908913c03834f6d629ef7c52aacce309f",
+      "error": {
+        "mean": 0.85,
+        "p99": 4.482,
+        "max": 142.415
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535220,
+      "sha256": "0cac12004e0309c9351138a06e7874c5b0bcd949b1112182c6933309d08d91a1",
+      "error": {
+        "mean": 0.26,
+        "p99": 1.581,
+        "max": 105.893
+      }
+    },
+    {
+      "path": "aces-2.1/davinci-intermediate-widegamut/davinci-intermediate-widegamut_to_st2084-p3d65_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "DaVinci Intermediate WideGamut",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415342,
+      "sha256": "69599818186329748f84aa2d1ad5647c0a38d37f2f7b730998ba4b628f4e4b39",
+      "error": {
+        "mean": 0.26,
+        "p99": 1.581,
+        "max": 105.892
+      }
+    }
+  ]
+}

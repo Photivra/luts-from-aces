@@ -4,7 +4,7 @@ Two checks, both read-only:
 
 * The files check (always run): every file an input folder's ``index.json``
   lists is there, with the listed length and SHA-256; the folder holds no LUT
-  file the index does not list; and the root ``index.json``, ``index.md``,
+  file the index does not list; its ``README.md`` is what ``build.py`` writes; and the root ``index.json``, ``index.md``,
   ``llms.txt`` and ``SHA256SUMS`` are what ``build.py --index`` writes.
 * The rebuild check (``--rebuild``): every file is baked again in memory and
   compared with the committed one. On the reference platform (Linux x86-64, the
@@ -44,11 +44,12 @@ NUMBER = re.compile(r"(?<![\w.+-])[-+]?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?(?![\w.])")
 LUT_EXTENSIONS = tuple(f".{extension}" for _, extension in build.FORMATS.values())
 
 
-def check_folder(root: Path, index: dict) -> list[str]:
+def check_folder(plan: build.Plan, root: Path, index: dict) -> list[str]:
     """Check one input folder's files against its ``index.json``.
 
     :returns: one line per problem: a missing file, a wrong length or SHA-256,
-        or a LUT file the index does not list.
+        a LUT file the index does not list, or a ``README.md`` that is missing
+        or is not what ``build.py`` writes from the index.
     """
     problems = []
     listed = set()
@@ -64,6 +65,13 @@ def check_folder(root: Path, index: dict) -> list[str]:
         elif hashlib.sha256(data).hexdigest() != entry["sha256"]:
             problems.append(f"{entry['path']}: SHA-256 differs from the index")
     folder = root / Path(index["files"][0]["path"]).parent
+    source = build.Input(index["input"]["name"], index["input"]["colorspace"])
+    readme = folder / "README.md"
+    shown = readme.relative_to(root).as_posix()
+    if not readme.is_file():
+        problems.append(f"{shown}: missing")
+    elif readme.read_bytes() != build.folder_readme(plan, source, index["files"]).encode("utf-8"):
+        problems.append(f"{shown}: differs from what build.py writes")
     for path in sorted(folder.iterdir()):
         if path.name.endswith(LUT_EXTENSIONS) and path.name not in listed:
             problems.append(f"{path.relative_to(root).as_posix()}: not in the folder's index.json")
@@ -168,7 +176,7 @@ def main(arguments: list[str] | None = None, root: Path = build.ROOT) -> int:
         indexes = build.read_folder_indexes(chosen_plan, root)
         problems = []
         for index in indexes:
-            problems += check_folder(root, index)
+            problems += check_folder(plan, root, index)
         if not options.input:
             problems += check_root_indexes(plan, root, indexes)
         if options.rebuild:

@@ -3,7 +3,7 @@ name: build
 # Bakes the LUT files on GitHub with build.py, the same script anyone can run.
 #   verify:     bake every file again and compare it with the committed file.
 #   regenerate: bake every file and push the files to the branch the workflow was
-#               started on, one input folder per commit. Never on main: the files
+#               started on, one input folder per commit, in turn. Never on main: the files
 #               reach main through a pull request.
 on:
   workflow_dispatch:
@@ -55,8 +55,6 @@ jobs:
     needs: inputs
     runs-on: ubuntu-24.04
     timeout-minutes: 30
-    permissions:
-      contents: write
     strategy:
       fail-fast: false
       matrix:
@@ -65,7 +63,7 @@ jobs:
       INPUT: ${{ matrix.input }}
       FOLDER: ${{ needs.inputs.outputs.folder }}
     steps:
-      # Only this input's folder is checked out: the whole set is about 13 GB.
+      # Only this input's folder is checked out: the whole set is about 7 GB.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           sparse-checkout: ${{ needs.inputs.outputs.folder }}/${{ matrix.input }}
@@ -81,68 +79,74 @@ jobs:
         run: |
           python build.py --input "$INPUT"
           python verify.py --input "$INPUT"
-      - name: Commit and push the folder
+      # The folders are pushed by one job, in turn: jobs that push at the same time
+      # lose the race for the branch (run 51667208285).
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: inputs.mode == 'regenerate'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add --sparse -A "$FOLDER/$INPUT"
-          if git diff --cached --quiet; then
-            echo "No file of $INPUT changed." >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          git commit -q -s -m "Bake $INPUT"
-          # The other inputs push to the same branch: take their commits and try again.
-          for attempt in 1 2 3 4 5 6 7 8 9 10; do
-            if git push origin "HEAD:refs/heads/$BRANCH"; then
-              echo "Pushed $INPUT." >> "$GITHUB_STEP_SUMMARY"
-              exit 0
-            fi
-            sleep $((attempt * 5))
-            git fetch origin "refs/heads/$BRANCH"
-            git rebase FETCH_HEAD
-          done
-          exit 1
+        with:
+          name: baked-${{ matrix.input }}
+          path: ${{ needs.inputs.outputs.folder }}/${{ matrix.input }}
+          retention-days: 1
+          compression-level: 1
 
-  index:
+  push:
     needs: [inputs, bake]
     if: inputs.mode == 'regenerate'
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 60
     permissions:
+      actions: read
       contents: write
     env:
       FOLDER: ${{ needs.inputs.outputs.folder }}
+      NAMES: ${{ needs.inputs.outputs.names }}
     steps:
-      # The root indexes are made from the folders' own index.json files.
+      # The committed LUT files are not checked out; the baked ones are downloaded over them.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.ref_name }}
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
-            !/${{ needs.inputs.outputs.folder }}/*/*
-            /${{ needs.inputs.outputs.folder }}/*/index.json
+            !*.cube
+            !*.clf
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: "3.13"
       - run: python -m pip install --require-hashes -r requirements.txt
-      - run: python build.py --index
-      - name: Commit and push the indexes
+      - name: Commit and push each folder, then the indexes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.run_id }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # One push per folder keeps each push far below GitHub's 2 GB limit.
+          for input in $(python -c 'import json, os; print(" ".join(json.loads(os.environ["NAMES"])))'); do
+            rm -rf "${FOLDER:?}/$input"
+            gh run download "$RUN" --name "baked-$input" --dir "$FOLDER/$input"
+            git add --sparse -A "$FOLDER/$input"
+            if git diff --cached --quiet; then
+              echo "No file of $input changed." >> "$GITHUB_STEP_SUMMARY"
+            else
+              git commit -q -s -m "Bake $input"
+              git push origin "HEAD:refs/heads/$BRANCH"
+              echo "Pushed $input." >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
+          python build.py --index
           git add index.json index.md llms.txt SHA256SUMS
           if git diff --cached --quiet; then
             echo "No index changed." >> "$GITHUB_STEP_SUMMARY"
-            exit 0
+          else
+            git commit -q -s -m "Write the indexes"
+            git push origin "HEAD:refs/heads/$BRANCH"
+            echo "Pushed the indexes." >> "$GITHUB_STEP_SUMMARY"
           fi
-          git commit -q -s -m "Write the indexes"
-          git push origin "HEAD:refs/heads/$BRANCH"
 
   files:
-    needs: [bake, index]
-    if: ${{ !cancelled() && needs.bake.result == 'success' && (needs.index.result == 'success' || needs.index.result == 'skipped') }}
+    needs: [bake, push]
+    if: ${{ !cancelled() && needs.bake.result == 'success' && (needs.push.result == 'success' || needs.push.result == 'skipped') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:

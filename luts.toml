@@ -114,38 +114,10 @@ display = "sRGB - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
 [[outputs]]
-display_name = "srgb"
-view_name = "untonemapped"
-display = "sRGB - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[outputs]]
-display_name = "srgb"
-view_name = "video-colorimetric"
-display = "sRGB - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
-[[outputs]]
 display_name = "display-p3"
 view_name = "aces2-sdr-100nit-p3d65"
 display = "Display P3 - Display"
 view = "ACES 2.0 - SDR 100 nits (P3 D65)"
-
-[[outputs]]
-display_name = "display-p3"
-view_name = "untonemapped"
-display = "Display P3 - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[outputs]]
-display_name = "display-p3"
-view_name = "video-colorimetric"
-display = "Display P3 - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
 
 [[outputs]]
 display_name = "display-p3-hdr"
@@ -160,38 +132,10 @@ display = "Display P3 HDR - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
 [[outputs]]
-display_name = "display-p3-hdr"
-view_name = "untonemapped"
-display = "Display P3 HDR - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[outputs]]
-display_name = "display-p3-hdr"
-view_name = "video-colorimetric"
-display = "Display P3 HDR - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
-[[outputs]]
 display_name = "g22-rec709"
 view_name = "aces2-sdr-100nit-rec709"
 display = "Gamma 2.2 Rec.709 - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
-
-[[outputs]]
-display_name = "g22-rec709"
-view_name = "untonemapped"
-display = "Gamma 2.2 Rec.709 - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[outputs]]
-display_name = "g22-rec709"
-view_name = "video-colorimetric"
-display = "Gamma 2.2 Rec.709 - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
 
 [[outputs]]
 display_name = "g26-p3d65"
@@ -206,58 +150,16 @@ display = "Gamma 2.6 P3-D65 - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
 [[outputs]]
-display_name = "g26-p3d65"
-view_name = "untonemapped"
-display = "Gamma 2.6 P3-D65 - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[outputs]]
-display_name = "g26-p3d65"
-view_name = "video-colorimetric"
-display = "Gamma 2.6 P3-D65 - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
-[[outputs]]
 display_name = "rec709"
 view_name = "aces2-sdr-100nit-rec709"
 display = "Rec.1886 Rec.709 - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
 [[outputs]]
-display_name = "rec709"
-view_name = "untonemapped"
-display = "Rec.1886 Rec.709 - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[outputs]]
-display_name = "rec709"
-view_name = "video-colorimetric"
-display = "Rec.1886 Rec.709 - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
-[[outputs]]
 display_name = "rec2100-hlg"
 view_name = "aces2-hdr-1000nit-p3d65"
 display = "Rec.2100-HLG - Display"
 view = "ACES 2.0 - HDR 1000 nits (P3 D65)"
-
-[[outputs]]
-display_name = "rec2100-hlg"
-view_name = "untonemapped"
-display = "Rec.2100-HLG - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[outputs]]
-display_name = "rec2100-hlg"
-view_name = "video-colorimetric"
-display = "Rec.2100-HLG - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
 
 [[outputs]]
 display_name = "rec2100-pq"
@@ -314,20 +216,6 @@ display = "Rec.2100-PQ - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
 [[outputs]]
-display_name = "rec2100-pq"
-view_name = "untonemapped"
-display = "Rec.2100-PQ - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[outputs]]
-display_name = "rec2100-pq"
-view_name = "video-colorimetric"
-display = "Rec.2100-PQ - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
-[[outputs]]
 display_name = "st2084-p3d65"
 view_name = "aces2-hdr-1000nit-p3d65"
 display = "ST2084-P3-D65 - Display"
@@ -363,14 +251,129 @@ view_name = "aces2-sdr-100nit-rec709"
 display = "ST2084-P3-D65 - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
-[[outputs]]
+# Held outputs: display and view pairs of the config that build.py does not bake for now.
+# These two views have no tone mapping, and a cube follows them far less closely in the
+# shadows (docs/ACCURACY.md). Rename a block to [[outputs]] to bake it.
+[[held_outputs]]
+display_name = "srgb"
+view_name = "untonemapped"
+display = "sRGB - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "srgb"
+view_name = "video-colorimetric"
+display = "sRGB - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "display-p3"
+view_name = "untonemapped"
+display = "Display P3 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "display-p3"
+view_name = "video-colorimetric"
+display = "Display P3 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "display-p3-hdr"
+view_name = "untonemapped"
+display = "Display P3 HDR - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "display-p3-hdr"
+view_name = "video-colorimetric"
+display = "Display P3 HDR - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "g22-rec709"
+view_name = "untonemapped"
+display = "Gamma 2.2 Rec.709 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "g22-rec709"
+view_name = "video-colorimetric"
+display = "Gamma 2.2 Rec.709 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "g26-p3d65"
+view_name = "untonemapped"
+display = "Gamma 2.6 P3-D65 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "g26-p3d65"
+view_name = "video-colorimetric"
+display = "Gamma 2.6 P3-D65 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "rec709"
+view_name = "untonemapped"
+display = "Rec.1886 Rec.709 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "rec709"
+view_name = "video-colorimetric"
+display = "Rec.1886 Rec.709 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "rec2100-hlg"
+view_name = "untonemapped"
+display = "Rec.2100-HLG - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "rec2100-hlg"
+view_name = "video-colorimetric"
+display = "Rec.2100-HLG - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "rec2100-pq"
+view_name = "untonemapped"
+display = "Rec.2100-PQ - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
+display_name = "rec2100-pq"
+view_name = "video-colorimetric"
+display = "Rec.2100-PQ - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+
+[[held_outputs]]
 display_name = "st2084-p3d65"
 view_name = "untonemapped"
 display = "ST2084-P3-D65 - Display"
 view = "Un-tone-mapped"
 limits = "not-tone-mapped"
 
-[[outputs]]
+[[held_outputs]]
 display_name = "st2084-p3d65"
 view_name = "video-colorimetric"
 display = "ST2084-P3-D65 - Display"

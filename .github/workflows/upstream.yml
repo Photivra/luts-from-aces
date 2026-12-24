@@ -1,0 +1,50 @@
+name: upstream
+
+# Weekly: is there a newer OpenColorIO release than the pinned one? A newer OpenColorIO is
+# how a newer ACES config arrives. Opens one issue per new release.
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  upstream:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: tools
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.13"
+      - name: Compare the pin with PyPI
+        id: check
+        run: |
+          set +e
+          title=$(python tools/check_upstream.py)
+          code=$?
+          echo "$title"
+          echo "title=$title" >> "$GITHUB_OUTPUT"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          # 0: up to date. 10: a newer release. Anything else is a failed check.
+          if [ "$code" != 0 ] && [ "$code" != 10 ]; then exit 1; fi
+      - name: Open an issue for a new release
+        if: steps.check.outputs.code == '10'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ steps.check.outputs.title }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          open=$(gh api "repos/$REPOSITORY/issues?state=open&per_page=100" --jq '.[].title')
+          if printf '%s\n' "$open" | grep -Fxq "$TITLE"; then
+            echo "An open issue already has this title."
+            exit 0
+          fi
+          gh api "repos/$REPOSITORY/issues" -f title="$TITLE" -f body="The weekly upstream check found a newer OpenColorIO release on PyPI.
+
+          To take it: update \`requirements.in\`, regenerate \`requirements.txt\` with hashes, set \`config\` in \`luts.toml\` if the release has a newer Studio config, update \`THIRD_PARTY.md\`, run the build workflow in regenerate mode on the branch, and review how the files' values and measured errors change. Changed values in existing files are a MAJOR version (\`CHANGELOG.md\`)."
