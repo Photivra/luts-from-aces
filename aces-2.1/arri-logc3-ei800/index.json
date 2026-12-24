@@ -1,0 +1,1091 @@
+{
+  "library": "1.0.0",
+  "config": "studio-config-v5.0.0_aces-v2.1_ocio-v2.6",
+  "opencolorio": "2.6.0",
+  "input": {
+    "name": "arri-logc3-ei800",
+    "colorspace": "ARRI LogC3 (EI800)"
+  },
+  "files": [
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 970744,
+      "sha256": "1e2980f684546b2601727b6a486e3c2470d8c43499285dcfa1eb0b785e26993d",
+      "error": {
+        "mean": 0.985,
+        "p99": 6.065,
+        "max": 251.558
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 11535158,
+      "sha256": "4fef496893855a6c39f09520c91cc987b5a8e24b30e837414f65283596ec0c91",
+      "error": {
+        "mean": 0.282,
+        "p99": 2.069,
+        "max": 180.776
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_display-p3-hdr_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7415320,
+      "sha256": "4fa250d85bd4ba6411680b651396f20da7808550f82d2a587bae4ac17edc4c58",
+      "error": {
+        "mean": 0.282,
+        "p99": 2.069,
+        "max": 180.776
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_display-p3-hdr_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970744,
+      "sha256": "795ed324f3b22ea460288db3f15c5afcd911f0bb4e1c4fb22c1428846b7014f8",
+      "error": {
+        "mean": 0.805,
+        "p99": 5.392,
+        "max": 105.317
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_display-p3-hdr_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535165,
+      "sha256": "1fb084019e14124f9f61bd3b55fd9b36edc374c2a7e52585c5267f4ab9c57b27",
+      "error": {
+        "mean": 0.223,
+        "p99": 1.758,
+        "max": 60.794
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_display-p3-hdr_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Display P3 HDR - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415320,
+      "sha256": "8deeaee569ce3173593717ba295ed8048ccbe84315bdf0ed5d081193c8b2788f",
+      "error": {
+        "mean": 0.223,
+        "p99": 1.758,
+        "max": 60.794
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_display-p3_aces2-sdr-100nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 970734,
+      "sha256": "ffa47724dd9f56472fe12e76def94e1f8c629f0cf99ba3c7dff7340afd1074da",
+      "error": {
+        "mean": 0.727,
+        "p99": 4.528,
+        "max": 99.619
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_display-p3_aces2-sdr-100nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 11535150,
+      "sha256": "96eb41a22b6cfc2b9cb4be97a7f7f9b742c0e5bc2c0fe921cbb73081ec420279",
+      "error": {
+        "mean": 0.203,
+        "p99": 1.51,
+        "max": 53.56
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_display-p3_aces2-sdr-100nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Display P3 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 7415310,
+      "sha256": "722eefe6ebb25e4261bcb34a63eb97c0e08cde8eda17dee72ee96625fc5238a4",
+      "error": {
+        "mean": 0.203,
+        "p99": 1.51,
+        "max": 53.56
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_g22-rec709_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970750,
+      "sha256": "f1e3d49468eac276d9d21047696690dc95c19396c795cf54c28fd082b9896e09",
+      "error": {
+        "mean": 0.889,
+        "p99": 6.157,
+        "max": 119.037
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_g22-rec709_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11534974,
+      "sha256": "5a4f2bc90f23a971814d02babcd5cfa1c862c2e4f579d2d7acce31601ea988be",
+      "error": {
+        "mean": 0.309,
+        "p99": 2.126,
+        "max": 69.363
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_g22-rec709_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415326,
+      "sha256": "a595260091d0cd3621cc040f10f72da19702fb49069615595960a5f06cfc9574",
+      "error": {
+        "mean": 0.309,
+        "p99": 2.126,
+        "max": 69.363
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_g26-p3d65_aces2-sdr-100nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 970746,
+      "sha256": "569c06ddaf2c618eb3d8ccb64a2be8cbaf9911d328c5a88f87a2eee2a2407b90",
+      "error": {
+        "mean": 1.124,
+        "p99": 5.767,
+        "max": 143.068
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_g26-p3d65_aces2-sdr-100nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 11534769,
+      "sha256": "49ac4ccf9f403c4529afa9052db5a119c92561aaa2cd92c701039efc0adb97f6",
+      "error": {
+        "mean": 0.459,
+        "p99": 3.423,
+        "max": 90.167
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_g26-p3d65_aces2-sdr-100nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
+      "bytes": 7415322,
+      "sha256": "4c14f7e1ec15ceef0fc183e2f341b94a942f16189cb8c1611ef5de26f08e69a6",
+      "error": {
+        "mean": 0.459,
+        "p99": 3.423,
+        "max": 90.167
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_g26-p3d65_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970748,
+      "sha256": "ec1e29f120a703c063b5c647e044fcf55d359b3425758edfe6183ffb466d8752",
+      "error": {
+        "mean": 1.085,
+        "p99": 5.673,
+        "max": 158.665
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_g26-p3d65_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535169,
+      "sha256": "6832cb6cbc57df46595d6c4ada3bc84ad42eea9f1d1bb16305df831710ec400e",
+      "error": {
+        "mean": 0.399,
+        "p99": 2.234,
+        "max": 109.135
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_g26-p3d65_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415324,
+      "sha256": "1426572185e0255ff0021131700988ca6f1ee5a945efc1edcc62e2cf4d418cbb",
+      "error": {
+        "mean": 0.399,
+        "p99": 2.233,
+        "max": 109.135
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 971130,
+      "sha256": "0a51286721ac607549813dbe35f2e30d2ef3b11acb2960aaab7788977bf3b843",
+      "error": {
+        "mean": 0.599,
+        "p99": 3.177,
+        "max": 68.055
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 12282594,
+      "sha256": "01a9ff7ecde37f0a1f0b151a49c447d9b9230cb69a80c036b5101effba9a5dea",
+      "error": {
+        "mean": 0.21,
+        "p99": 1.214,
+        "max": 47.901
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-hlg_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-HLG - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7418205,
+      "sha256": "e27b62d75fdf03fb51a8bdca0d8fbf52668156fc3fa29111f58202f6de6f80df",
+      "error": {
+        "mean": 0.21,
+        "p99": 1.214,
+        "max": 47.901
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 971128,
+      "sha256": "b3b96eb432640ed02534ae727245f693683e9d46cf27ef00f9bc96185ae99815",
+      "error": {
+        "mean": 0.605,
+        "p99": 3.795,
+        "max": 47.864
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 12282610,
+      "sha256": "7e3bfc6268437da9cf35e7e758b9d35fb94f778dc0d35916d861885ca87e6ea4",
+      "error": {
+        "mean": 0.254,
+        "p99": 1.727,
+        "max": 34.519
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7418203,
+      "sha256": "0d0a84088d73c4d62ee5f2ff10859082bcfaf82a42567395130550cf85ba0458",
+      "error": {
+        "mean": 0.254,
+        "p99": 1.727,
+        "max": 34.52
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-1000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 970742,
+      "sha256": "a7bd327bb678f4cd86050a81cba451f84f92e3ac8209aafde83b5281d280c0ef",
+      "error": {
+        "mean": 0.547,
+        "p99": 3.367,
+        "max": 28.704
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-1000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 11534594,
+      "sha256": "d693cd20cd55632322cf8db83242a28c6d982c6dc3af52f4171c760cd22ba057",
+      "error": {
+        "mean": 0.234,
+        "p99": 1.693,
+        "max": 84.081
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-1000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
+      "bytes": 7415318,
+      "sha256": "7d9c0bc16af450030de021afc9806308adbf39ba6b284053dfba5f7a85a4653b",
+      "error": {
+        "mean": 0.234,
+        "p99": 1.693,
+        "max": 84.08
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-2000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 971201,
+      "sha256": "29f7022087b878b96551b7275344ef954fb593d59431a591a5fbca4621cae59c",
+      "error": {
+        "mean": 0.578,
+        "p99": 3.767,
+        "max": 40.264
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-2000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 12282610,
+      "sha256": "345983d6b22477b31bf358acd881185222ea1158a048d8ab902eceaea620e5e8",
+      "error": {
+        "mean": 0.249,
+        "p99": 1.748,
+        "max": 29.44
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-2000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 7418711,
+      "sha256": "5bf35420545cf2bd2f45192581296161681a582e564a087b9943b5e0c264f3ba",
+      "error": {
+        "mean": 0.249,
+        "p99": 1.748,
+        "max": 29.44
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-2000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 970742,
+      "sha256": "c7a4cc3332dca8e42d66a79248493e83cb7a67cc3cbe2b9a4627c86774dcc5e7",
+      "error": {
+        "mean": 0.532,
+        "p99": 3.498,
+        "max": 24.95
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-2000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 11535171,
+      "sha256": "38e0c15656f08edb7369630fe23163ad23161b9152bd30acc78c032c7562471d",
+      "error": {
+        "mean": 0.232,
+        "p99": 1.786,
+        "max": 95.812
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-2000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
+      "bytes": 7415318,
+      "sha256": "b6087640984ee8dc4200c921468bc1c4c5975d458b35e40220e6e50ea9ac0cbb",
+      "error": {
+        "mean": 0.232,
+        "p99": 1.786,
+        "max": 95.812
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-4000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 971225,
+      "sha256": "43c73707c30a3cf2ad3474af84fbed2d9eb3182474dc9adf5c870c341d9446f3",
+      "error": {
+        "mean": 0.592,
+        "p99": 3.767,
+        "max": 35.094
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-4000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 12282610,
+      "sha256": "d7d045a79440e5e65c6a91557e6eb30543f21f995faf26ee96f14731c9d53638",
+      "error": {
+        "mean": 0.258,
+        "p99": 1.778,
+        "max": 21.865
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-4000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 7418878,
+      "sha256": "4660ece217eab25a0b3991da751295a1e0837aff75691cfe288b9f94aecc5a4f",
+      "error": {
+        "mean": 0.258,
+        "p99": 1.778,
+        "max": 21.865
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-4000nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 970742,
+      "sha256": "afd3e9d7cd54432550e5588e015a6752906da206a93930465d9bcc53d09859d3",
+      "error": {
+        "mean": 0.553,
+        "p99": 3.539,
+        "max": 42.264
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-4000nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 11535174,
+      "sha256": "58d0a19a23a97d6c98f6d3ad21080106b42594002bc8cf2e17301c99c6e56dfe",
+      "error": {
+        "mean": 0.242,
+        "p99": 1.858,
+        "max": 25.792
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-4000nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
+      "bytes": 7415318,
+      "sha256": "b01778b4675b3e847b841a9830777b38765242317d5257ce570e3fedb7fc2fda",
+      "error": {
+        "mean": 0.242,
+        "p99": 1.858,
+        "max": 25.792
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-500nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 971052,
+      "sha256": "5b2fd52ea84b8bba4a26e524ead8da5361a291626aba18696226af4f53a865ef",
+      "error": {
+        "mean": 0.616,
+        "p99": 3.77,
+        "max": 47.227
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-500nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 12282608,
+      "sha256": "8b5b2e07a04e6a912d1cc3dabd01f5b5feb72ae62a7293933e8e3528bcdffe0c",
+      "error": {
+        "mean": 0.252,
+        "p99": 1.69,
+        "max": 31.038
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-500nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 7417689,
+      "sha256": "15543ea48b69803cdbc496f8cf888f1ba47ea17c91631dd51f73166d5ae7ab35",
+      "error": {
+        "mean": 0.252,
+        "p99": 1.69,
+        "max": 31.038
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-500nit-rec2020_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 970740,
+      "sha256": "1b2637f66732371869e5b43a3ecddfc4117f43b3a7559a7b6c43faf1f87f0012",
+      "error": {
+        "mean": 0.553,
+        "p99": 3.31,
+        "max": 32.437
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-500nit-rec2020_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 11535143,
+      "sha256": "6a438c50f067259cb0222f861dbc95bb8285a8dd3b7c32413e49edf99e0aefc9",
+      "error": {
+        "mean": 0.232,
+        "p99": 1.631,
+        "max": 104.855
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-hdr-500nit-rec2020_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
+      "bytes": 7415316,
+      "sha256": "639801cc4dce03383801ac87e31dd654ea1ad8be89af308be54a4b5af2a652eb",
+      "error": {
+        "mean": 0.232,
+        "p99": 1.631,
+        "max": 104.855
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970738,
+      "sha256": "b161aee125e67346270337627c8de6c20087b87c897ac253ef10b0d734951aca",
+      "error": {
+        "mean": 0.692,
+        "p99": 3.738,
+        "max": 47.833
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535177,
+      "sha256": "320abffbe79d7b525e4f11f17498e45e966380921ba850b994fdfc3949b6fa98",
+      "error": {
+        "mean": 0.268,
+        "p99": 1.753,
+        "max": 28.108
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec2100-pq_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.2100-PQ - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415314,
+      "sha256": "698c45f691d1cf0a1cac94e62cb6253d3c83bd3144aee250b3449800779abbaa",
+      "error": {
+        "mean": 0.268,
+        "p99": 1.753,
+        "max": 28.108
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec709_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970748,
+      "sha256": "86b3af8a9b397fdeb1e622dd5d3de8832999aacdb1f5f2c43f9883f865852a3a",
+      "error": {
+        "mean": 1.058,
+        "p99": 6.38,
+        "max": 137.641
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec709_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535167,
+      "sha256": "4eedd0ef785c9c312f8d293eb146025daa9905e38190962f71a0a8c256f4dd62",
+      "error": {
+        "mean": 0.391,
+        "p99": 2.276,
+        "max": 81.249
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_rec709_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415324,
+      "sha256": "34da17dcc47c61522cf8b4d51beb3887de98063fe7869d2da2bf493f6804a357",
+      "error": {
+        "mean": 0.391,
+        "p99": 2.276,
+        "max": 81.249
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_srgb_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970724,
+      "sha256": "6a393398db1df16e407519b83e4b3dc28ce1bc836819ba116d8e1aa566a4912f",
+      "error": {
+        "mean": 0.936,
+        "p99": 6.691,
+        "max": 107.171
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_srgb_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535143,
+      "sha256": "424d984293ff104574f0ae365a8ac8ef48ed57a6e2f3be73184b85b618ec9ac0",
+      "error": {
+        "mean": 0.263,
+        "p99": 2.156,
+        "max": 59.756
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_srgb_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "sRGB - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415300,
+      "sha256": "be9ad83b35ac0dfeab2c7784f5344533d4054fa0e09cebb23c9fd43647cf6768",
+      "error": {
+        "mean": 0.263,
+        "p99": 2.156,
+        "max": 59.756
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 970742,
+      "sha256": "aaba5b8fdabf509305fa5c59dda7b806bc396b256042b862307b4e8144838e38",
+      "error": {
+        "mean": 0.839,
+        "p99": 5.68,
+        "max": 225.324
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 11534789,
+      "sha256": "d8a3f42946f74990e7d9855a2a7ef48d429b037b6e694add870d6e6c3be7c9f8",
+      "error": {
+        "mean": 0.341,
+        "p99": 2.424,
+        "max": 161.632
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-1000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
+      "bytes": 7415318,
+      "sha256": "ae31ea639de2eeb74c9ff1f53ead99c749b3eea5a239bf1efb9da89d02b6e192",
+      "error": {
+        "mean": 0.34,
+        "p99": 2.424,
+        "max": 161.633
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-108nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 970740,
+      "sha256": "37233ce8456aad273d1d6ab56465b982ac041e520758dc5be1166ba27f28bc30",
+      "error": {
+        "mean": 0.584,
+        "p99": 3.348,
+        "max": 142.251
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-108nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 11535178,
+      "sha256": "e533a626e5903968844cdd0cf810339bae159c1830bf9276b4af2c780564d679",
+      "error": {
+        "mean": 0.219,
+        "p99": 1.393,
+        "max": 111.324
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-108nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
+      "bytes": 7415316,
+      "sha256": "753ce473629f96011d848c2128d96e04224e64e7915ed92a15629690ef6dcc4e",
+      "error": {
+        "mean": 0.219,
+        "p99": 1.393,
+        "max": 111.324
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 970742,
+      "sha256": "22624d780bf653fb108001252e69293c9e74284cf171416c51ec28a548b26811",
+      "error": {
+        "mean": 0.829,
+        "p99": 5.937,
+        "max": 216.099
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 11534789,
+      "sha256": "ed4597ba96ad990a4d85d27979accac0082c7ddcdd2b15c82343c2cf1e9c4515",
+      "error": {
+        "mean": 0.333,
+        "p99": 2.441,
+        "max": 157.86
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-2000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
+      "bytes": 7415318,
+      "sha256": "60e1e0a7e4879f9460fff0806c3a0021f0befe52923300ec5a59ef346ea348ef",
+      "error": {
+        "mean": 0.333,
+        "p99": 2.441,
+        "max": 157.86
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 970742,
+      "sha256": "c518b131772764e6df23ad42a2c73ca62de22f5f61b49dcd408cceebbb24466b",
+      "error": {
+        "mean": 0.864,
+        "p99": 6.172,
+        "max": 148.378
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 11534789,
+      "sha256": "bc3234d57a44e6f1d3bce1696d9c80d8fb7c3f879a5dfa6b73b7bcd4093532d2",
+      "error": {
+        "mean": 0.35,
+        "p99": 2.507,
+        "max": 70.647
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-4000nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
+      "bytes": 7415318,
+      "sha256": "571afd345305613b668bd6d166384990d867d6ddff97809c074df90a4ce2f9e7",
+      "error": {
+        "mean": 0.35,
+        "p99": 2.507,
+        "max": 70.647
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-500nit-p3d65_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 970740,
+      "sha256": "b3ac4c0ebccfd73b7ac965341ee9fd847a594684233662396f282173e460b9e3",
+      "error": {
+        "mean": 0.807,
+        "p99": 5.044,
+        "max": 176.883
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-500nit-p3d65_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 11535175,
+      "sha256": "0678791d06e3a634cf9b1017899656067a225426285008b4b05f6284ac86db37",
+      "error": {
+        "mean": 0.327,
+        "p99": 2.218,
+        "max": 132.599
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-hdr-500nit-p3d65_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
+      "bytes": 7415316,
+      "sha256": "d39b25301c0b7a5a7ef0c6932f8a1dca73e5640a8da72698b7bf296146180299",
+      "error": {
+        "mean": 0.327,
+        "p99": 2.218,
+        "max": 132.599
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-sdr-100nit-rec709_33.cube",
+      "format": "cube",
+      "size": 33,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 970742,
+      "sha256": "0b147d413d11bf2b67a70985e9a1ea3e70a4b738e3eeb166267f63c3b8cf8417",
+      "error": {
+        "mean": 0.812,
+        "p99": 4.611,
+        "max": 138.718
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-sdr-100nit-rec709_65.clf",
+      "format": "clf",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 11535181,
+      "sha256": "d1ea7fcc6db199878687d3c815dcdb1cc572b74fd2c4d113b2f37d3ee2c16920",
+      "error": {
+        "mean": 0.312,
+        "p99": 2.066,
+        "max": 102.189
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc3-ei800/arri-logc3-ei800_to_st2084-p3d65_aces2-sdr-100nit-rec709_65.cube",
+      "format": "cube",
+      "size": 65,
+      "input": "ARRI LogC3 (EI800)",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+      "bytes": 7415318,
+      "sha256": "5a036c8035ecb6c74af2e7f8b39acee1b48b939811bb5d3a7004419923f37e96",
+      "error": {
+        "mean": 0.312,
+        "p99": 2.067,
+        "max": 102.189
+      }
+    }
+  ]
+}
