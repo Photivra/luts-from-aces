@@ -30,11 +30,11 @@ def errors(capsys) -> list[str]:
 
 def test_a_fresh_build_passes_every_check(built, capsys):  # noqa: F811
     assert verify.main([], root=built) == 0
-    assert capsys.readouterr().out == "8 files checked\n"
+    assert capsys.readouterr().out == "10 files checked\n"
     assert verify.main(["--rebuild"], root=built) == 0
-    assert capsys.readouterr().out == "8 files checked and rebuilt\n"
+    assert capsys.readouterr().out == "10 files checked and rebuilt\n"
     assert verify.main(["--input", "arri-logc4", "--rebuild"], root=built) == 0
-    assert capsys.readouterr().out == "4 files checked and rebuilt\n"
+    assert capsys.readouterr().out == "5 files checked and rebuilt\n"
 
 
 def test_a_missing_file_is_reported(copy, capsys):

@@ -95,6 +95,8 @@ class Output:
     :param display: the official display name in the config.
     :param view: the official view name in the config.
     :param limits: the name of the group of mean error limits that applies.
+    :param direct: write this output only as one CLF that holds the transform's
+        own steps, instead of the plan's baked variants.
     """
 
     display_name: str
@@ -102,6 +104,7 @@ class Output:
     display: str
     view: str
     limits: str = "tone-mapped"
+    direct: bool = False
 
 
 @dataclass(frozen=True)
@@ -109,11 +112,12 @@ class Variant:
     """One file kind: a format at a cube size.
 
     :param format: a key of :data:`FORMATS`.
-    :param size: the number of points along each edge of the cube.
+    :param size: the number of points along each edge of the cube, or ``None``
+        for a file that holds the transform's own steps and no baked cube.
     """
 
     format: str
-    size: int
+    size: int | None
 
 
 @dataclass(frozen=True)
@@ -204,6 +208,7 @@ def parse_plan(text: str) -> Plan:
                 item["display"],
                 item["view"],
                 item.get("limits", "tone-mapped"),
+                item.get("direct", False),
             )
             for item in data["outputs"]
         )
@@ -215,7 +220,9 @@ def parse_plan(text: str) -> Plan:
             data["sampling"]["stops_over"],
         )
         mean_limits = {
-            group: {int(size): limit for size, limit in limits.items()}
+            group: {
+                (size if size == "direct" else int(size)): limit for size, limit in limits.items()
+            }
             for group, limits in data["limits"].items()
         }
         plan = Plan(
@@ -243,21 +250,33 @@ def parse_plan(text: str) -> Plan:
     for output in plan.outputs:
         if output.limits not in plan.mean_limits:
             raise BuildError(f"luts.toml: no group of limits named {output.limits!r}")
-        for variant in plan.variants:
-            if variant.size not in plan.mean_limits[output.limits]:
+        for variant in variants_of(plan, output):
+            if limit_key(variant) not in plan.mean_limits[output.limits]:
                 raise BuildError(
-                    f"luts.toml: no {output.limits} mean error limit for size {variant.size}"
+                    f"luts.toml: no {output.limits} mean error limit for size {limit_key(variant)}"
                 )
     return plan
 
 
+#: The one file kind of a direct output: a CLF with no baked cube.
+DIRECT = Variant("clf", None)
+
+
+def variants_of(plan: Plan, output: Output) -> tuple[Variant, ...]:
+    """Return the file kinds an output is written as."""
+    return (DIRECT,) if output.direct else plan.variants
+
+
+def limit_key(variant: Variant) -> int | str:
+    """Return the key of a variant's mean error limit: its size, or ``"direct"``."""
+    return "direct" if variant.size is None else variant.size
+
+
 def file_name(source: Input, output: Output, variant: Variant) -> str:
-    """Return a LUT's file name: input, ``to``, display, view and size."""
+    """Return a LUT's file name: input, ``to``, display, view and, for a baked file, size."""
     extension = FORMATS[variant.format][1]
-    return (
-        f"{source.name}_to_{output.display_name}_{output.view_name}"
-        f"_{variant.size}.{extension}"
-    )
+    size = "" if variant.size is None else f"_{variant.size}"
+    return f"{source.name}_to_{output.display_name}_{output.view_name}{size}.{extension}"
 
 
 def load_config(plan: Plan):
@@ -336,8 +355,26 @@ def bake(config, plan: Plan, source: Input, output: Output, variant: Variant) ->
     """Bake one file and return its text, header included.
 
     A ``.cube`` gets :func:`cube_header` in front. A CLF carries the same facts
-    in ``Description`` elements, written by OpenColorIO.
+    in ``Description`` elements, written by OpenColorIO. A direct file is not
+    baked: OpenColorIO writes the transform's own steps as CLF.
+
+    :raises BuildError: when a direct output has a step CLF cannot hold.
     """
+    if variant.size is None:
+        transform = ocio.DisplayViewTransform(
+            src=source.colorspace, display=output.display, view=output.view
+        )
+        group = config.getProcessor(transform).createGroupTransform()
+        metadata = group.getFormatMetadata()
+        metadata.addChildElement("Description", title(source, output))
+        for line in header_lines(plan, source, output):
+            metadata.addChildElement("Description", line)
+        try:
+            return group.write(FORMATS["clf"][0], config)
+        except ocio.Exception as error:
+            raise BuildError(
+                f"{file_name(source, output, variant)}: cannot be written as a direct CLF: {error}"
+            ) from error
     baker = ocio.Baker()
     baker.setConfig(config)
     baker.setFormat(FORMATS[variant.format][0])
@@ -423,17 +460,17 @@ def build_input(plan: Plan, config, source: Input, root: Path) -> list[dict]:
     entries = []
     for output in plan.outputs:
         expected = reference(config, source, output, samples)
-        for variant in plan.variants:
+        for variant in variants_of(plan, output):
             name = file_name(source, output, variant)
             data = bake(config, plan, source, output, variant).encode("utf-8")
             path = folder / name
             path.write_bytes(data)
             error = error_statistics(through_file(path, samples), expected)
-            limit = plan.mean_limits[output.limits][variant.size]
+            limit = plan.mean_limits[output.limits][limit_key(variant)]
             if error["mean"] > limit:
                 raise BuildError(
                     f"{name}: mean error {error['mean']} is over the {output.limits} limit "
-                    f"{limit} for size {variant.size}"
+                    f"{limit} for size {limit_key(variant)}"
                 )
             entries.append(
                 {
@@ -490,7 +527,8 @@ def folder_readme(plan: Plan, source: Input, entries: list[dict]) -> str:
         "",
         "Error is against OpenColorIO's live transform, in 10-bit code values, as mean / 99th "
         "percentile / largest, on synthetic test colors with tetrahedral interpolation. "
-        "A baked LUT is an approximation (docs/ACCURACY.md).",
+        "A baked LUT is an approximation. A file with no size holds the transform's own steps "
+        "instead of a baked cube (docs/ACCURACY.md).",
         "",
         "| File | Display | View | Format | Size | Error |",
         "| --- | --- | --- | --- | --- | --- |",
@@ -499,7 +537,7 @@ def folder_readme(plan: Plan, source: Input, entries: list[dict]) -> str:
         name = entry["path"].rsplit("/", 1)[-1]
         lines.append(
             f"| [{name}]({name}) | {entry['display']} | {entry['view']} | "
-            f"{entry['format']} | {entry['size']} | {error_cell(entry['error'])} |"
+            f"{entry['format']} | {entry['size'] or 'direct'} | {error_cell(entry['error'])} |"
         )
     return "\n".join(lines) + "\n"
 
@@ -551,22 +589,30 @@ def naming_lines(plan: Plan) -> list[str]:
     variants = ", ".join(
         f"`_{variant.size}.{FORMATS[variant.format][1]}`" for variant in plan.variants
     )
-    return [
+    lines = [
         "A file's path is "
         f"`{plan.folder}/<input>/<input>_to_<display>_<view>_<size>.<extension>`.",
         f"Each input and output pair comes as: {variants}.",
     ]
+    if any(output.direct for output in plan.outputs):
+        lines.append(
+            "An output marked direct comes as one file, "
+            f"`{plan.folder}/<input>/<input>_to_<display>_<view>.clf`: a CLF that holds the "
+            "transform's own steps instead of a baked cube."
+        )
+    return lines
 
 
 def output_table(plan: Plan) -> list[str]:
     """Return a Markdown table of the outputs: short names and official names."""
     lines = [
-        "| `<display>` | `<view>` | Display in the config | View in the config |",
-        "| --- | --- | --- | --- |",
+        "| `<display>` | `<view>` | Display in the config | View in the config | Files |",
+        "| --- | --- | --- | --- | --- |",
     ]
     for output in plan.outputs:
         lines.append(
-            f"| `{output.display_name}` | `{output.view_name}` | {output.display} | {output.view} |"
+            f"| `{output.display_name}` | `{output.view_name}` | {output.display} | {output.view} | "
+            f"{'direct' if output.direct else 'baked'} |"
         )
     return lines
 
