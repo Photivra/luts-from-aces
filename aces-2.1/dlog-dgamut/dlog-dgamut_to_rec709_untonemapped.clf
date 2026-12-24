@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProcessList compCLFversion="3" xmlns="http://www.smpte-ra.org/ns/2136-1/2024" id="urn:uuid:f15d245b-d1d3-3133-7f07-0df9290bee8f">
+    <Description>D-Log D-Gamut to Rec.1886 Rec.709 - Display, Un-tone-mapped</Description>
+    <Description>Input: D-Log D-Gamut</Description>
+    <Description>Display: Rec.1886 Rec.709 - Display</Description>
+    <Description>View: Un-tone-mapped</Description>
+    <Description>Config: studio-config-v5.0.0_aces-v2.1_ocio-v2.6</Description>
+    <Description>OpenColorIO: 2.6.0</Description>
+    <Description>Library: luts-from-aces 1.0.0</Description>
+    <Description>Not an official ACES or Academy product. A baked approximation. Licence and notices: https://github.com/Photivra/luts-from-aces</Description>
+    <Log inBitDepth="32f" outBitDepth="32f" style="cameraLogToLin">
+        <LogParams base="10" linSideSlope="0.9892" linSideOffset="0.0108" logSideSlope="0.256662970719888" logSideOffset="0.58455504907396" linSideBreak="0.00758078675" />
+    </Log>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+  0.691279245585754   0.214382527745956  0.0943382266682902
+ 0.0662224037667752     1.0116160801876 -0.0778384839543733
+-0.0172985410341745 -0.0773788501012682    1.09467739113544
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+  0.938279849277255 -0.0044514458123614  0.0166275235867762
+  0.337368890787837   0.729521566690265 -0.0668904574781023
+0.00117395084968588 -0.00371070640205256     1.09159450631225
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+   3.24096994190452   -1.53738317757009  -0.498610760293003
+  -0.96924363628088    1.87596750150772  0.0415550574071756
+ 0.0556300796969936  -0.203976958888977    1.05697151424288
+        </Array>
+    </Matrix>
+    <Exponent inBitDepth="32f" outBitDepth="32f" style="basicMirrorRev">
+        <ExponentParams exponent="2.4" />
+    </Exponent>
+</ProcessList>
