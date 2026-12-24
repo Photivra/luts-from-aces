@@ -40,6 +40,7 @@ stops_over = 2.0
 
 [limits.loose]
 5 = 500.0
+direct = 1.0
 
 [[inputs]]
 name = "apple-log"
@@ -61,6 +62,14 @@ view_name = "untonemapped"
 display = "sRGB - Display"
 view = "Un-tone-mapped"
 limits = "loose"
+
+[[outputs]]
+display_name = "g22-rec709"
+view_name = "video-colorimetric"
+display = "Gamma 2.2 Rec.709 - Display"
+view = "Video (colorimetric)"
+limits = "loose"
+direct = true
 """
 
 
@@ -105,7 +114,17 @@ def test_parse_plan_reads_everything(plan):
     assert plan.variants == (build.Variant("cube", 5), build.Variant("clf", 5))
     assert plan.sampling == build.Sampling(400, 3, 4.0, 2.0)
     assert plan.outputs[0].limits == "tone-mapped"
-    assert plan.mean_limits == {"tone-mapped": {5: 400.0}, "loose": {5: 500.0}}
+    assert plan.outputs[2] == build.Output(
+        "g22-rec709",
+        "video-colorimetric",
+        "Gamma 2.2 Rec.709 - Display",
+        "Video (colorimetric)",
+        "loose",
+        True,
+    )
+    assert plan.mean_limits == {"tone-mapped": {5: 400.0}, "loose": {5: 500.0, "direct": 1.0}}
+    assert build.variants_of(plan, plan.outputs[0]) == plan.variants
+    assert build.variants_of(plan, plan.outputs[2]) == (build.Variant("clf", None),)
 
 
 @pytest.mark.parametrize(
@@ -129,7 +148,8 @@ def test_parse_plan_reads_everything(plan):
         ('format = "clf"\nsize = 5', 'format = "clf"\nsize = 1', "size 1 is not a whole number from 2"),
         ('format = "clf"\nsize = 5', 'format = "clf"\nsize = 2.5', "size 2.5 is not a whole number from 2"),
         ('format = "clf"\nsize = 5', 'format = "clf"\nsize = 7', "no tone-mapped mean error limit for size 7"),
-        ('limits = "loose"', 'limits = "none"', "no group of limits named 'none'"),
+        ('limits = "loose"\n\n', 'limits = "none"\n\n', "no group of limits named 'none'"),
+        ("direct = 1.0\n", "", "no loose mean error limit for size direct"),
         ("[sampling]", "[sampling", "luts.toml: "),
     ],
 )
@@ -177,6 +197,10 @@ def test_file_name(plan):
     assert (
         build.file_name(plan.inputs[1], plan.outputs[1], plan.variants[1])
         == "arri-logc4_to_srgb_untonemapped_5.clf"
+    )
+    assert (
+        build.file_name(plan.inputs[0], plan.outputs[2], build.DIRECT)
+        == "apple-log_to_g22-rec709_video-colorimetric.clf"
     )
 
 
@@ -247,8 +271,10 @@ def test_error_statistics():
     expected = numpy.zeros((100, 3), dtype=numpy.float32)
     measured = expected.copy()
     measured[0, 0] = 1.0
+    measured[1] = (0.0, 5.0 / 1023.0, 0.0)
+    measured[2] = (11.0 / 1023.0, 0.0, 5.0 / 1023.0)
     statistics = build.error_statistics(measured, expected)
-    assert statistics == {"mean": 3.41, "p99": 0.0, "max": 1023.0}
+    assert statistics == {"mean": 3.48, "p99": 21.12, "max": 1023.0, "over4": 3.0, "over10": 2.0}
 
 
 def test_a_baked_file_reads_back_close_to_the_live_transform(plan, config, built):
@@ -257,9 +283,9 @@ def test_a_baked_file_reads_back_close_to_the_live_transform(plan, config, built
     expected = build.reference(config, source, output, samples)
     for variant in plan.variants:
         path = built / "aces-2.1" / source.name / build.file_name(source, output, variant)
-        statistics = build.error_statistics(build.through_file(path, samples), expected)
+        result = build.error_statistics(build.through_file(path, samples), expected)
         # A 5-point cube is coarse, but it must be this transform and not another.
-        assert 0.0 < statistics["mean"] < 100.0
+        assert 0.0 < result["mean"] < 100.0
     other = built / "aces-2.1" / "arri-logc4" / "arri-logc4_to_srgb_untonemapped_5.cube"
     assert build.error_statistics(build.through_file(other, samples), expected)["mean"] > 100.0
 
@@ -292,21 +318,27 @@ def test_folder_index_lists_every_file_with_its_checksum(built):
     assert index["opencolorio"] == ocio.__version__
     assert index["input"] == {"name": "apple-log", "colorspace": "Apple Log"}
     paths = [entry["path"] for entry in index["files"]]
-    assert paths == sorted(paths) and len(paths) == 4
+    assert paths == sorted(paths) and len(paths) == 5
     first = index["files"][0]
     data = (built / first["path"]).read_bytes()
     assert first == {
-        "path": "aces-2.1/apple-log/apple-log_to_rec709_aces2-sdr-100nit-rec709_5.clf",
+        "path": "aces-2.1/apple-log/apple-log_to_g22-rec709_video-colorimetric.clf",
         "format": "clf",
-        "size": 5,
+        "size": None,
         "input": "Apple Log",
-        "display": "Rec.1886 Rec.709 - Display",
-        "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
+        "display": "Gamma 2.2 Rec.709 - Display",
+        "view": "Video (colorimetric)",
         "bytes": len(data),
         "sha256": hashlib.sha256(data).hexdigest(),
         "error": first["error"],
     }
-    assert set(first["error"]) == {"mean", "p99", "max"}
+    sets = {"typical", "saturated", "greys", "cube"}
+    assert set(first["error"]) == {"as-written"}
+    assert set(first["error"]["as-written"]) == sets
+    assert set(first["error"]["as-written"]["typical"]) == {"mean", "p99", "max", "over4", "over10"}
+    cube = next(entry for entry in index["files"] if entry["format"] == "cube")
+    assert list(cube["error"]) == ["tetrahedral", "trilinear"]
+    assert set(cube["error"]["trilinear"]) == sets
 
 
 def test_folder_readme_has_a_row_per_file(built):
@@ -314,16 +346,73 @@ def test_folder_readme_has_a_row_per_file(built):
     assert text.startswith("# Apple Log\n")
     assert "do not edit" in text and "approximation" in text
     rows = [line for line in text.splitlines() if line.startswith("| [")]
-    assert len(rows) == 4
+    assert len(rows) == 5
     assert rows[0].startswith(
+        "| [apple-log_to_g22-rec709_video-colorimetric.clf]"
+        "(apple-log_to_g22-rec709_video-colorimetric.clf) | Gamma 2.2 Rec.709 - Display | "
+        "Video (colorimetric) | direct | 0.00 / "
+    )
+    assert rows[1].startswith(
         "| [apple-log_to_rec709_aces2-sdr-100nit-rec709_5.clf]"
         "(apple-log_to_rec709_aces2-sdr-100nit-rec709_5.clf) | Rec.1886 Rec.709 - Display | "
-        "ACES 2.0 - SDR 100 nits (Rec.709) | clf | 5 | "
+        "ACES 2.0 - SDR 100 nits (Rec.709) | 5 | "
     )
 
 
-def test_error_cell():
-    assert build.error_cell({"mean": 1.0, "p99": 2.345, "max": 10.0}) == "1.00 / 2.35 / 10.00"
+def statistics(mean: float) -> dict[str, float]:
+    return {"mean": mean, "p99": 2.345, "max": 10.0, "over4": 1.5, "over10": 0.25}
+
+
+def test_error_cells():
+    sets = {"typical": statistics(1.0), "saturated": statistics(3.0), "greys": statistics(0.5)}
+    assert build.error_cells({"as-written": sets}) == [
+        "1.00 / 2.35 / 10.00",
+        "1.50% / 0.25%",
+        "2.35 / 0.25%",
+        "10.00",
+        "",
+    ]
+    other = {"typical": statistics(1.4), "greys": statistics(0.7)}
+    assert build.error_cells({"tetrahedral": sets, "trilinear": other})[4] == "1.40 / 10.00"
+    assert build.headline({"tetrahedral": sets, "trilinear": other}) == sets["typical"]
+
+
+def test_test_sets(plan, config):
+    sets = build.test_sets(config, plan, plan.inputs[0])
+    assert list(sets) == ["typical", "saturated", "greys", "cube"]
+    assert numpy.array_equal(sets["typical"], build.sample_colors(config, plan, plan.inputs[0]))
+    assert sets["saturated"].shape == (40, 3) and sets["cube"].shape == (200, 3)
+    greys = sets["greys"]
+    assert greys.shape == (4096, 3) and greys[0, 0] == 0.0 and greys[-1, 2] == 1.0
+    assert numpy.array_equal(greys[:, 0], greys[:, 1])
+    for samples in sets.values():
+        assert samples.dtype == numpy.float32
+        assert samples.min() >= 0.0 and samples.max() <= 1.0
+    again = build.test_sets(config, plan, plan.inputs[0])
+    assert all(numpy.array_equal(sets[name], again[name]) for name in sets)
+    # A saturated color is a pure primary or secondary in linear Rec.709.
+    linear = sets["saturated"].copy()
+    config.getProcessor(plan.inputs[0].colorspace, build.SAMPLE_SPACE).getDefaultCPUProcessor().applyRGB(linear)
+    assert (numpy.abs(linear).min(axis=1) < 1e-3).all()
+
+
+def test_a_cube_is_measured_both_ways_and_trilinear_differs(plan, config, built):
+    source, output = plan.inputs[0], plan.outputs[0]
+    path = built / "aces-2.1/apple-log/apple-log_to_rec709_aces2-sdr-100nit-rec709_5.cube"
+    sets = build.test_sets(config, plan, source)
+    expected = {name: build.reference(config, source, output, s) for name, s in sets.items()}
+    error = build.measure(path, plan.variants[0], sets, expected)
+    assert list(error) == ["tetrahedral", "trilinear"]
+    assert error["tetrahedral"]["typical"] != error["trilinear"]["typical"]
+
+
+def test_tetrahedral_clf(plan, built):
+    text = (built / "aces-2.1/apple-log/apple-log_to_rec709_aces2-sdr-100nit-rec709_5.clf").read_text()
+    assert text.count('<LUT3D interpolation="tetrahedral" ') == 1
+    with pytest.raises(build.BuildError, match="exactly one LUT3D"):
+        build.tetrahedral_clf("<ProcessList></ProcessList>")
+    with pytest.raises(build.BuildError, match="exactly one LUT3D"):
+        build.tetrahedral_clf("<LUT3D a><LUT3D b>")
 
 
 def test_root_index_joins_the_folders(built):
@@ -332,13 +421,13 @@ def test_root_index_joins_the_folders(built):
         {"name": "apple-log", "colorspace": "Apple Log"},
         {"name": "arri-logc4", "colorspace": "ARRI LogC4"},
     ]
-    assert len(index["files"]) == 8
+    assert len(index["files"]) == 10
     assert index["error_unit"].startswith("10-bit code values")
 
 
 def test_checksums_match_the_files(built):
     lines = (built / "SHA256SUMS").read_text("utf-8").splitlines()
-    assert len(lines) == 8
+    assert len(lines) == 10
     assert lines == sorted(lines, key=lambda line: line.split("  ", 1)[1])
     for line in lines:
         digest, path = line.split("  ", 1)
@@ -347,11 +436,16 @@ def test_checksums_match_the_files(built):
 
 def test_index_markdown(built):
     text = (built / "index.md").read_text("utf-8")
-    assert "8 files, baked from the OpenColorIO config" in text
+    assert "10 files, baked from the OpenColorIO config" in text
     assert "`aces-2.1/<input>/<input>_to_<display>_<view>_<size>.<extension>`" in text
     assert "Each input and output pair comes as: `_5.cube`, `_5.clf`." in text
-    assert "| [`apple-log`](aces-2.1/apple-log/README.md) | Apple Log | 4 |" in text
-    assert "| `srgb` | `untonemapped` | sRGB - Display | Un-tone-mapped |" in text
+    assert "| [`apple-log`](aces-2.1/apple-log/README.md) | Apple Log | 5 |" in text
+    assert "| `srgb` | `untonemapped` | sRGB - Display | Un-tone-mapped | baked |" in text
+    assert (
+        "| `g22-rec709` | `video-colorimetric` | Gamma 2.2 Rec.709 - Display | "
+        "Video (colorimetric) | direct |"
+    ) in text
+    assert "`aces-2.1/<input>/<input>_to_<display>_<view>.clf`" in text
 
 
 def test_llms_text_links_exist(built):
@@ -380,7 +474,7 @@ def write_plan(root: Path, text: str = PLAN_TEXT) -> Path:
 
 def test_main_builds_one_input_without_the_root_indexes(tmp_path, capsys):
     assert build.main(["--input", "arri-logc4"], root=write_plan(tmp_path)) == 0
-    assert capsys.readouterr().out == "aces-2.1/arri-logc4: 4 files\n"
+    assert capsys.readouterr().out == "aces-2.1/arri-logc4: 5 files\n"
     assert (tmp_path / "aces-2.1/arri-logc4/index.json").is_file()
     assert not (tmp_path / "aces-2.1/apple-log").exists()
     assert not (tmp_path / "index.json").exists()
@@ -449,3 +543,42 @@ def test_a_cube_is_three_dimensional_even_without_channel_crosstalk():
     assert plan.inputs[0].colorspace == "Apple Log"
     assert "LUT_3D_SIZE 5\n" in text
     assert "LUT_1D_SIZE" not in text
+
+
+def test_a_direct_file_holds_the_steps_and_is_close_to_exact(plan, config, built):
+    source, output = plan.inputs[0], plan.outputs[2]
+    path = built / "aces-2.1/apple-log/apple-log_to_g22-rec709_video-colorimetric.clf"
+    text = path.read_text("utf-8")
+    assert "<LUT3D" not in text and "<Matrix" in text
+    assert "<Description>Apple Log to Gamma 2.2 Rec.709 - Display, Video (colorimetric)</Description>" in text
+    for line in build.header_lines(plan, source, output):
+        assert f"<Description>{line}</Description>" in text
+    samples = build.sample_colors(config, plan, source)
+    expected = build.reference(config, source, output, samples)
+    assert build.error_statistics(build.through_file(path, samples), expected)["max"] < 0.01
+    assert text == build.bake(config, plan, source, output, build.DIRECT)
+
+
+def test_a_direct_output_refuses_a_step_clf_cannot_hold(plan, config):
+    output = build.Output(
+        "rec2100-hlg", "untonemapped", "Rec.2100-HLG - Display", "Un-tone-mapped", "loose", True
+    )
+    with pytest.raises(build.BuildError, match="cannot be written as a direct CLF") as raised:
+        build.bake(config, plan, plan.inputs[1], output, build.DIRECT)
+    assert "arri-logc4_to_rec2100-hlg_untonemapped.clf" in str(raised.value)
+
+
+def test_naming_lines_without_a_direct_output(plan):
+    import dataclasses
+
+    baked_only = dataclasses.replace(plan, outputs=plan.outputs[:2])
+    assert len(build.naming_lines(baked_only)) == 2
+    assert len(build.naming_lines(plan)) == 3
+
+
+def test_a_direct_file_says_it_is_not_baked(plan):
+    baked = build.header_lines(plan, plan.inputs[0], plan.outputs[0])[-1]
+    direct = build.header_lines(plan, plan.inputs[0], plan.outputs[2])[-1]
+    assert "A baked approximation." in baked and "not a baked table" not in baked
+    assert "The steps of the transform, not a baked table." in direct
+    assert "baked approximation" not in direct

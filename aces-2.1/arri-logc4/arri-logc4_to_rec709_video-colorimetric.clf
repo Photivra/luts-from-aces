@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProcessList compCLFversion="3" xmlns="http://www.smpte-ra.org/ns/2136-1/2024" id="urn:uuid:79534315-6870-a27e-0103-4ea2e0783214">
+    <Description>ARRI LogC4 to Rec.1886 Rec.709 - Display, Video (colorimetric)</Description>
+    <Description>Input: ARRI LogC4</Description>
+    <Description>Display: Rec.1886 Rec.709 - Display</Description>
+    <Description>View: Video (colorimetric)</Description>
+    <Description>Config: studio-config-v5.0.0_aces-v2.1_ocio-v2.6</Description>
+    <Description>OpenColorIO: 2.6.0</Description>
+    <Description>Library: luts-from-aces 1.0.0</Description>
+    <Description>Not an official ACES or Academy product. The steps of the transform, not a baked table. Licence and notices: https://github.com/Photivra/luts-from-aces</Description>
+    <Log inBitDepth="32f" outBitDepth="32f" style="cameraLogToLin">
+        <LogParams base="2" linSideSlope="2231.82630906769" linSideOffset="64" logSideSlope="0.0647954196341293" logSideOffset="-0.295908392682586" linSideBreak="-0.0180569961199113" />
+    </Log>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+  0.750957362824734   0.144422786709757   0.104619850465509
+0.000821837079380207       1.007397584885 -0.00821942196438358
+-0.000499952143533471 -0.000854177231436971      1.00135412937497
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+  0.938279849277255 -0.0044514458123614  0.0166275235867762
+  0.337368890787837   0.729521566690265 -0.0668904574781023
+0.00117395084968588 -0.00371070640205256     1.09159450631225
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+                  1                   0                   0
+                  0                   1                   0
+                  0                   0                   1
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+   3.24096994190452   -1.53738317757009  -0.498610760293003
+  -0.96924363628088    1.87596750150772  0.0415550574071756
+ 0.0556300796969936  -0.203976958888977    1.05697151424288
+        </Array>
+    </Matrix>
+    <Exponent inBitDepth="32f" outBitDepth="32f" style="basicMirrorRev">
+        <ExponentParams exponent="2.4" />
+    </Exponent>
+</ProcessList>

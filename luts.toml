@@ -34,18 +34,17 @@ stops_over = 5.0
 
 # A regression guard, not a quality promise: the build fails when a file's mean error,
 # in 10-bit code values, is over the limit for its size. The limits sit just above the
-# largest value measured on 2026-12-24: 2.51 and 1.06 for the ACES 2.0 views, and 29.04
-# and 17.82 for the two views without tone mapping, which a cube follows far less
-# closely in the shadows (docs/ACCURACY.md).
+# largest value measured on 2026-12-24: 2.51 and 1.06 for the baked ACES 2.0 views, and
+# 0.000 for the direct files (largest single error 0.003).
 [limits.tone-mapped]
 33 = 3.0
 65 = 1.5
 
 [limits.not-tone-mapped]
-33 = 32.0
-65 = 20.0
+direct = 0.01
 
-# The camera log formats: every color space the config marks as a camera log encoding.
+# The camera log formats: every color space of the config with encoding "log" and a family
+# under "Input/". ACEScc, ACEScct, ADX10 and ADX16 are log too, but not camera formats.
 [[inputs]]
 name = "apple-log"
 colorspace = "Apple Log"
@@ -106,7 +105,8 @@ colorspace = "S-Log3 Venice S-Gamut3"
 name = "slog3-venice-sgamut3cine"
 colorspace = "S-Log3 Venice S-Gamut3.Cine"
 
-# The outputs: every display and view pair in the config except "Raw".
+# The outputs, in the config's order: every display and view pair except "Raw" and the
+# held outputs at the end of this file. A view without tone mapping is written direct.
 [[outputs]]
 display_name = "srgb"
 view_name = "aces2-sdr-100nit-rec709"
@@ -114,10 +114,42 @@ display = "sRGB - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
 [[outputs]]
+display_name = "srgb"
+view_name = "untonemapped"
+display = "sRGB - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
+display_name = "srgb"
+view_name = "video-colorimetric"
+display = "sRGB - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
 display_name = "display-p3"
 view_name = "aces2-sdr-100nit-p3d65"
 display = "Display P3 - Display"
 view = "ACES 2.0 - SDR 100 nits (P3 D65)"
+
+[[outputs]]
+display_name = "display-p3"
+view_name = "untonemapped"
+display = "Display P3 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
+display_name = "display-p3"
+view_name = "video-colorimetric"
+display = "Display P3 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+direct = true
 
 [[outputs]]
 display_name = "display-p3-hdr"
@@ -132,10 +164,42 @@ display = "Display P3 HDR - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
 [[outputs]]
+display_name = "display-p3-hdr"
+view_name = "untonemapped"
+display = "Display P3 HDR - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
+display_name = "display-p3-hdr"
+view_name = "video-colorimetric"
+display = "Display P3 HDR - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
 display_name = "g22-rec709"
 view_name = "aces2-sdr-100nit-rec709"
 display = "Gamma 2.2 Rec.709 - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
+
+[[outputs]]
+display_name = "g22-rec709"
+view_name = "untonemapped"
+display = "Gamma 2.2 Rec.709 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
+display_name = "g22-rec709"
+view_name = "video-colorimetric"
+display = "Gamma 2.2 Rec.709 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+direct = true
 
 [[outputs]]
 display_name = "g26-p3d65"
@@ -150,10 +214,42 @@ display = "Gamma 2.6 P3-D65 - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
 [[outputs]]
+display_name = "g26-p3d65"
+view_name = "untonemapped"
+display = "Gamma 2.6 P3-D65 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
+display_name = "g26-p3d65"
+view_name = "video-colorimetric"
+display = "Gamma 2.6 P3-D65 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
 display_name = "rec709"
 view_name = "aces2-sdr-100nit-rec709"
 display = "Rec.1886 Rec.709 - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
+
+[[outputs]]
+display_name = "rec709"
+view_name = "untonemapped"
+display = "Rec.1886 Rec.709 - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
+display_name = "rec709"
+view_name = "video-colorimetric"
+display = "Rec.1886 Rec.709 - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+direct = true
 
 [[outputs]]
 display_name = "rec2100-hlg"
@@ -216,6 +312,22 @@ display = "Rec.2100-PQ - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
 [[outputs]]
+display_name = "rec2100-pq"
+view_name = "untonemapped"
+display = "Rec.2100-PQ - Display"
+view = "Un-tone-mapped"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
+display_name = "rec2100-pq"
+view_name = "video-colorimetric"
+display = "Rec.2100-PQ - Display"
+view = "Video (colorimetric)"
+limits = "not-tone-mapped"
+direct = true
+
+[[outputs]]
 display_name = "st2084-p3d65"
 view_name = "aces2-hdr-1000nit-p3d65"
 display = "ST2084-P3-D65 - Display"
@@ -251,132 +363,36 @@ view_name = "aces2-sdr-100nit-rec709"
 display = "ST2084-P3-D65 - Display"
 view = "ACES 2.0 - SDR 100 nits (Rec.709)"
 
-# Held outputs: display and view pairs of the config that build.py does not bake (the
-# maintainer's decision of 2026-12-24). These two views have no tone mapping, and a cube
-# follows them far less closely in the shadows (docs/ACCURACY.md). Rename a block to
-# [[outputs]] to bake it.
-[[held_outputs]]
-display_name = "srgb"
+[[outputs]]
+display_name = "st2084-p3d65"
 view_name = "untonemapped"
-display = "sRGB - Display"
+display = "ST2084-P3-D65 - Display"
 view = "Un-tone-mapped"
 limits = "not-tone-mapped"
+direct = true
 
-[[held_outputs]]
-display_name = "srgb"
+[[outputs]]
+display_name = "st2084-p3d65"
 view_name = "video-colorimetric"
-display = "sRGB - Display"
+display = "ST2084-P3-D65 - Display"
 view = "Video (colorimetric)"
 limits = "not-tone-mapped"
+direct = true
 
-[[held_outputs]]
-display_name = "display-p3"
-view_name = "untonemapped"
-display = "Display P3 - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "display-p3"
-view_name = "video-colorimetric"
-display = "Display P3 - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "display-p3-hdr"
-view_name = "untonemapped"
-display = "Display P3 HDR - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "display-p3-hdr"
-view_name = "video-colorimetric"
-display = "Display P3 HDR - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "g22-rec709"
-view_name = "untonemapped"
-display = "Gamma 2.2 Rec.709 - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "g22-rec709"
-view_name = "video-colorimetric"
-display = "Gamma 2.2 Rec.709 - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "g26-p3d65"
-view_name = "untonemapped"
-display = "Gamma 2.6 P3-D65 - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "g26-p3d65"
-view_name = "video-colorimetric"
-display = "Gamma 2.6 P3-D65 - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "rec709"
-view_name = "untonemapped"
-display = "Rec.1886 Rec.709 - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "rec709"
-view_name = "video-colorimetric"
-display = "Rec.1886 Rec.709 - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
+# Held outputs: display and view pairs of the config that build.py does not write. The
+# Rec.2100-HLG display's two views without tone mapping cannot be written as a direct CLF
+# (OpenColorIO's HLG step has no CLF form), and a baked cube follows a view without tone
+# mapping far less closely in the shadows (docs/ACCURACY.md; the maintainer's decision of
+# 2026-12-24).
 [[held_outputs]]
 display_name = "rec2100-hlg"
 view_name = "untonemapped"
 display = "Rec.2100-HLG - Display"
 view = "Un-tone-mapped"
-limits = "not-tone-mapped"
 
 [[held_outputs]]
 display_name = "rec2100-hlg"
 view_name = "video-colorimetric"
 display = "Rec.2100-HLG - Display"
 view = "Video (colorimetric)"
-limits = "not-tone-mapped"
 
-[[held_outputs]]
-display_name = "rec2100-pq"
-view_name = "untonemapped"
-display = "Rec.2100-PQ - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "rec2100-pq"
-view_name = "video-colorimetric"
-display = "Rec.2100-PQ - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "st2084-p3d65"
-view_name = "untonemapped"
-display = "ST2084-P3-D65 - Display"
-view = "Un-tone-mapped"
-limits = "not-tone-mapped"
-
-[[held_outputs]]
-display_name = "st2084-p3d65"
-view_name = "video-colorimetric"
-display = "ST2084-P3-D65 - Display"
-view = "Video (colorimetric)"
-limits = "not-tone-mapped"

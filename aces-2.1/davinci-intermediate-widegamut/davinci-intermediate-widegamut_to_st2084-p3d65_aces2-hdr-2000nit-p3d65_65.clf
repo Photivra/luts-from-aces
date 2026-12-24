@@ -8,7 +8,7 @@
     <Description>OpenColorIO: 2.6.0</Description>
     <Description>Library: luts-from-aces 1.0.0</Description>
     <Description>Not an official ACES or Academy product. A baked approximation. Licence and notices: https://github.com/Photivra/luts-from-aces</Description>
-    <LUT3D inBitDepth="32f" outBitDepth="32f">
+    <LUT3D interpolation="tetrahedral" inBitDepth="32f" outBitDepth="32f">
         <Array dim="65 65 65 3">
 7.309427e-07 7.309427e-07 7.309427e-07
 7.309427e-07 7.309427e-07 0.0026195745

@@ -17,9 +17,66 @@
       "bytes": 970728,
       "sha256": "e058c25f1c71dd599a307544bbd5a231cd76b12fcb34548bcca6ba9e5e84c372",
       "error": {
-        "mean": 2.248,
-        "p99": 10.733,
-        "max": 193.585
+        "tetrahedral": {
+          "typical": {
+            "mean": 2.248,
+            "p99": 15.531,
+            "max": 193.585,
+            "over4": 33.383,
+            "over10": 3.241
+          },
+          "saturated": {
+            "mean": 6.875,
+            "p99": 148.87,
+            "max": 173.721,
+            "over4": 56.26,
+            "over10": 24.955
+          },
+          "greys": {
+            "mean": 0.93,
+            "p99": 4.777,
+            "max": 5.36,
+            "over4": 2.002,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 4.392,
+            "p99": 155.099,
+            "max": 787.914,
+            "over4": 39.329,
+            "over10": 16.047
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.48,
+            "p99": 22.342,
+            "max": 195.45,
+            "over4": 39.89,
+            "over10": 7.164
+          },
+          "saturated": {
+            "mean": 8.282,
+            "p99": 184.099,
+            "max": 253.972,
+            "over4": 56.425,
+            "over10": 30.03
+          },
+          "greys": {
+            "mean": 0.806,
+            "p99": 7.462,
+            "max": 8.337,
+            "over4": 6.177,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 5.366,
+            "p99": 167.036,
+            "max": 923.796,
+            "over4": 44.514,
+            "over10": 20.181
+          }
+        }
       }
     },
     {
@@ -29,12 +86,39 @@
       "input": "ARRI LogC4",
       "display": "Display P3 HDR - Display",
       "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
-      "bytes": 11535145,
-      "sha256": "cf377b793c4de580830a6876bfc533ebe3e82f4de80ca788bdb79809d335c4d6",
+      "bytes": 11535173,
+      "sha256": "81cde3bc88c658b841e238d1da571064d894d1084a2416fd6dd215707f65643a",
       "error": {
-        "mean": 0.638,
-        "p99": 3.738,
-        "max": 129.277
+        "as-written": {
+          "typical": {
+            "mean": 0.638,
+            "p99": 5.613,
+            "max": 129.277,
+            "over4": 2.117,
+            "over10": 0.237
+          },
+          "saturated": {
+            "mean": 3.17,
+            "p99": 104.31,
+            "max": 131.178,
+            "over4": 20.585,
+            "over10": 8.6
+          },
+          "greys": {
+            "mean": 0.239,
+            "p99": 1.614,
+            "max": 2.129,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.604,
+            "p99": 80.442,
+            "max": 497.805,
+            "over4": 11.677,
+            "over10": 6.128
+          }
+        }
       }
     },
     {
@@ -47,9 +131,66 @@
       "bytes": 7415304,
       "sha256": "30b2f7ca6863f1c7f44e8fb18e493560fcefb95ff4de76c9e2c12e5ccf78f000",
       "error": {
-        "mean": 0.638,
-        "p99": 3.738,
-        "max": 129.277
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.638,
+            "p99": 5.613,
+            "max": 129.277,
+            "over4": 2.117,
+            "over10": 0.237
+          },
+          "saturated": {
+            "mean": 3.17,
+            "p99": 104.31,
+            "max": 131.178,
+            "over4": 20.585,
+            "over10": 8.6
+          },
+          "greys": {
+            "mean": 0.239,
+            "p99": 1.614,
+            "max": 2.129,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.604,
+            "p99": 80.442,
+            "max": 497.805,
+            "over4": 11.677,
+            "over10": 6.129
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.765,
+            "p99": 8.245,
+            "max": 128.751,
+            "over4": 4.71,
+            "over10": 0.589
+          },
+          "saturated": {
+            "mean": 3.903,
+            "p99": 113.162,
+            "max": 151.024,
+            "over4": 28.79,
+            "over10": 13.175
+          },
+          "greys": {
+            "mean": 0.326,
+            "p99": 1.949,
+            "max": 2.297,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.95,
+            "p99": 88.575,
+            "max": 578.307,
+            "over4": 15.016,
+            "over10": 7.795
+          }
+        }
       }
     },
     {
@@ -62,9 +203,66 @@
       "bytes": 970728,
       "sha256": "2231fd397ce5e71b9e945963a1df50e40300458ed03c06921512c27174654d76",
       "error": {
-        "mean": 2.051,
-        "p99": 11.081,
-        "max": 73.818
+        "tetrahedral": {
+          "typical": {
+            "mean": 2.051,
+            "p99": 14.229,
+            "max": 73.818,
+            "over4": 25.83,
+            "over10": 3.571
+          },
+          "saturated": {
+            "mean": 4.574,
+            "p99": 76.735,
+            "max": 115.989,
+            "over4": 44.15,
+            "over10": 18.395
+          },
+          "greys": {
+            "mean": 0.425,
+            "p99": 4.279,
+            "max": 5.074,
+            "over4": 1.587,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.809,
+            "p99": 17.14,
+            "max": 113.742,
+            "over4": 6.866,
+            "over10": 2.439
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.3,
+            "p99": 17.822,
+            "max": 127.033,
+            "over4": 33.418,
+            "over10": 7.63
+          },
+          "saturated": {
+            "mean": 6.111,
+            "p99": 98.391,
+            "max": 142.849,
+            "over4": 49.93,
+            "over10": 26.95
+          },
+          "greys": {
+            "mean": 0.442,
+            "p99": 4.441,
+            "max": 4.78,
+            "over4": 2.051,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.018,
+            "p99": 20.757,
+            "max": 143.172,
+            "over4": 9.864,
+            "over10": 3.635
+          }
+        }
       }
     },
     {
@@ -74,12 +272,39 @@
       "input": "ARRI LogC4",
       "display": "Display P3 HDR - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535149,
-      "sha256": "c0181dbef6630a6ffe362f9be7a0ae72d6a8d729c7c371faad7ec6c91e1e6f83",
+      "bytes": 11535177,
+      "sha256": "e1e45a0fda8a9e8e01281f4a73b8eb8ac3d963d856561527132879ebcc6652b3",
       "error": {
-        "mean": 0.558,
-        "p99": 3.735,
-        "max": 60.596
+        "as-written": {
+          "typical": {
+            "mean": 0.558,
+            "p99": 4.881,
+            "max": 60.596,
+            "over4": 1.901,
+            "over10": 0.051
+          },
+          "saturated": {
+            "mean": 2.537,
+            "p99": 61.629,
+            "max": 92.289,
+            "over4": 18.775,
+            "over10": 5.455
+          },
+          "greys": {
+            "mean": 0.104,
+            "p99": 1.249,
+            "max": 1.746,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.229,
+            "p99": 6.381,
+            "max": 78.48,
+            "over4": 1.827,
+            "over10": 0.41
+          }
+        }
       }
     },
     {
@@ -92,9 +317,150 @@
       "bytes": 7415304,
       "sha256": "af46e05562b8d3ffecbf1c97a86f01a02f9988cf9a51383c8b2984c9c81cd84c",
       "error": {
-        "mean": 0.558,
-        "p99": 3.735,
-        "max": 60.596
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.558,
+            "p99": 4.88,
+            "max": 60.596,
+            "over4": 1.901,
+            "over10": 0.051
+          },
+          "saturated": {
+            "mean": 2.537,
+            "p99": 61.628,
+            "max": 92.289,
+            "over4": 18.775,
+            "over10": 5.46
+          },
+          "greys": {
+            "mean": 0.104,
+            "p99": 1.248,
+            "max": 1.745,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.229,
+            "p99": 6.382,
+            "max": 78.48,
+            "over4": 1.827,
+            "over10": 0.41
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.7,
+            "p99": 6.948,
+            "max": 70.621,
+            "over4": 5.176,
+            "over10": 0.137
+          },
+          "saturated": {
+            "mean": 3.063,
+            "p99": 68.338,
+            "max": 93.779,
+            "over4": 24.07,
+            "over10": 8.275
+          },
+          "greys": {
+            "mean": 0.15,
+            "p99": 1.583,
+            "max": 1.906,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.3,
+            "p99": 8.091,
+            "max": 94.826,
+            "over4": 2.788,
+            "over10": 0.625
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_display-p3-hdr_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Display P3 HDR - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2091,
+      "sha256": "ce7a497755b9b25235f80679c6b31c97f4ec2d2fe9df3bb7c413365435994ae1",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_display-p3-hdr_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Display P3 HDR - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2388,
+      "sha256": "9316430255fc5a9269b680463901f70e2938dcfcb60f4516348ee7dea45ce3f2",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -107,9 +473,66 @@
       "bytes": 970718,
       "sha256": "5bddd3186d61126c582615f13cf9e7978174ccc44b8c1fce293cda33589745d2",
       "error": {
-        "mean": 1.858,
-        "p99": 9.032,
-        "max": 67.508
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.858,
+            "p99": 11.572,
+            "max": 67.508,
+            "over4": 21.62,
+            "over10": 1.835
+          },
+          "saturated": {
+            "mean": 3.953,
+            "p99": 66.662,
+            "max": 88.211,
+            "over4": 47.875,
+            "over10": 14.84
+          },
+          "greys": {
+            "mean": 0.425,
+            "p99": 4.279,
+            "max": 5.074,
+            "over4": 1.587,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.128,
+            "p99": 39.699,
+            "max": 204.214,
+            "over4": 9.752,
+            "over10": 4.419
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.02,
+            "p99": 15.038,
+            "max": 113.462,
+            "over4": 29.567,
+            "over10": 4.476
+          },
+          "saturated": {
+            "mean": 5.038,
+            "p99": 86.394,
+            "max": 130.441,
+            "over4": 48.135,
+            "over10": 22.02
+          },
+          "greys": {
+            "mean": 0.464,
+            "p99": 6.13,
+            "max": 6.837,
+            "over4": 4.932,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.372,
+            "p99": 44.115,
+            "max": 283.064,
+            "over4": 12.714,
+            "over10": 5.887
+          }
+        }
       }
     },
     {
@@ -119,12 +542,39 @@
       "input": "ARRI LogC4",
       "display": "Display P3 - Display",
       "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
-      "bytes": 11535137,
-      "sha256": "1cf7a03bfb985bcace1aacb741924df3efb4002b1a7f4bafcd055aa4b86b9490",
+      "bytes": 11535165,
+      "sha256": "770abcf6a8be2ba8e167737e39e69abdb6b672ff2a6838d6060ebd5684e30523",
       "error": {
-        "mean": 0.5,
-        "p99": 2.907,
-        "max": 47.063
+        "as-written": {
+          "typical": {
+            "mean": 0.5,
+            "p99": 3.88,
+            "max": 47.063,
+            "over4": 0.91,
+            "over10": 0.026
+          },
+          "saturated": {
+            "mean": 1.946,
+            "p99": 50.461,
+            "max": 84.346,
+            "over4": 11.985,
+            "over10": 4.53
+          },
+          "greys": {
+            "mean": 0.104,
+            "p99": 1.249,
+            "max": 1.746,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.349,
+            "p99": 14.732,
+            "max": 159.771,
+            "over4": 3.318,
+            "over10": 1.474
+          }
+        }
       }
     },
     {
@@ -137,9 +587,150 @@
       "bytes": 7415294,
       "sha256": "15dce71285e5e9f55bac9e0fb41b0e09c3d3ea1d0ab125a978796fafd033aa16",
       "error": {
-        "mean": 0.5,
-        "p99": 2.906,
-        "max": 47.063
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.5,
+            "p99": 3.88,
+            "max": 47.063,
+            "over4": 0.91,
+            "over10": 0.026
+          },
+          "saturated": {
+            "mean": 1.947,
+            "p99": 50.461,
+            "max": 84.346,
+            "over4": 11.985,
+            "over10": 4.53
+          },
+          "greys": {
+            "mean": 0.104,
+            "p99": 1.248,
+            "max": 1.745,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.349,
+            "p99": 14.732,
+            "max": 159.771,
+            "over4": 3.318,
+            "over10": 1.474
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.602,
+            "p99": 5.513,
+            "max": 59.534,
+            "over4": 2.889,
+            "over10": 0.071
+          },
+          "saturated": {
+            "mean": 2.274,
+            "p99": 56.345,
+            "max": 91.807,
+            "over4": 16.315,
+            "over10": 5.745
+          },
+          "greys": {
+            "mean": 0.148,
+            "p99": 1.583,
+            "max": 1.906,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.435,
+            "p99": 17.187,
+            "max": 194.614,
+            "over4": 4.449,
+            "over10": 1.824
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_display-p3_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Display P3 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2083,
+      "sha256": "e2fbb7162306aecd3f2a2b9d657bdb7204e05ab01c3af5c58efb7b59a6ba835d",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_display-p3_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Display P3 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2380,
+      "sha256": "68814352a571b8c7e4edbf9340ef85831590487b1ec60e5e42e9447a042de606",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -152,9 +743,66 @@
       "bytes": 970734,
       "sha256": "5650e4335b37d30b5014aaea93c57e518961402a1e00ee330f32a2e40d7f2e61",
       "error": {
-        "mean": 1.863,
-        "p99": 11.831,
-        "max": 84.656
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.863,
+            "p99": 14.642,
+            "max": 84.656,
+            "over4": 30.105,
+            "over10": 4.944
+          },
+          "saturated": {
+            "mean": 5.819,
+            "p99": 94.152,
+            "max": 122.633,
+            "over4": 53.915,
+            "over10": 29.415
+          },
+          "greys": {
+            "mean": 0.322,
+            "p99": 1.353,
+            "max": 1.503,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.311,
+            "p99": 50.383,
+            "max": 322.171,
+            "over4": 10.433,
+            "over10": 5.539
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.623,
+            "p99": 18.807,
+            "max": 130.531,
+            "over4": 46.221,
+            "over10": 10.713
+          },
+          "saturated": {
+            "mean": 7.552,
+            "p99": 102.882,
+            "max": 146.174,
+            "over4": 57.27,
+            "over10": 38.16
+          },
+          "greys": {
+            "mean": 0.689,
+            "p99": 9.397,
+            "max": 9.674,
+            "over4": 12.842,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.584,
+            "p99": 55.607,
+            "max": 324.266,
+            "over4": 13.545,
+            "over10": 7.022
+          }
+        }
       }
     },
     {
@@ -164,12 +812,39 @@
       "input": "ARRI LogC4",
       "display": "Gamma 2.2 Rec.709 - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535153,
-      "sha256": "a8384ceb625c6882f2d01eaf75203d0073dface02f9aa419e936ead1b0c85765",
+      "bytes": 11535181,
+      "sha256": "743d73db3ea42bb81a5e22e40946f9d85fe6d5e3a715a88a120ce0f7d127c5db",
       "error": {
-        "mean": 0.657,
-        "p99": 4.522,
-        "max": 61.164
+        "as-written": {
+          "typical": {
+            "mean": 0.657,
+            "p99": 5.933,
+            "max": 61.164,
+            "over4": 3.634,
+            "over10": 0.085
+          },
+          "saturated": {
+            "mean": 3.658,
+            "p99": 67.798,
+            "max": 92.555,
+            "over4": 32.87,
+            "over10": 16.305
+          },
+          "greys": {
+            "mean": 0.086,
+            "p99": 0.475,
+            "max": 0.887,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.417,
+            "p99": 18.396,
+            "max": 179.602,
+            "over4": 3.849,
+            "over10": 1.818
+          }
+        }
       }
     },
     {
@@ -182,9 +857,150 @@
       "bytes": 7415310,
       "sha256": "95b00ba93e3be6bbce4add7b2c6645e07c15fcba322e74cd916a36266b59842a",
       "error": {
-        "mean": 0.657,
-        "p99": 4.522,
-        "max": 61.164
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.657,
+            "p99": 5.933,
+            "max": 61.164,
+            "over4": 3.635,
+            "over10": 0.085
+          },
+          "saturated": {
+            "mean": 3.658,
+            "p99": 67.798,
+            "max": 92.554,
+            "over4": 32.87,
+            "over10": 16.305
+          },
+          "greys": {
+            "mean": 0.086,
+            "p99": 0.475,
+            "max": 0.887,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.417,
+            "p99": 18.396,
+            "max": 179.603,
+            "over4": 3.849,
+            "over10": 1.818
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.045,
+            "p99": 7.839,
+            "max": 81.476,
+            "over4": 8.476,
+            "over10": 0.229
+          },
+          "saturated": {
+            "mean": 4.394,
+            "p99": 74.85,
+            "max": 97.444,
+            "over4": 37.84,
+            "over10": 21.295
+          },
+          "greys": {
+            "mean": 0.25,
+            "p99": 3.333,
+            "max": 3.81,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.518,
+            "p99": 22.549,
+            "max": 260.117,
+            "over4": 5.088,
+            "over10": 2.228
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_g22-rec709_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2079,
+      "sha256": "85fcf5085be22bffeb418029cf0470bb6c687510c20f419971e63ae167666558",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_g22-rec709_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2376,
+      "sha256": "bcce36e5a9a26e0712701a8659890fef21a2a60d62af74caac966d4174befb08",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -197,9 +1013,66 @@
       "bytes": 970730,
       "sha256": "e81b6f2e1d52032cbd5e407e5aa7ddc5610e6dbd3407e891befc459350502fc7",
       "error": {
-        "mean": 1.704,
-        "p99": 8.897,
-        "max": 116.485
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.704,
+            "p99": 10.982,
+            "max": 116.485,
+            "over4": 22.22,
+            "over10": 1.607
+          },
+          "saturated": {
+            "mean": 5.678,
+            "p99": 132.918,
+            "max": 141.931,
+            "over4": 52.425,
+            "over10": 22.17
+          },
+          "greys": {
+            "mean": 0.282,
+            "p99": 1.818,
+            "max": 2.682,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.282,
+            "p99": 60.681,
+            "max": 230.795,
+            "over4": 9.77,
+            "over10": 4.926
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.755,
+            "p99": 12.996,
+            "max": 152.079,
+            "over4": 52.149,
+            "over10": 3.653
+          },
+          "saturated": {
+            "mean": 7.231,
+            "p99": 134.794,
+            "max": 168.956,
+            "over4": 64.19,
+            "over10": 29.94
+          },
+          "greys": {
+            "mean": 0.678,
+            "p99": 7.378,
+            "max": 7.908,
+            "over4": 9.937,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.534,
+            "p99": 66.3,
+            "max": 278.604,
+            "over4": 12.533,
+            "over10": 6.302
+          }
+        }
       }
     },
     {
@@ -209,12 +1082,39 @@
       "input": "ARRI LogC4",
       "display": "Gamma 2.6 P3-D65 - Display",
       "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
-      "bytes": 11535149,
-      "sha256": "10b03b4db28d192e3243d67b17d97ce705933ea5afd39a0067c1b27bae75e09e",
+      "bytes": 11535177,
+      "sha256": "168986260908c98871f9a9633e18df46f7fd19d982bd5781e21c24b02071bca9",
       "error": {
-        "mean": 0.745,
-        "p99": 4.505,
-        "max": 84.984
+        "as-written": {
+          "typical": {
+            "mean": 0.745,
+            "p99": 6.093,
+            "max": 84.984,
+            "over4": 3.773,
+            "over10": 0.087
+          },
+          "saturated": {
+            "mean": 3.744,
+            "p99": 97.211,
+            "max": 127.671,
+            "over4": 28.675,
+            "over10": 12.925
+          },
+          "greys": {
+            "mean": 0.084,
+            "p99": 0.914,
+            "max": 2.598,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.429,
+            "p99": 21.835,
+            "max": 184.889,
+            "over4": 3.688,
+            "over10": 1.912
+          }
+        }
       }
     },
     {
@@ -227,9 +1127,66 @@
       "bytes": 7415306,
       "sha256": "ee29757961dbc6f409a9648c16cb9d6351b148386ff17704c03bee79e705de12",
       "error": {
-        "mean": 0.746,
-        "p99": 4.505,
-        "max": 84.984
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.746,
+            "p99": 6.093,
+            "max": 84.984,
+            "over4": 3.773,
+            "over10": 0.087
+          },
+          "saturated": {
+            "mean": 3.744,
+            "p99": 97.21,
+            "max": 127.671,
+            "over4": 28.675,
+            "over10": 12.925
+          },
+          "greys": {
+            "mean": 0.084,
+            "p99": 0.913,
+            "max": 2.597,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.429,
+            "p99": 21.835,
+            "max": 184.889,
+            "over4": 3.688,
+            "over10": 1.912
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.255,
+            "p99": 7.088,
+            "max": 101.222,
+            "over4": 11.998,
+            "over10": 0.119
+          },
+          "saturated": {
+            "mean": 4.331,
+            "p99": 99.581,
+            "max": 135.117,
+            "over4": 32.76,
+            "over10": 13.795
+          },
+          "greys": {
+            "mean": 0.238,
+            "p99": 3.512,
+            "max": 4.679,
+            "over4": 0.586,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.523,
+            "p99": 25.984,
+            "max": 191.089,
+            "over4": 4.855,
+            "over10": 2.376
+          }
+        }
       }
     },
     {
@@ -242,9 +1199,66 @@
       "bytes": 970732,
       "sha256": "3e09f59a30a27dae3a097c22eb86f410f70efad36348c87cee46f2a431ed6962",
       "error": {
-        "mean": 2.001,
-        "p99": 12.106,
-        "max": 122.583
+        "tetrahedral": {
+          "typical": {
+            "mean": 2.001,
+            "p99": 14.44,
+            "max": 122.583,
+            "over4": 28.277,
+            "over10": 5.65
+          },
+          "saturated": {
+            "mean": 7.125,
+            "p99": 142.567,
+            "max": 187.936,
+            "over4": 53.99,
+            "over10": 27.4
+          },
+          "greys": {
+            "mean": 0.282,
+            "p99": 1.818,
+            "max": 2.682,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.755,
+            "p99": 16.107,
+            "max": 169.344,
+            "over4": 6.505,
+            "over10": 2.251
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.677,
+            "p99": 17.707,
+            "max": 155.436,
+            "over4": 43.346,
+            "over10": 10.834
+          },
+          "saturated": {
+            "mean": 9.291,
+            "p99": 164.408,
+            "max": 205.891,
+            "over4": 69.855,
+            "over10": 39.75
+          },
+          "greys": {
+            "mean": 0.499,
+            "p99": 4.66,
+            "max": 4.802,
+            "over4": 4.199,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.949,
+            "p99": 19.575,
+            "max": 196.322,
+            "over4": 9.275,
+            "over10": 3.314
+          }
+        }
       }
     },
     {
@@ -254,12 +1268,39 @@
       "input": "ARRI LogC4",
       "display": "Gamma 2.6 P3-D65 - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535153,
-      "sha256": "e76291b490835718482fcb6b27fbc2b3aed2c679107d07bf9d6d3e96f7126733",
+      "bytes": 11535181,
+      "sha256": "5f212d8c9e779ba5a6d7d55bed02d1d99fcff60ecfbad141c6fef6ec8e89a6a9",
       "error": {
-        "mean": 0.787,
-        "p99": 4.924,
-        "max": 109.443
+        "as-written": {
+          "typical": {
+            "mean": 0.787,
+            "p99": 6.106,
+            "max": 109.443,
+            "over4": 5.139,
+            "over10": 0.145
+          },
+          "saturated": {
+            "mean": 5.066,
+            "p99": 129.27,
+            "max": 163.508,
+            "over4": 36.405,
+            "over10": 12.565
+          },
+          "greys": {
+            "mean": 0.084,
+            "p99": 0.914,
+            "max": 2.598,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.222,
+            "p99": 6.164,
+            "max": 140.777,
+            "over4": 1.727,
+            "over10": 0.394
+          }
+        }
       }
     },
     {
@@ -272,9 +1313,150 @@
       "bytes": 7415308,
       "sha256": "f9f7ea93b67a3d1918b13fba4b62cb9c1b20b9edfa81150499e8addde39edc70",
       "error": {
-        "mean": 0.787,
-        "p99": 4.924,
-        "max": 109.444
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.787,
+            "p99": 6.106,
+            "max": 109.444,
+            "over4": 5.139,
+            "over10": 0.145
+          },
+          "saturated": {
+            "mean": 5.066,
+            "p99": 129.27,
+            "max": 163.508,
+            "over4": 36.4,
+            "over10": 12.565
+          },
+          "greys": {
+            "mean": 0.084,
+            "p99": 0.913,
+            "max": 2.597,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.222,
+            "p99": 6.164,
+            "max": 140.776,
+            "over4": 1.727,
+            "over10": 0.394
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.114,
+            "p99": 7.562,
+            "max": 122.125,
+            "over4": 9.992,
+            "over10": 0.279
+          },
+          "saturated": {
+            "mean": 5.903,
+            "p99": 131.545,
+            "max": 164.83,
+            "over4": 41.42,
+            "over10": 14.985
+          },
+          "greys": {
+            "mean": 0.203,
+            "p99": 2.317,
+            "max": 2.979,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.289,
+            "p99": 7.701,
+            "max": 141.41,
+            "over4": 2.597,
+            "over10": 0.6
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_g26-p3d65_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2077,
+      "sha256": "1893c9324e6132ff549872b8e31c5ca13d99f094f846aa39cfa9ffae1690ec09",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_g26-p3d65_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2374,
+      "sha256": "effd51e57ad9ca4e9da300888003ab8ea6e1cadb39476e3c1248eec679860321",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -287,9 +1469,66 @@
       "bytes": 970836,
       "sha256": "51136f2d971ebca8496a5606997181d623ea55f8e6e537c615fd70d58d7ab5c4",
       "error": {
-        "mean": 1.058,
-        "p99": 5.954,
-        "max": 42.285
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.058,
+            "p99": 7.374,
+            "max": 42.285,
+            "over4": 8.469,
+            "over10": 0.252
+          },
+          "saturated": {
+            "mean": 2.977,
+            "p99": 42.016,
+            "max": 47.892,
+            "over4": 40.095,
+            "over10": 9.12
+          },
+          "greys": {
+            "mean": 0.336,
+            "p99": 1.301,
+            "max": 1.45,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.985,
+            "p99": 24.288,
+            "max": 194.614,
+            "over4": 10.427,
+            "over10": 4.006
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.373,
+            "p99": 9.563,
+            "max": 69.162,
+            "over4": 14.9,
+            "over10": 0.807
+          },
+          "saturated": {
+            "mean": 3.929,
+            "p99": 61.424,
+            "max": 87.211,
+            "over4": 47.945,
+            "over10": 16.36
+          },
+          "greys": {
+            "mean": 0.27,
+            "p99": 2.741,
+            "max": 3.583,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.208,
+            "p99": 29.651,
+            "max": 274.163,
+            "over4": 13.288,
+            "over10": 5.166
+          }
+        }
       }
     },
     {
@@ -299,12 +1538,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.2100-HLG - Display",
       "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
-      "bytes": 12282967,
-      "sha256": "916c11990571076f2665deea95a1951331e8bd0b477a33d6141b030693473e70",
+      "bytes": 12282995,
+      "sha256": "27fe8a129a1d8baaac066bf57e15a3741e4ccc7052653411cb69961d4e4bcdb2",
       "error": {
-        "mean": 0.424,
-        "p99": 2.443,
-        "max": 32.999
+        "as-written": {
+          "typical": {
+            "mean": 0.424,
+            "p99": 3.129,
+            "max": 32.999,
+            "over4": 0.308,
+            "over10": 0.013
+          },
+          "saturated": {
+            "mean": 1.43,
+            "p99": 26.915,
+            "max": 30.468,
+            "over4": 13.03,
+            "over10": 4.095
+          },
+          "greys": {
+            "mean": 0.099,
+            "p99": 0.666,
+            "max": 1.112,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.305,
+            "p99": 9.385,
+            "max": 106.368,
+            "over4": 3.042,
+            "over10": 0.911
+          }
+        }
       }
     },
     {
@@ -317,9 +1583,66 @@
       "bytes": 7416105,
       "sha256": "221bf67fd70ecf10484d84fc316353b76600504bf22afc79411a42aa6060d2d7",
       "error": {
-        "mean": 0.423,
-        "p99": 2.443,
-        "max": 32.999
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.423,
+            "p99": 3.129,
+            "max": 32.999,
+            "over4": 0.308,
+            "over10": 0.013
+          },
+          "saturated": {
+            "mean": 1.43,
+            "p99": 26.914,
+            "max": 30.468,
+            "over4": 13.03,
+            "over10": 4.095
+          },
+          "greys": {
+            "mean": 0.099,
+            "p99": 0.666,
+            "max": 1.111,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.305,
+            "p99": 9.385,
+            "max": 106.368,
+            "over4": 3.042,
+            "over10": 0.911
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.519,
+            "p99": 4.023,
+            "max": 36.935,
+            "over4": 1.037,
+            "over10": 0.028
+          },
+          "saturated": {
+            "mean": 1.748,
+            "p99": 30.516,
+            "max": 36.627,
+            "over4": 21.705,
+            "over10": 4.445
+          },
+          "greys": {
+            "mean": 0.111,
+            "p99": 0.86,
+            "max": 1.44,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.381,
+            "p99": 11.147,
+            "max": 131.502,
+            "over4": 4.07,
+            "over10": 1.235
+          }
+        }
       }
     },
     {
@@ -332,9 +1655,66 @@
       "bytes": 970834,
       "sha256": "c6627aa29a1b07aab3e0e459b3842e6b1885568052ec01380e55354e9cf39766",
       "error": {
-        "mean": 1.28,
-        "p99": 8.065,
-        "max": 29.849
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.28,
+            "p99": 10.362,
+            "max": 29.849,
+            "over4": 13.27,
+            "over10": 1.204
+          },
+          "saturated": {
+            "mean": 3.376,
+            "p99": 31.114,
+            "max": 32.894,
+            "over4": 49.61,
+            "over10": 20.31
+          },
+          "greys": {
+            "mean": 0.232,
+            "p99": 1.647,
+            "max": 2.137,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.574,
+            "p99": 14.666,
+            "max": 197.022,
+            "over4": 5.924,
+            "over10": 1.99
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.623,
+            "p99": 12.593,
+            "max": 52.406,
+            "over4": 20.386,
+            "over10": 2.821
+          },
+          "saturated": {
+            "mean": 4.235,
+            "p99": 53.449,
+            "max": 60.766,
+            "over4": 53.3,
+            "over10": 26.76
+          },
+          "greys": {
+            "mean": 0.33,
+            "p99": 4.627,
+            "max": 5.333,
+            "over4": 1.636,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.715,
+            "p99": 18.678,
+            "max": 185.461,
+            "over4": 7.909,
+            "over10": 2.775
+          }
+        }
       }
     },
     {
@@ -344,12 +1724,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
-      "bytes": 12282984,
-      "sha256": "256a76c43589799d35d6e8a5bdf1c94af8c0cee72aa8a7f5db0a570b1b2445b9",
+      "bytes": 12283012,
+      "sha256": "28758a8b84714546e92bba0e1e04318b858fb0d0b720cf6bc65944c350766013",
       "error": {
-        "mean": 0.555,
-        "p99": 3.51,
-        "max": 25.003
+        "as-written": {
+          "typical": {
+            "mean": 0.555,
+            "p99": 4.545,
+            "max": 25.003,
+            "over4": 1.718,
+            "over10": 0.013
+          },
+          "saturated": {
+            "mean": 1.712,
+            "p99": 22.287,
+            "max": 22.459,
+            "over4": 26.105,
+            "over10": 4.37
+          },
+          "greys": {
+            "mean": 0.071,
+            "p99": 0.879,
+            "max": 1.646,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.183,
+            "p99": 5.603,
+            "max": 121.378,
+            "over4": 1.76,
+            "over10": 0.422
+          }
+        }
       }
     },
     {
@@ -362,9 +1769,66 @@
       "bytes": 7416103,
       "sha256": "feba6d08133800eb8b3634c575ecd447bc75b1e76c5b5ff76f170c345a9fe5f2",
       "error": {
-        "mean": 0.555,
-        "p99": 3.51,
-        "max": 25.003
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.555,
+            "p99": 4.545,
+            "max": 25.003,
+            "over4": 1.719,
+            "over10": 0.013
+          },
+          "saturated": {
+            "mean": 1.712,
+            "p99": 22.287,
+            "max": 22.459,
+            "over4": 26.105,
+            "over10": 4.37
+          },
+          "greys": {
+            "mean": 0.071,
+            "p99": 0.879,
+            "max": 1.646,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.183,
+            "p99": 5.603,
+            "max": 121.378,
+            "over4": 1.76,
+            "over10": 0.422
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.667,
+            "p99": 5.614,
+            "max": 30.912,
+            "over4": 3.352,
+            "over10": 0.022
+          },
+          "saturated": {
+            "mean": 2.026,
+            "p99": 25.691,
+            "max": 28.224,
+            "over4": 32.805,
+            "over10": 7.595
+          },
+          "greys": {
+            "mean": 0.121,
+            "p99": 1.527,
+            "max": 2.676,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.233,
+            "p99": 7.153,
+            "max": 151.514,
+            "over4": 2.424,
+            "over10": 0.626
+          }
+        }
       }
     },
     {
@@ -377,9 +1841,66 @@
       "bytes": 970726,
       "sha256": "62cc7d6a789965ad925713459bcaed7a6cab486a780ef791b10c6e7a20b36522",
       "error": {
-        "mean": 1.049,
-        "p99": 5.841,
-        "max": 99.086
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.049,
+            "p99": 7.644,
+            "max": 99.087,
+            "over4": 7.396,
+            "over10": 0.154
+          },
+          "saturated": {
+            "mean": 2.162,
+            "p99": 15.201,
+            "max": 45.285,
+            "over4": 35.7,
+            "over10": 6.995
+          },
+          "greys": {
+            "mean": 0.232,
+            "p99": 1.647,
+            "max": 2.137,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.328,
+            "p99": 124.712,
+            "max": 336.569,
+            "over4": 13.649,
+            "over10": 8.783
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.526,
+            "p99": 9.019,
+            "max": 106.216,
+            "over4": 21.955,
+            "over10": 0.537
+          },
+          "saturated": {
+            "mean": 2.592,
+            "p99": 21.142,
+            "max": 41.866,
+            "over4": 42.38,
+            "over10": 14.155
+          },
+          "greys": {
+            "mean": 0.359,
+            "p99": 6.853,
+            "max": 7.829,
+            "over4": 2.051,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.655,
+            "p99": 130.797,
+            "max": 365.056,
+            "over4": 16.57,
+            "over10": 10.531
+          }
+        }
       }
     },
     {
@@ -389,12 +1910,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
-      "bytes": 11535163,
-      "sha256": "eb092b50bca2f3174e335c9bb70ea67bdf106e66185946cae79a2d1acc8218a0",
+      "bytes": 11535191,
+      "sha256": "167d4b7e9e688ad9ad23d9e97e2c36266a196892742633c61ef9371e9de4d86d",
       "error": {
-        "mean": 0.449,
-        "p99": 2.526,
-        "max": 13.784
+        "as-written": {
+          "typical": {
+            "mean": 0.449,
+            "p99": 3.511,
+            "max": 13.784,
+            "over4": 0.694,
+            "over10": 0.001
+          },
+          "saturated": {
+            "mean": 1.034,
+            "p99": 24.509,
+            "max": 29.143,
+            "over4": 11.38,
+            "over10": 1.96
+          },
+          "greys": {
+            "mean": 0.071,
+            "p99": 0.879,
+            "max": 1.646,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.962,
+            "p99": 64.925,
+            "max": 311.678,
+            "over4": 6.197,
+            "over10": 3.967
+          }
+        }
       }
     },
     {
@@ -407,9 +1955,66 @@
       "bytes": 7415302,
       "sha256": "dcbb507c3ebc4e16282e2da652b674195df372df10e49cba6119d4b24fe6f4d3",
       "error": {
-        "mean": 0.449,
-        "p99": 2.526,
-        "max": 13.784
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.449,
+            "p99": 3.511,
+            "max": 13.784,
+            "over4": 0.694,
+            "over10": 0.001
+          },
+          "saturated": {
+            "mean": 1.034,
+            "p99": 24.509,
+            "max": 29.142,
+            "over4": 11.38,
+            "over10": 1.96
+          },
+          "greys": {
+            "mean": 0.071,
+            "p99": 0.879,
+            "max": 1.646,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.962,
+            "p99": 64.926,
+            "max": 311.678,
+            "over4": 6.197,
+            "over10": 3.967
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.596,
+            "p99": 4.512,
+            "max": 35.881,
+            "over4": 1.52,
+            "over10": 0.02
+          },
+          "saturated": {
+            "mean": 1.255,
+            "p99": 29.111,
+            "max": 41.298,
+            "over4": 15.165,
+            "over10": 2.35
+          },
+          "greys": {
+            "mean": 0.123,
+            "p99": 1.637,
+            "max": 3.105,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.099,
+            "p99": 72.261,
+            "max": 325.257,
+            "over4": 7.545,
+            "over10": 4.802
+          }
+        }
       }
     },
     {
@@ -422,9 +2027,66 @@
       "bytes": 970877,
       "sha256": "695eef3112b852fae11a7274fab9d1c7ffc3db3b6cfceeb8a6feb55d8e601fe5",
       "error": {
-        "mean": 1.202,
-        "p99": 7.928,
-        "max": 33.986
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.202,
+            "p99": 10.309,
+            "max": 33.986,
+            "over4": 12.267,
+            "over10": 1.175
+          },
+          "saturated": {
+            "mean": 3.133,
+            "p99": 26.11,
+            "max": 28.795,
+            "over4": 47.845,
+            "over10": 17.705
+          },
+          "greys": {
+            "mean": 0.233,
+            "p99": 1.505,
+            "max": 2.032,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.708,
+            "p99": 16.717,
+            "max": 221.012,
+            "over4": 7.178,
+            "over10": 2.448
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.569,
+            "p99": 12.424,
+            "max": 42.59,
+            "over4": 19.428,
+            "over10": 2.631
+          },
+          "saturated": {
+            "mean": 3.88,
+            "p99": 45.382,
+            "max": 53.654,
+            "over4": 49.89,
+            "over10": 25.915
+          },
+          "greys": {
+            "mean": 0.32,
+            "p99": 5.186,
+            "max": 5.946,
+            "over4": 1.611,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.875,
+            "p99": 21.998,
+            "max": 202.218,
+            "over4": 9.601,
+            "over10": 3.463
+          }
+        }
       }
     },
     {
@@ -434,12 +2096,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
-      "bytes": 12282984,
-      "sha256": "755055d7203bf1a00b98ed7051b8409d79defd4e20322b6d1bebdbfed04f99b1",
+      "bytes": 12283012,
+      "sha256": "c3a2dc2ee83ed53e82934d9bc5cd004350421c6caa0a0a1c68e1bb5d2cc7a939",
       "error": {
-        "mean": 0.538,
-        "p99": 3.485,
-        "max": 20.082
+        "as-written": {
+          "typical": {
+            "mean": 0.538,
+            "p99": 4.579,
+            "max": 20.082,
+            "over4": 1.756,
+            "over10": 0.008
+          },
+          "saturated": {
+            "mean": 1.356,
+            "p99": 10.605,
+            "max": 15.313,
+            "over4": 20.94,
+            "over10": 1.305
+          },
+          "greys": {
+            "mean": 0.073,
+            "p99": 0.866,
+            "max": 1.641,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.216,
+            "p99": 6.498,
+            "max": 157.06,
+            "over4": 1.985,
+            "over10": 0.576
+          }
+        }
       }
     },
     {
@@ -452,9 +2141,66 @@
       "bytes": 7416399,
       "sha256": "1c77c7d08874e93b003f0d9c4384bd74faddf7d7e3dd0b6ebb2930edc8f66b66",
       "error": {
-        "mean": 0.538,
-        "p99": 3.485,
-        "max": 20.082
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.538,
+            "p99": 4.579,
+            "max": 20.082,
+            "over4": 1.756,
+            "over10": 0.008
+          },
+          "saturated": {
+            "mean": 1.356,
+            "p99": 10.605,
+            "max": 15.313,
+            "over4": 20.94,
+            "over10": 1.305
+          },
+          "greys": {
+            "mean": 0.073,
+            "p99": 0.866,
+            "max": 1.641,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.216,
+            "p99": 6.498,
+            "max": 157.061,
+            "over4": 1.985,
+            "over10": 0.576
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.655,
+            "p99": 5.592,
+            "max": 22.422,
+            "over4": 3.241,
+            "over10": 0.012
+          },
+          "saturated": {
+            "mean": 1.643,
+            "p99": 11.621,
+            "max": 16.641,
+            "over4": 29.675,
+            "over10": 1.775
+          },
+          "greys": {
+            "mean": 0.117,
+            "p99": 1.61,
+            "max": 2.969,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.278,
+            "p99": 8.851,
+            "max": 132.365,
+            "over4": 2.82,
+            "over10": 0.852
+          }
+        }
       }
     },
     {
@@ -467,9 +2213,66 @@
       "bytes": 970726,
       "sha256": "13efa4149c900d321a92d73582441f05e592caa4b7aead4e3a6a3e3c65a276b8",
       "error": {
-        "mean": 1.026,
-        "p99": 6.123,
-        "max": 93.625
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.026,
+            "p99": 8.256,
+            "max": 93.625,
+            "over4": 8.124,
+            "over10": 0.322
+          },
+          "saturated": {
+            "mean": 2.214,
+            "p99": 15.648,
+            "max": 52.251,
+            "over4": 34.835,
+            "over10": 11.485
+          },
+          "greys": {
+            "mean": 0.233,
+            "p99": 1.505,
+            "max": 2.032,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.524,
+            "p99": 192.854,
+            "max": 423.801,
+            "over4": 17.349,
+            "over10": 11.226
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.492,
+            "p99": 9.787,
+            "max": 103.393,
+            "over4": 21.882,
+            "over10": 0.903
+          },
+          "saturated": {
+            "mean": 2.65,
+            "p99": 22.567,
+            "max": 44.61,
+            "over4": 42.72,
+            "over10": 17.255
+          },
+          "greys": {
+            "mean": 0.342,
+            "p99": 7.198,
+            "max": 8.195,
+            "over4": 2.1,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.941,
+            "p99": 198.104,
+            "max": 425.527,
+            "over4": 20.773,
+            "over10": 13.292
+          }
+        }
       }
     },
     {
@@ -479,12 +2282,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
-      "bytes": 11535163,
-      "sha256": "5a7b3be3aab925b2552bd21692784faf77e2294431387fde8be80f0a44e29e6f",
+      "bytes": 11535191,
+      "sha256": "2c80dc25d9dc5094422d38e0813675513071fa56454a16ff248c19a469a71775",
       "error": {
-        "mean": 0.441,
-        "p99": 2.587,
-        "max": 12.035
+        "as-written": {
+          "typical": {
+            "mean": 0.441,
+            "p99": 3.618,
+            "max": 12.035,
+            "over4": 0.766,
+            "over10": 0.003
+          },
+          "saturated": {
+            "mean": 1.073,
+            "p99": 26.939,
+            "max": 34.426,
+            "over4": 12.635,
+            "over10": 1.96
+          },
+          "greys": {
+            "mean": 0.073,
+            "p99": 0.866,
+            "max": 1.641,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.361,
+            "p99": 102.517,
+            "max": 323.25,
+            "over4": 7.834,
+            "over10": 4.708
+          }
+        }
       }
     },
     {
@@ -497,9 +2327,66 @@
       "bytes": 7415302,
       "sha256": "0417eae8ff81bdd4a1223b16e67293bc3110b607fc493e50d551711314891bc2",
       "error": {
-        "mean": 0.441,
-        "p99": 2.587,
-        "max": 12.035
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.441,
+            "p99": 3.618,
+            "max": 12.035,
+            "over4": 0.766,
+            "over10": 0.003
+          },
+          "saturated": {
+            "mean": 1.073,
+            "p99": 26.939,
+            "max": 34.426,
+            "over4": 12.63,
+            "over10": 1.96
+          },
+          "greys": {
+            "mean": 0.073,
+            "p99": 0.866,
+            "max": 1.641,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.361,
+            "p99": 102.517,
+            "max": 323.25,
+            "over4": 7.834,
+            "over10": 4.708
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.591,
+            "p99": 4.666,
+            "max": 34.131,
+            "over4": 1.631,
+            "over10": 0.021
+          },
+          "saturated": {
+            "mean": 1.287,
+            "p99": 31.717,
+            "max": 49.189,
+            "over4": 16.32,
+            "over10": 2.195
+          },
+          "greys": {
+            "mean": 0.119,
+            "p99": 1.742,
+            "max": 3.296,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.536,
+            "p99": 105.023,
+            "max": 347.393,
+            "over4": 9.395,
+            "over10": 5.776
+          }
+        }
       }
     },
     {
@@ -512,9 +2399,66 @@
       "bytes": 970868,
       "sha256": "cfbfd918391d4da078f2ca85b2d3e8285c370c2eb19c998c1f025ff2fd727242",
       "error": {
-        "mean": 1.229,
-        "p99": 8.121,
-        "max": 31.702
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.229,
+            "p99": 10.396,
+            "max": 31.702,
+            "over4": 13.142,
+            "over10": 1.236
+          },
+          "saturated": {
+            "mean": 2.899,
+            "p99": 35.387,
+            "max": 40.897,
+            "over4": 45.645,
+            "over10": 14.56
+          },
+          "greys": {
+            "mean": 0.233,
+            "p99": 1.415,
+            "max": 1.929,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.863,
+            "p99": 22.064,
+            "max": 281.351,
+            "over4": 9.259,
+            "over10": 3.474
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.7,
+            "p99": 12.634,
+            "max": 36.4,
+            "over4": 22.881,
+            "over10": 2.879
+          },
+          "saturated": {
+            "mean": 3.564,
+            "p99": 41.591,
+            "max": 57.648,
+            "over4": 50.65,
+            "over10": 24.52
+          },
+          "greys": {
+            "mean": 0.374,
+            "p99": 6.043,
+            "max": 6.89,
+            "over4": 2.393,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.067,
+            "p99": 27.458,
+            "max": 299.858,
+            "over4": 11.984,
+            "over10": 4.688
+          }
+        }
       }
     },
     {
@@ -524,12 +2468,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
-      "bytes": 12282984,
-      "sha256": "f6ee21aa313ce8111a09599f3c4ba709d41c3e50f5eb619d945fd3779a949170",
+      "bytes": 12283012,
+      "sha256": "5109ebe7de550c876de2770d646423c71285fa6df57f91b50c7d9e1b40ea9068",
       "error": {
-        "mean": 0.559,
-        "p99": 3.588,
-        "max": 12.776
+        "as-written": {
+          "typical": {
+            "mean": 0.559,
+            "p99": 4.661,
+            "max": 12.776,
+            "over4": 1.936,
+            "over10": 0.002
+          },
+          "saturated": {
+            "mean": 1.332,
+            "p99": 14.669,
+            "max": 20.245,
+            "over4": 18.59,
+            "over10": 2.81
+          },
+          "greys": {
+            "mean": 0.074,
+            "p99": 0.848,
+            "max": 1.631,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.286,
+            "p99": 8.311,
+            "max": 194.931,
+            "over4": 2.839,
+            "over10": 0.809
+          }
+        }
       }
     },
     {
@@ -542,9 +2513,66 @@
       "bytes": 7416359,
       "sha256": "dbd9bb1ca4c8b819c0a5c905ce3fd029fe28aa86c0a29a7ca6650772abde312a",
       "error": {
-        "mean": 0.558,
-        "p99": 3.587,
-        "max": 12.776
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.558,
+            "p99": 4.661,
+            "max": 12.776,
+            "over4": 1.935,
+            "over10": 0.002
+          },
+          "saturated": {
+            "mean": 1.332,
+            "p99": 14.669,
+            "max": 20.245,
+            "over4": 18.59,
+            "over10": 2.81
+          },
+          "greys": {
+            "mean": 0.074,
+            "p99": 0.848,
+            "max": 1.631,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.286,
+            "p99": 8.311,
+            "max": 194.931,
+            "over4": 2.839,
+            "over10": 0.809
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.702,
+            "p99": 5.718,
+            "max": 14.455,
+            "over4": 3.63,
+            "over10": 0.007
+          },
+          "saturated": {
+            "mean": 1.56,
+            "p99": 16.224,
+            "max": 23.562,
+            "over4": 24.705,
+            "over10": 1.83
+          },
+          "greys": {
+            "mean": 0.132,
+            "p99": 1.796,
+            "max": 3.273,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.363,
+            "p99": 11.475,
+            "max": 174.146,
+            "over4": 3.805,
+            "over10": 1.175
+          }
+        }
       }
     },
     {
@@ -557,9 +2585,66 @@
       "bytes": 970726,
       "sha256": "36d36cd7e713ca8b58052dd6adc00070471d2627e289a9e437b9a91cbdeb5592",
       "error": {
-        "mean": 1.063,
-        "p99": 6.316,
-        "max": 51.244
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.063,
+            "p99": 8.306,
+            "max": 51.244,
+            "over4": 9.376,
+            "over10": 0.308
+          },
+          "saturated": {
+            "mean": 2.109,
+            "p99": 14.776,
+            "max": 23.804,
+            "over4": 31.63,
+            "over10": 10.665
+          },
+          "greys": {
+            "mean": 0.233,
+            "p99": 1.415,
+            "max": 1.929,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 4.748,
+            "p99": 244.462,
+            "max": 535.115,
+            "over4": 20.767,
+            "over10": 13.232
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.485,
+            "p99": 9.643,
+            "max": 65.131,
+            "over4": 23.379,
+            "over10": 0.797
+          },
+          "saturated": {
+            "mean": 2.547,
+            "p99": 23.126,
+            "max": 40.309,
+            "over4": 39.205,
+            "over10": 14.87
+          },
+          "greys": {
+            "mean": 0.382,
+            "p99": 7.427,
+            "max": 8.492,
+            "over4": 2.661,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 5.292,
+            "p99": 248.545,
+            "max": 556.352,
+            "over4": 24.85,
+            "over10": 15.769
+          }
+        }
       }
     },
     {
@@ -569,12 +2654,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
-      "bytes": 11535163,
-      "sha256": "439843290f2ed9ff5dc5af929a14316768c88a5548dd62d3171bbee69cf229a1",
+      "bytes": 11535191,
+      "sha256": "e86e7aa1daf4bdb2e08674edb285bbfec3d94feef86c0f9de2cf2e43ce2ecd3c",
       "error": {
-        "mean": 0.463,
-        "p99": 2.693,
-        "max": 7.957
+        "as-written": {
+          "typical": {
+            "mean": 0.463,
+            "p99": 3.716,
+            "max": 7.957,
+            "over4": 0.817,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 1.048,
+            "p99": 8.589,
+            "max": 98.171,
+            "over4": 12.855,
+            "over10": 0.94
+          },
+          "greys": {
+            "mean": 0.074,
+            "p99": 0.848,
+            "max": 1.631,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.213,
+            "p99": 154.806,
+            "max": 522.923,
+            "over4": 9.119,
+            "over10": 5.994
+          }
+        }
       }
     },
     {
@@ -587,9 +2699,66 @@
       "bytes": 7415302,
       "sha256": "6d8da4855d80fabedc1b1b6dd1f72ace889697fa60bbceea1536a9c6dd9faf43",
       "error": {
-        "mean": 0.463,
-        "p99": 2.693,
-        "max": 7.957
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.463,
+            "p99": 3.716,
+            "max": 7.957,
+            "over4": 0.817,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 1.048,
+            "p99": 8.589,
+            "max": 98.171,
+            "over4": 12.855,
+            "over10": 0.94
+          },
+          "greys": {
+            "mean": 0.074,
+            "p99": 0.848,
+            "max": 1.63,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.213,
+            "p99": 154.807,
+            "max": 522.923,
+            "over4": 9.12,
+            "over10": 5.994
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.624,
+            "p99": 4.668,
+            "max": 21.058,
+            "over4": 1.951,
+            "over10": 0.004
+          },
+          "saturated": {
+            "mean": 1.191,
+            "p99": 10.059,
+            "max": 101.556,
+            "over4": 16.095,
+            "over10": 1.005
+          },
+          "greys": {
+            "mean": 0.132,
+            "p99": 1.82,
+            "max": 3.471,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.449,
+            "p99": 158.475,
+            "max": 542.254,
+            "over4": 11.035,
+            "over10": 7.308
+          }
+        }
       }
     },
     {
@@ -602,9 +2771,66 @@
       "bytes": 970803,
       "sha256": "06e4114640f0e2c6fd5596cbaf8b5a189d9cbc211708b4e194b9b892ea82926a",
       "error": {
-        "mean": 1.323,
-        "p99": 8.042,
-        "max": 29.892
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.323,
+            "p99": 10.136,
+            "max": 29.892,
+            "over4": 13.664,
+            "over10": 1.08
+          },
+          "saturated": {
+            "mean": 3.461,
+            "p99": 31.275,
+            "max": 33.289,
+            "over4": 47.845,
+            "over10": 22.255
+          },
+          "greys": {
+            "mean": 0.231,
+            "p99": 1.789,
+            "max": 2.229,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.493,
+            "p99": 12.432,
+            "max": 176.003,
+            "over4": 4.949,
+            "over10": 1.438
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.638,
+            "p99": 12.279,
+            "max": 52.636,
+            "over4": 20.519,
+            "over10": 2.62
+          },
+          "saturated": {
+            "mean": 4.379,
+            "p99": 53.11,
+            "max": 61.325,
+            "over4": 53.68,
+            "over10": 27.005
+          },
+          "greys": {
+            "mean": 0.324,
+            "p99": 4.281,
+            "max": 4.946,
+            "over4": 1.538,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.609,
+            "p99": 16.445,
+            "max": 162.775,
+            "over4": 6.561,
+            "over10": 2.098
+          }
+        }
       }
     },
     {
@@ -614,12 +2840,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
-      "bytes": 12282979,
-      "sha256": "cd05e11d2617f00e69753046b8264d998ebf305855d8a5bd380ec0f23d7413d5",
+      "bytes": 12283007,
+      "sha256": "b11bdf7f7acb6f1a8ce3c2d801047598ecab57653c653402a67995e7e8137345",
       "error": {
-        "mean": 0.558,
-        "p99": 3.422,
-        "max": 28.628
+        "as-written": {
+          "typical": {
+            "mean": 0.558,
+            "p99": 4.462,
+            "max": 28.628,
+            "over4": 1.543,
+            "over10": 0.011
+          },
+          "saturated": {
+            "mean": 1.879,
+            "p99": 23.459,
+            "max": 24.816,
+            "over4": 26.005,
+            "over10": 8.11
+          },
+          "greys": {
+            "mean": 0.069,
+            "p99": 0.872,
+            "max": 1.642,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.148,
+            "p99": 4.75,
+            "max": 135.034,
+            "over4": 1.282,
+            "over10": 0.313
+          }
+        }
       }
     },
     {
@@ -632,9 +2885,66 @@
       "bytes": 7415891,
       "sha256": "687d5ef88bff7654feed4efbed0457be5c951960748cefc37f83742fd2b33019",
       "error": {
-        "mean": 0.558,
-        "p99": 3.423,
-        "max": 28.628
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.558,
+            "p99": 4.461,
+            "max": 28.628,
+            "over4": 1.542,
+            "over10": 0.011
+          },
+          "saturated": {
+            "mean": 1.879,
+            "p99": 23.46,
+            "max": 24.817,
+            "over4": 26.005,
+            "over10": 8.11
+          },
+          "greys": {
+            "mean": 0.069,
+            "p99": 0.872,
+            "max": 1.642,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.148,
+            "p99": 4.75,
+            "max": 135.034,
+            "over4": 1.282,
+            "over10": 0.313
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.667,
+            "p99": 5.49,
+            "max": 34.614,
+            "over4": 3.072,
+            "over10": 0.03
+          },
+          "saturated": {
+            "mean": 2.234,
+            "p99": 27.032,
+            "max": 30.165,
+            "over4": 31.53,
+            "over10": 10.205
+          },
+          "greys": {
+            "mean": 0.117,
+            "p99": 1.43,
+            "max": 2.508,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.189,
+            "p99": 5.935,
+            "max": 123.058,
+            "over4": 1.795,
+            "over10": 0.49
+          }
+        }
       }
     },
     {
@@ -647,9 +2957,66 @@
       "bytes": 970724,
       "sha256": "f782d35b621a05600daafa2f29bb9bfa5e1289471ed70ce658e2ffc8d8ee25a2",
       "error": {
-        "mean": 1.058,
-        "p99": 5.624,
-        "max": 102.598
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.058,
+            "p99": 7.323,
+            "max": 102.598,
+            "over4": 7.009,
+            "over10": 0.113
+          },
+          "saturated": {
+            "mean": 2.301,
+            "p99": 37.937,
+            "max": 80.08,
+            "over4": 35.15,
+            "over10": 6.695
+          },
+          "greys": {
+            "mean": 0.231,
+            "p99": 1.789,
+            "max": 2.229,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.683,
+            "p99": 97.945,
+            "max": 287.281,
+            "over4": 11.023,
+            "over10": 6.794
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.497,
+            "p99": 8.675,
+            "max": 108.482,
+            "over4": 21.07,
+            "over10": 0.453
+          },
+          "saturated": {
+            "mean": 2.72,
+            "p99": 34.19,
+            "max": 74.725,
+            "over4": 41.23,
+            "over10": 14.755
+          },
+          "greys": {
+            "mean": 0.353,
+            "p99": 6.579,
+            "max": 7.488,
+            "over4": 2.002,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.914,
+            "p99": 101.811,
+            "max": 347.223,
+            "over4": 13.304,
+            "over10": 8.094
+          }
+        }
       }
     },
     {
@@ -659,12 +3026,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
-      "bytes": 11535161,
-      "sha256": "ad8e39b047075a0390586b2205c39a61cf8167bd6d341d523291c1f7d574bc61",
+      "bytes": 11535189,
+      "sha256": "d6b91354ab35c0b16fcf1b7ddd18f68f0b42e0975dd021564f1febdecd82ab57",
       "error": {
-        "mean": 0.45,
-        "p99": 2.49,
-        "max": 21.017
+        "as-written": {
+          "typical": {
+            "mean": 0.45,
+            "p99": 3.441,
+            "max": 21.017,
+            "over4": 0.645,
+            "over10": 0.011
+          },
+          "saturated": {
+            "mean": 0.92,
+            "p99": 7.623,
+            "max": 12.794,
+            "over4": 10.1,
+            "over10": 0.54
+          },
+          "greys": {
+            "mean": 0.069,
+            "p99": 0.872,
+            "max": 1.642,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.602,
+            "p99": 40.964,
+            "max": 255.181,
+            "over4": 4.888,
+            "over10": 2.877
+          }
+        }
       }
     },
     {
@@ -677,9 +3071,66 @@
       "bytes": 7415300,
       "sha256": "f7a32f9bb1287e12d14971a671b694cc3cabaf8b7e777e427d4035e09d591373",
       "error": {
-        "mean": 0.45,
-        "p99": 2.491,
-        "max": 21.017
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.45,
+            "p99": 3.442,
+            "max": 21.017,
+            "over4": 0.645,
+            "over10": 0.011
+          },
+          "saturated": {
+            "mean": 0.92,
+            "p99": 7.623,
+            "max": 12.794,
+            "over4": 10.105,
+            "over10": 0.54
+          },
+          "greys": {
+            "mean": 0.069,
+            "p99": 0.872,
+            "max": 1.642,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.602,
+            "p99": 40.964,
+            "max": 255.181,
+            "over4": 4.887,
+            "over10": 2.877
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.593,
+            "p99": 4.424,
+            "max": 41.634,
+            "over4": 1.439,
+            "over10": 0.034
+          },
+          "saturated": {
+            "mean": 1.123,
+            "p99": 11.744,
+            "max": 22.221,
+            "over4": 14.34,
+            "over10": 1.64
+          },
+          "greys": {
+            "mean": 0.119,
+            "p99": 1.529,
+            "max": 2.907,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.698,
+            "p99": 46.538,
+            "max": 306.306,
+            "over4": 5.869,
+            "over10": 3.511
+          }
+        }
       }
     },
     {
@@ -692,9 +3143,66 @@
       "bytes": 970722,
       "sha256": "d04a1cee74bb12da9155e04b242d081f9c2b715ece9d61504feb6b6f511d795e",
       "error": {
-        "mean": 1.558,
-        "p99": 8.062,
-        "max": 23.775
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.558,
+            "p99": 9.328,
+            "max": 23.775,
+            "over4": 19.758,
+            "over10": 0.557
+          },
+          "saturated": {
+            "mean": 3.236,
+            "p99": 27.765,
+            "max": 38.428,
+            "over4": 41.655,
+            "over10": 12.995
+          },
+          "greys": {
+            "mean": 0.221,
+            "p99": 1.861,
+            "max": 2.273,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.243,
+            "p99": 5.245,
+            "max": 42.979,
+            "over4": 1.695,
+            "over10": 0.317
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.845,
+            "p99": 11.278,
+            "max": 55.128,
+            "over4": 28.434,
+            "over10": 2.123
+          },
+          "saturated": {
+            "mean": 4.247,
+            "p99": 48.794,
+            "max": 61.67,
+            "over4": 53.89,
+            "over10": 19.695
+          },
+          "greys": {
+            "mean": 0.255,
+            "p99": 3.683,
+            "max": 4.12,
+            "over4": 0.513,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.302,
+            "p99": 7.041,
+            "max": 59.482,
+            "over4": 2.479,
+            "over10": 0.555
+          }
+        }
       }
     },
     {
@@ -704,12 +3212,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535161,
-      "sha256": "3ec42810beb8cc4d9bcef40b1c2b8b1e41fa297d767aa48a8633c65c5708748e",
+      "bytes": 11535189,
+      "sha256": "ec248667c9edfc17cef7d326bbbc0ec761ba03a48d429c1842a035f4daa583b7",
       "error": {
-        "mean": 0.63,
-        "p99": 3.599,
-        "max": 25.642
+        "as-written": {
+          "typical": {
+            "mean": 0.63,
+            "p99": 4.196,
+            "max": 25.642,
+            "over4": 1.355,
+            "over10": 0.015
+          },
+          "saturated": {
+            "mean": 1.917,
+            "p99": 26.055,
+            "max": 29.777,
+            "over4": 21.575,
+            "over10": 7.68
+          },
+          "greys": {
+            "mean": 0.065,
+            "p99": 0.874,
+            "max": 1.603,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.07,
+            "p99": 1.934,
+            "max": 30.028,
+            "over4": 0.296,
+            "over10": 0.055
+          }
+        }
       }
     },
     {
@@ -722,9 +3257,150 @@
       "bytes": 7415298,
       "sha256": "e1c8ba608d9511ce2cc4cb547b224ddecd39e09f0a4b325d5bc1b8c5d9774df0",
       "error": {
-        "mean": 0.63,
-        "p99": 3.599,
-        "max": 25.642
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.63,
+            "p99": 4.196,
+            "max": 25.642,
+            "over4": 1.355,
+            "over10": 0.015
+          },
+          "saturated": {
+            "mean": 1.917,
+            "p99": 26.055,
+            "max": 29.777,
+            "over4": 21.575,
+            "over10": 7.68
+          },
+          "greys": {
+            "mean": 0.065,
+            "p99": 0.875,
+            "max": 1.604,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.07,
+            "p99": 1.934,
+            "max": 30.028,
+            "over4": 0.296,
+            "over10": 0.055
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.719,
+            "p99": 5.281,
+            "max": 33.274,
+            "over4": 3.494,
+            "over10": 0.03
+          },
+          "saturated": {
+            "mean": 2.33,
+            "p99": 29.916,
+            "max": 35.015,
+            "over4": 27.285,
+            "over10": 8.815
+          },
+          "greys": {
+            "mean": 0.089,
+            "p99": 1.281,
+            "max": 1.357,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.09,
+            "p99": 2.562,
+            "max": 36.882,
+            "over4": 0.51,
+            "over10": 0.092
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_rec2100-pq_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Rec.2100-PQ - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 952356,
+      "sha256": "b40575d30c666171339da2f2c8800e01ccdcefea82b76fb385444732e447c844",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_rec2100-pq_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Rec.2100-PQ - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 952653,
+      "sha256": "22b451afa3d97715eb891048c8b329c338946033f591d62862fb7f77b347edcf",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -737,9 +3413,66 @@
       "bytes": 970732,
       "sha256": "89447bb8316654f3611ffa50c506637881485b6cf9e763bfb650713e3c8c163c",
       "error": {
-        "mean": 1.973,
-        "p99": 12.813,
-        "max": 99.676
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.973,
+            "p99": 15.533,
+            "max": 99.676,
+            "over4": 33.151,
+            "over10": 6.017
+          },
+          "saturated": {
+            "mean": 6.552,
+            "p99": 114.354,
+            "max": 143.541,
+            "over4": 57.295,
+            "over10": 31.585
+          },
+          "greys": {
+            "mean": 0.278,
+            "p99": 1.111,
+            "max": 1.638,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.37,
+            "p99": 58.42,
+            "max": 354.37,
+            "over4": 10.527,
+            "over10": 5.707
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 3.04,
+            "p99": 19.266,
+            "max": 147.12,
+            "over4": 55.195,
+            "over10": 12.386
+          },
+          "saturated": {
+            "mean": 8.453,
+            "p99": 122.253,
+            "max": 164.573,
+            "over4": 63.935,
+            "over10": 39.575
+          },
+          "greys": {
+            "mean": 0.829,
+            "p99": 10.873,
+            "max": 11.386,
+            "over4": 16.162,
+            "over10": 2.026
+          },
+          "cube": {
+            "mean": 1.643,
+            "p99": 64.124,
+            "max": 356.449,
+            "over4": 13.573,
+            "over10": 7.181
+          }
+        }
       }
     },
     {
@@ -749,12 +3482,39 @@
       "input": "ARRI LogC4",
       "display": "Rec.1886 Rec.709 - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535151,
-      "sha256": "53095545eefb75f908c626d29c4ff333c78f97f98e49650ef711b26facc9ec5f",
+      "bytes": 11535179,
+      "sha256": "81c55fee01ff6304c2391bfaf0e21fa049213703b66ba9cf2699dbb5604402fa",
       "error": {
-        "mean": 0.776,
-        "p99": 5.005,
-        "max": 71.6
+        "as-written": {
+          "typical": {
+            "mean": 0.776,
+            "p99": 6.504,
+            "max": 71.6,
+            "over4": 4.758,
+            "over10": 0.141
+          },
+          "saturated": {
+            "mean": 4.284,
+            "p99": 81.717,
+            "max": 108.547,
+            "over4": 35.22,
+            "over10": 21.145
+          },
+          "greys": {
+            "mean": 0.076,
+            "p99": 0.558,
+            "max": 1.587,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.448,
+            "p99": 21.682,
+            "max": 194.954,
+            "over4": 3.972,
+            "over10": 2.008
+          }
+        }
       }
     },
     {
@@ -767,9 +3527,150 @@
       "bytes": 7415308,
       "sha256": "faef22b29cc993eeb4610f6a3e6f8059c5edc324a9791cb34a289ede75b4cc41",
       "error": {
-        "mean": 0.776,
-        "p99": 5.005,
-        "max": 71.6
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.776,
+            "p99": 6.504,
+            "max": 71.6,
+            "over4": 4.757,
+            "over10": 0.141
+          },
+          "saturated": {
+            "mean": 4.284,
+            "p99": 81.717,
+            "max": 108.547,
+            "over4": 35.22,
+            "over10": 21.145
+          },
+          "greys": {
+            "mean": 0.076,
+            "p99": 0.558,
+            "max": 1.587,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.448,
+            "p99": 21.682,
+            "max": 194.954,
+            "over4": 3.972,
+            "over10": 2.008
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.289,
+            "p99": 8.346,
+            "max": 95.682,
+            "over4": 10.784,
+            "over10": 0.383
+          },
+          "saturated": {
+            "mean": 5.092,
+            "p99": 88.483,
+            "max": 112.857,
+            "over4": 39.9,
+            "over10": 25.005
+          },
+          "greys": {
+            "mean": 0.298,
+            "p99": 4.144,
+            "max": 4.742,
+            "over4": 1.392,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.551,
+            "p99": 26.48,
+            "max": 280.232,
+            "over4": 5.221,
+            "over10": 2.445
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_rec709_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2077,
+      "sha256": "650c483ea861d826e62dcf86e38ad23b897adaa3aa51ef474c9a604bb3909de6",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_rec709_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2374,
+      "sha256": "03249b0c8b80168b787727ee38bec509e122b758defb7ffebc0f1c01fea0ec65",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -782,9 +3683,66 @@
       "bytes": 970708,
       "sha256": "df5db7bc8c0aa254e0929eb194b2e164a7f2c3bb13af60f91c2bc493d6b99033",
       "error": {
-        "mean": 2.387,
-        "p99": 13.569,
-        "max": 75.971
+        "tetrahedral": {
+          "typical": {
+            "mean": 2.387,
+            "p99": 17.793,
+            "max": 75.971,
+            "over4": 36.396,
+            "over10": 6.074
+          },
+          "saturated": {
+            "mean": 5.251,
+            "p99": 70.943,
+            "max": 106.794,
+            "over4": 50.045,
+            "over10": 22.99
+          },
+          "greys": {
+            "mean": 0.425,
+            "p99": 4.279,
+            "max": 5.074,
+            "over4": 1.587,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.275,
+            "p99": 47.121,
+            "max": 317.595,
+            "over4": 10.513,
+            "over10": 5.393
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.838,
+            "p99": 22.327,
+            "max": 124.548,
+            "over4": 46.259,
+            "over10": 13.384
+          },
+          "saturated": {
+            "mean": 6.931,
+            "p99": 90.744,
+            "max": 139.795,
+            "over4": 52.685,
+            "over10": 31.865
+          },
+          "greys": {
+            "mean": 0.732,
+            "p99": 11.471,
+            "max": 12.013,
+            "over4": 13.525,
+            "over10": 2.417
+          },
+          "cube": {
+            "mean": 1.543,
+            "p99": 52.486,
+            "max": 320.211,
+            "over4": 13.683,
+            "over10": 6.941
+          }
+        }
       }
     },
     {
@@ -794,12 +3752,39 @@
       "input": "ARRI LogC4",
       "display": "sRGB - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535127,
-      "sha256": "0cc11ea8238921a0f09a0d5a805e3214d528785d18e7770089c7a0ac7153abf7",
+      "bytes": 11535155,
+      "sha256": "7e70ad41c5135835b9cf03a24953979c1932edd0efb4453af6db72afffa18b82",
       "error": {
-        "mean": 0.671,
-        "p99": 4.614,
-        "max": 52.877
+        "as-written": {
+          "typical": {
+            "mean": 0.671,
+            "p99": 6.338,
+            "max": 52.877,
+            "over4": 3.338,
+            "over10": 0.159
+          },
+          "saturated": {
+            "mean": 2.838,
+            "p99": 55.31,
+            "max": 79.821,
+            "over4": 22.18,
+            "over10": 11.155
+          },
+          "greys": {
+            "mean": 0.104,
+            "p99": 1.249,
+            "max": 1.746,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.395,
+            "p99": 17.874,
+            "max": 191.943,
+            "over4": 3.703,
+            "over10": 1.755
+          }
+        }
       }
     },
     {
@@ -812,9 +3797,150 @@
       "bytes": 7415284,
       "sha256": "1af5733ddc8181698a098515b3669deb404be67a2bd747e4cfe33b14af5acebb",
       "error": {
-        "mean": 0.671,
-        "p99": 4.614,
-        "max": 52.877
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.671,
+            "p99": 6.338,
+            "max": 52.877,
+            "over4": 3.338,
+            "over10": 0.159
+          },
+          "saturated": {
+            "mean": 2.838,
+            "p99": 55.31,
+            "max": 79.821,
+            "over4": 22.185,
+            "over10": 11.155
+          },
+          "greys": {
+            "mean": 0.104,
+            "p99": 1.248,
+            "max": 1.745,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.395,
+            "p99": 17.874,
+            "max": 191.943,
+            "over4": 3.703,
+            "over10": 1.755
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.893,
+            "p99": 8.972,
+            "max": 69.403,
+            "over4": 8.749,
+            "over10": 0.614
+          },
+          "saturated": {
+            "mean": 3.488,
+            "p99": 62.021,
+            "max": 87.351,
+            "over4": 28.815,
+            "over10": 15.87
+          },
+          "greys": {
+            "mean": 0.234,
+            "p99": 3.576,
+            "max": 4.284,
+            "over4": 0.391,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.493,
+            "p99": 20.725,
+            "max": 274.214,
+            "over4": 4.995,
+            "over10": 2.117
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_srgb_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "sRGB - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 2071,
+      "sha256": "699385fe262cb3a91f092dc3884edb61aadbc8b067cbce421d3d877582d0aca4",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_srgb_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "sRGB - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 2368,
+      "sha256": "efc9dac676702964178d822c9bef9681d62c09081028e984d815a5189898fe21",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -827,9 +3953,66 @@
       "bytes": 970726,
       "sha256": "db77979830d437255812348d94b36a1134bc1320ae849276d0234d58ea7673e2",
       "error": {
-        "mean": 1.769,
-        "p99": 13.256,
-        "max": 178.236
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.769,
+            "p99": 19.202,
+            "max": 178.236,
+            "over4": 24.506,
+            "over10": 5.211
+          },
+          "saturated": {
+            "mean": 7.017,
+            "p99": 149.237,
+            "max": 156.01,
+            "over4": 56.065,
+            "over10": 32.47
+          },
+          "greys": {
+            "mean": 0.232,
+            "p99": 1.647,
+            "max": 2.137,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.12,
+            "p99": 126.694,
+            "max": 364.994,
+            "over4": 13.248,
+            "over10": 7.793
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.432,
+            "p99": 24.337,
+            "max": 167.748,
+            "over4": 42.872,
+            "over10": 10.076
+          },
+          "saturated": {
+            "mean": 8.257,
+            "p99": 164.123,
+            "max": 204.48,
+            "over4": 63.34,
+            "over10": 36.805
+          },
+          "greys": {
+            "mean": 0.699,
+            "p99": 16.053,
+            "max": 17.935,
+            "over4": 10.229,
+            "over10": 2.075
+          },
+          "cube": {
+            "mean": 2.477,
+            "p99": 130.65,
+            "max": 426.63,
+            "over4": 16.009,
+            "over10": 9.481
+          }
+        }
       }
     },
     {
@@ -839,12 +4022,39 @@
       "input": "ARRI LogC4",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
-      "bytes": 11535163,
-      "sha256": "1a9b4b9c03fd0804b6701b4783b85b5bf266cedad4fd59db1f9908e79f73ef03",
+      "bytes": 11535191,
+      "sha256": "4c62aeefc7578a48c953c5ad8e099a23686abde4c0fcbf954708c9202ca2e792",
       "error": {
-        "mean": 0.751,
-        "p99": 5.143,
-        "max": 137.097
+        "as-written": {
+          "typical": {
+            "mean": 0.751,
+            "p99": 9.0,
+            "max": 137.097,
+            "over4": 5.171,
+            "over10": 0.833
+          },
+          "saturated": {
+            "mean": 4.066,
+            "p99": 107.553,
+            "max": 123.843,
+            "over4": 38.45,
+            "over10": 18.815
+          },
+          "greys": {
+            "mean": 0.071,
+            "p99": 0.879,
+            "max": 1.646,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.914,
+            "p99": 78.51,
+            "max": 273.686,
+            "over4": 6.185,
+            "over10": 4.069
+          }
+        }
       }
     },
     {
@@ -857,9 +4067,66 @@
       "bytes": 7415302,
       "sha256": "a3afeab0eeddfcf91b45b6a10248b27d40880e3dc16662000f7b9cdc8d905604",
       "error": {
-        "mean": 0.751,
-        "p99": 5.143,
-        "max": 137.097
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.751,
+            "p99": 9.0,
+            "max": 137.097,
+            "over4": 5.171,
+            "over10": 0.833
+          },
+          "saturated": {
+            "mean": 4.066,
+            "p99": 107.553,
+            "max": 123.843,
+            "over4": 38.45,
+            "over10": 18.815
+          },
+          "greys": {
+            "mean": 0.071,
+            "p99": 0.879,
+            "max": 1.646,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.914,
+            "p99": 78.51,
+            "max": 273.686,
+            "over4": 6.185,
+            "over10": 4.069
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.998,
+            "p99": 12.113,
+            "max": 133.778,
+            "over4": 10.408,
+            "over10": 1.444
+          },
+          "saturated": {
+            "mean": 4.723,
+            "p99": 114.226,
+            "max": 147.745,
+            "over4": 44.405,
+            "over10": 26.52
+          },
+          "greys": {
+            "mean": 0.218,
+            "p99": 3.868,
+            "max": 5.865,
+            "over4": 0.879,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.072,
+            "p99": 84.002,
+            "max": 331.718,
+            "over4": 7.628,
+            "over10": 4.856
+          }
+        }
       }
     },
     {
@@ -872,9 +4139,66 @@
       "bytes": 970724,
       "sha256": "f5641a6cd3bf94d41e43d4d75d0099aaee0d5677879826f40bd70029a68ca578",
       "error": {
-        "mean": 1.308,
-        "p99": 6.66,
-        "max": 133.706
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.308,
+            "p99": 9.852,
+            "max": 133.706,
+            "over4": 10.901,
+            "over10": 0.944
+          },
+          "saturated": {
+            "mean": 5.115,
+            "p99": 105.523,
+            "max": 161.91,
+            "over4": 41.62,
+            "over10": 23.275
+          },
+          "greys": {
+            "mean": 0.19,
+            "p99": 2.104,
+            "max": 2.427,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.009,
+            "p99": 63.045,
+            "max": 211.584,
+            "over4": 7.871,
+            "over10": 5.002
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.536,
+            "p99": 11.738,
+            "max": 131.094,
+            "over4": 21.347,
+            "over10": 1.597
+          },
+          "saturated": {
+            "mean": 5.899,
+            "p99": 110.98,
+            "max": 159.138,
+            "over4": 45.715,
+            "over10": 26.025
+          },
+          "greys": {
+            "mean": 0.446,
+            "p99": 7.252,
+            "max": 7.697,
+            "over4": 6.128,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.17,
+            "p99": 66.108,
+            "max": 215.722,
+            "over4": 9.63,
+            "over10": 5.824
+          }
+        }
       }
     },
     {
@@ -884,12 +4208,39 @@
       "input": "ARRI LogC4",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
-      "bytes": 11535162,
-      "sha256": "c23da866cd8aa0f1c0ed96ee992b8d11beea41310bfba584435d029646e12c91",
+      "bytes": 11535190,
+      "sha256": "595eec15d49f7905562828a0d8f2f6872fb2d20ea71c41e619f7d6fb5055bf8c",
       "error": {
-        "mean": 0.511,
-        "p99": 2.716,
-        "max": 91.656
+        "as-written": {
+          "typical": {
+            "mean": 0.511,
+            "p99": 4.015,
+            "max": 91.656,
+            "over4": 1.015,
+            "over10": 0.099
+          },
+          "saturated": {
+            "mean": 3.386,
+            "p99": 77.737,
+            "max": 127.618,
+            "over4": 26.215,
+            "over10": 11.075
+          },
+          "greys": {
+            "mean": 0.053,
+            "p99": 0.81,
+            "max": 1.428,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.341,
+            "p99": 22.156,
+            "max": 195.723,
+            "over4": 3.235,
+            "over10": 1.827
+          }
+        }
       }
     },
     {
@@ -902,9 +4253,66 @@
       "bytes": 7415300,
       "sha256": "8d58c8c7a706d53cc5b3dbc46cb9ddaa09a26824c76782633b0d37d66df08d5f",
       "error": {
-        "mean": 0.511,
-        "p99": 2.716,
-        "max": 91.656
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.511,
+            "p99": 4.015,
+            "max": 91.656,
+            "over4": 1.015,
+            "over10": 0.099
+          },
+          "saturated": {
+            "mean": 3.386,
+            "p99": 77.737,
+            "max": 127.618,
+            "over4": 26.215,
+            "over10": 11.075
+          },
+          "greys": {
+            "mean": 0.053,
+            "p99": 0.81,
+            "max": 1.428,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.341,
+            "p99": 22.156,
+            "max": 195.723,
+            "over4": 3.236,
+            "over10": 1.827
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.614,
+            "p99": 4.798,
+            "max": 92.7,
+            "over4": 1.693,
+            "over10": 0.185
+          },
+          "saturated": {
+            "mean": 3.723,
+            "p99": 83.907,
+            "max": 137.015,
+            "over4": 29.755,
+            "over10": 12.805
+          },
+          "greys": {
+            "mean": 0.145,
+            "p99": 2.439,
+            "max": 2.934,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.406,
+            "p99": 25.844,
+            "max": 195.58,
+            "over4": 3.957,
+            "over10": 2.158
+          }
+        }
       }
     },
     {
@@ -917,9 +4325,66 @@
       "bytes": 970726,
       "sha256": "2aca22d0b671e7e03eacd9a68777d1728a8e0422e26f79dbc970556d64805560",
       "error": {
-        "mean": 1.764,
-        "p99": 14.371,
-        "max": 178.239
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.764,
+            "p99": 21.3,
+            "max": 178.239,
+            "over4": 24.634,
+            "over10": 5.96
+          },
+          "saturated": {
+            "mean": 6.62,
+            "p99": 156.455,
+            "max": 162.26,
+            "over4": 58.425,
+            "over10": 32.355
+          },
+          "greys": {
+            "mean": 0.233,
+            "p99": 1.505,
+            "max": 2.032,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.407,
+            "p99": 203.439,
+            "max": 485.837,
+            "over4": 17.165,
+            "over10": 10.658
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.514,
+            "p99": 27.788,
+            "max": 173.488,
+            "over4": 44.06,
+            "over10": 11.207
+          },
+          "saturated": {
+            "mean": 7.393,
+            "p99": 153.611,
+            "max": 177.043,
+            "over4": 66.04,
+            "over10": 38.93
+          },
+          "greys": {
+            "mean": 0.682,
+            "p99": 16.258,
+            "max": 18.211,
+            "over4": 9.155,
+            "over10": 2.1
+          },
+          "cube": {
+            "mean": 3.9,
+            "p99": 204.682,
+            "max": 492.898,
+            "over4": 20.57,
+            "over10": 12.869
+          }
+        }
       }
     },
     {
@@ -929,12 +4394,39 @@
       "input": "ARRI LogC4",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
-      "bytes": 11535163,
-      "sha256": "a91fabb4d8e5ad95615ed8f643b01d8eda1948c4408f38c79ade22fcab232a83",
+      "bytes": 11535191,
+      "sha256": "c1f7fc04a75438787c1f3e75e937611459ed989dd22a6fdfec5172da1f37f0f9",
       "error": {
-        "mean": 0.75,
-        "p99": 5.294,
-        "max": 140.138
+        "as-written": {
+          "typical": {
+            "mean": 0.75,
+            "p99": 9.419,
+            "max": 140.138,
+            "over4": 5.685,
+            "over10": 0.901
+          },
+          "saturated": {
+            "mean": 2.843,
+            "p99": 64.104,
+            "max": 105.719,
+            "over4": 37.14,
+            "over10": 13.455
+          },
+          "greys": {
+            "mean": 0.073,
+            "p99": 0.866,
+            "max": 1.641,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.292,
+            "p99": 106.529,
+            "max": 334.759,
+            "over4": 7.682,
+            "over10": 5.07
+          }
+        }
       }
     },
     {
@@ -947,9 +4439,66 @@
       "bytes": 7415302,
       "sha256": "3c1d139a504e1cbc082d139b79341f72b41283009f3debf6fda42db810f398d2",
       "error": {
-        "mean": 0.75,
-        "p99": 5.294,
-        "max": 140.137
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.75,
+            "p99": 9.419,
+            "max": 140.137,
+            "over4": 5.684,
+            "over10": 0.901
+          },
+          "saturated": {
+            "mean": 2.843,
+            "p99": 64.104,
+            "max": 105.719,
+            "over4": 37.14,
+            "over10": 13.455
+          },
+          "greys": {
+            "mean": 0.073,
+            "p99": 0.866,
+            "max": 1.641,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.292,
+            "p99": 106.529,
+            "max": 334.759,
+            "over4": 7.682,
+            "over10": 5.07
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.023,
+            "p99": 13.561,
+            "max": 141.555,
+            "over4": 11.848,
+            "over10": 1.77
+          },
+          "saturated": {
+            "mean": 3.695,
+            "p99": 76.7,
+            "max": 107.585,
+            "over4": 45.855,
+            "over10": 20.64
+          },
+          "greys": {
+            "mean": 0.211,
+            "p99": 3.736,
+            "max": 5.851,
+            "over4": 0.879,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.505,
+            "p99": 112.151,
+            "max": 371.972,
+            "over4": 9.423,
+            "over10": 6.091
+          }
+        }
       }
     },
     {
@@ -962,9 +4511,66 @@
       "bytes": 970726,
       "sha256": "0608c9330f95d0157a51e84d0d30a42299d45620831620af43ce1e6cd9aacaff",
       "error": {
-        "mean": 1.881,
-        "p99": 15.69,
-        "max": 163.557
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.881,
+            "p99": 23.744,
+            "max": 163.557,
+            "over4": 27.003,
+            "over10": 6.62
+          },
+          "saturated": {
+            "mean": 5.97,
+            "p99": 163.5,
+            "max": 189.337,
+            "over4": 61.0,
+            "over10": 33.855
+          },
+          "greys": {
+            "mean": 0.233,
+            "p99": 1.415,
+            "max": 1.929,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.926,
+            "p99": 212.557,
+            "max": 604.798,
+            "over4": 19.42,
+            "over10": 13.247
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.84,
+            "p99": 32.124,
+            "max": 165.675,
+            "over4": 50.278,
+            "over10": 12.837
+          },
+          "saturated": {
+            "mean": 6.878,
+            "p99": 152.81,
+            "max": 209.098,
+            "over4": 68.225,
+            "over10": 42.405
+          },
+          "greys": {
+            "mean": 0.8,
+            "p99": 17.156,
+            "max": 19.196,
+            "over4": 10.62,
+            "over10": 2.148
+          },
+          "cube": {
+            "mean": 4.595,
+            "p99": 218.344,
+            "max": 645.709,
+            "over4": 23.23,
+            "over10": 15.764
+          }
+        }
       }
     },
     {
@@ -974,12 +4580,39 @@
       "input": "ARRI LogC4",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
-      "bytes": 11535163,
-      "sha256": "5a41345201786bb8207d4750b1c1dfca7f98c0725194bc7239b93ffe908f090e",
+      "bytes": 11535191,
+      "sha256": "5988dbdd4652273dd6d4795b4610318d4a6b714519cfa5f95ab7ec07897d722b",
       "error": {
-        "mean": 0.789,
-        "p99": 5.547,
-        "max": 110.989
+        "as-written": {
+          "typical": {
+            "mean": 0.789,
+            "p99": 10.615,
+            "max": 110.989,
+            "over4": 6.147,
+            "over10": 1.109
+          },
+          "saturated": {
+            "mean": 3.172,
+            "p99": 44.293,
+            "max": 128.81,
+            "over4": 42.075,
+            "over10": 17.345
+          },
+          "greys": {
+            "mean": 0.074,
+            "p99": 0.848,
+            "max": 1.631,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.686,
+            "p99": 133.832,
+            "max": 489.859,
+            "over4": 9.212,
+            "over10": 6.174
+          }
+        }
       }
     },
     {
@@ -992,9 +4625,66 @@
       "bytes": 7415302,
       "sha256": "066120f7e63d099867b8475a86ab6fd4ddbc695520e85ff13d3a963a4622807b",
       "error": {
-        "mean": 0.789,
-        "p99": 5.547,
-        "max": 110.989
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.789,
+            "p99": 10.615,
+            "max": 110.989,
+            "over4": 6.147,
+            "over10": 1.109
+          },
+          "saturated": {
+            "mean": 3.172,
+            "p99": 44.292,
+            "max": 128.81,
+            "over4": 42.08,
+            "over10": 17.345
+          },
+          "greys": {
+            "mean": 0.074,
+            "p99": 0.848,
+            "max": 1.631,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.686,
+            "p99": 133.832,
+            "max": 489.859,
+            "over4": 9.212,
+            "over10": 6.174
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.113,
+            "p99": 15.118,
+            "max": 117.197,
+            "over4": 14.323,
+            "over10": 2.103
+          },
+          "saturated": {
+            "mean": 4.02,
+            "p99": 68.003,
+            "max": 154.841,
+            "over4": 49.095,
+            "over10": 22.97
+          },
+          "greys": {
+            "mean": 0.241,
+            "p99": 4.074,
+            "max": 6.225,
+            "over4": 1.294,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.959,
+            "p99": 139.041,
+            "max": 494.133,
+            "over4": 11.399,
+            "over10": 7.61
+          }
+        }
       }
     },
     {
@@ -1007,9 +4697,66 @@
       "bytes": 970724,
       "sha256": "8af35177706fff8f27346c7ae03fae85678baf048bad2d55f7d7516b9125bc64",
       "error": {
-        "mean": 1.696,
-        "p99": 10.429,
-        "max": 176.956
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.696,
+            "p99": 16.218,
+            "max": 176.956,
+            "over4": 22.823,
+            "over10": 3.289
+          },
+          "saturated": {
+            "mean": 7.575,
+            "p99": 144.471,
+            "max": 172.139,
+            "over4": 52.945,
+            "over10": 32.17
+          },
+          "greys": {
+            "mean": 0.231,
+            "p99": 1.789,
+            "max": 2.229,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.678,
+            "p99": 110.555,
+            "max": 395.368,
+            "over4": 10.816,
+            "over10": 7.051
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.252,
+            "p99": 20.424,
+            "max": 170.448,
+            "over4": 40.474,
+            "over10": 7.04
+          },
+          "saturated": {
+            "mean": 8.831,
+            "p99": 161.464,
+            "max": 203.541,
+            "over4": 57.865,
+            "over10": 35.215
+          },
+          "greys": {
+            "mean": 0.661,
+            "p99": 13.064,
+            "max": 14.629,
+            "over4": 10.278,
+            "over10": 1.831
+          },
+          "cube": {
+            "mean": 1.946,
+            "p99": 114.672,
+            "max": 395.375,
+            "over4": 13.212,
+            "over10": 8.285
+          }
+        }
       }
     },
     {
@@ -1019,12 +4766,39 @@
       "input": "ARRI LogC4",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
-      "bytes": 11535161,
-      "sha256": "fbdb2fd750d990bb022c3acb331147286fce89a93310a195eb5307e77309c558",
+      "bytes": 11535189,
+      "sha256": "eecedbde2e200f5d0970a6306384cd8b2d9b9d8515cb47dd905fb0920985be2c",
       "error": {
-        "mean": 0.713,
-        "p99": 4.367,
-        "max": 117.146
+        "as-written": {
+          "typical": {
+            "mean": 0.713,
+            "p99": 7.066,
+            "max": 117.146,
+            "over4": 3.66,
+            "over10": 0.523
+          },
+          "saturated": {
+            "mean": 5.229,
+            "p99": 119.172,
+            "max": 128.178,
+            "over4": 36.815,
+            "over10": 20.4
+          },
+          "greys": {
+            "mean": 0.069,
+            "p99": 0.872,
+            "max": 1.642,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.612,
+            "p99": 45.991,
+            "max": 201.114,
+            "over4": 4.863,
+            "over10": 2.857
+          }
+        }
       }
     },
     {
@@ -1037,9 +4811,66 @@
       "bytes": 7415300,
       "sha256": "da2f576a140488e37e3d33a2e7625c59a4defcac49c44fb1293010e5c6fae844",
       "error": {
-        "mean": 0.713,
-        "p99": 4.367,
-        "max": 117.146
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.713,
+            "p99": 7.066,
+            "max": 117.146,
+            "over4": 3.66,
+            "over10": 0.523
+          },
+          "saturated": {
+            "mean": 5.229,
+            "p99": 119.172,
+            "max": 128.178,
+            "over4": 36.815,
+            "over10": 20.4
+          },
+          "greys": {
+            "mean": 0.069,
+            "p99": 0.872,
+            "max": 1.642,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.612,
+            "p99": 45.991,
+            "max": 201.114,
+            "over4": 4.863,
+            "over10": 2.857
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.926,
+            "p99": 9.332,
+            "max": 119.613,
+            "over4": 7.905,
+            "over10": 0.888
+          },
+          "saturated": {
+            "mean": 5.826,
+            "p99": 129.378,
+            "max": 158.991,
+            "over4": 43.78,
+            "over10": 23.385
+          },
+          "greys": {
+            "mean": 0.21,
+            "p99": 3.731,
+            "max": 5.19,
+            "over4": 0.732,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.723,
+            "p99": 50.848,
+            "max": 258.926,
+            "over4": 5.897,
+            "over10": 3.483
+          }
+        }
       }
     },
     {
@@ -1052,9 +4883,66 @@
       "bytes": 970726,
       "sha256": "d260e40409159ea0a468d5ed1249ed3ca03194958406557702523319cc49c165",
       "error": {
-        "mean": 1.868,
-        "p99": 11.09,
-        "max": 114.259
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.868,
+            "p99": 13.267,
+            "max": 114.259,
+            "over4": 25.54,
+            "over10": 4.431
+          },
+          "saturated": {
+            "mean": 5.856,
+            "p99": 127.464,
+            "max": 163.995,
+            "over4": 45.205,
+            "over10": 20.3
+          },
+          "greys": {
+            "mean": 0.221,
+            "p99": 1.861,
+            "max": 2.273,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.336,
+            "p99": 8.376,
+            "max": 148.549,
+            "over4": 2.873,
+            "over10": 0.745
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.193,
+            "p99": 14.899,
+            "max": 136.386,
+            "over4": 34.506,
+            "over10": 7.18
+          },
+          "saturated": {
+            "mean": 7.23,
+            "p99": 144.025,
+            "max": 173.617,
+            "over4": 59.305,
+            "over10": 27.675
+          },
+          "greys": {
+            "mean": 0.421,
+            "p99": 5.168,
+            "max": 5.781,
+            "over4": 5.444,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.413,
+            "p99": 10.544,
+            "max": 164.734,
+            "over4": 3.933,
+            "over10": 1.075
+          }
+        }
       }
     },
     {
@@ -1064,12 +4952,39 @@
       "input": "ARRI LogC4",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535164,
-      "sha256": "d72eb7a45cb79e98ad2581f2fec2b2bb443ad336d05a11cc0d135ba40597d2c6",
+      "bytes": 11535192,
+      "sha256": "7d31f8915d7f02f90f41dd69ee21c61b6893e5877982cc9790f0ee56144a6fc1",
       "error": {
-        "mean": 0.75,
-        "p99": 4.737,
-        "max": 103.359
+        "as-written": {
+          "typical": {
+            "mean": 0.75,
+            "p99": 5.897,
+            "max": 103.359,
+            "over4": 4.893,
+            "over10": 0.108
+          },
+          "saturated": {
+            "mean": 4.204,
+            "p99": 116.42,
+            "max": 144.037,
+            "over4": 30.895,
+            "over10": 10.41
+          },
+          "greys": {
+            "mean": 0.065,
+            "p99": 0.874,
+            "max": 1.603,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.105,
+            "p99": 3.065,
+            "max": 129.299,
+            "over4": 0.675,
+            "over10": 0.188
+          }
+        }
       }
     },
     {
@@ -1082,9 +4997,150 @@
       "bytes": 7415302,
       "sha256": "f41981374d91892f552fa0cafc8b0c1e51ad9f3622d4f7de0d7127fd67095715",
       "error": {
-        "mean": 0.75,
-        "p99": 4.737,
-        "max": 103.359
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.75,
+            "p99": 5.897,
+            "max": 103.359,
+            "over4": 4.893,
+            "over10": 0.108
+          },
+          "saturated": {
+            "mean": 4.204,
+            "p99": 116.42,
+            "max": 144.036,
+            "over4": 30.895,
+            "over10": 10.41
+          },
+          "greys": {
+            "mean": 0.065,
+            "p99": 0.875,
+            "max": 1.604,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.105,
+            "p99": 3.065,
+            "max": 129.299,
+            "over4": 0.675,
+            "over10": 0.188
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.88,
+            "p99": 6.82,
+            "max": 107.585,
+            "over4": 7.946,
+            "over10": 0.193
+          },
+          "saturated": {
+            "mean": 4.754,
+            "p99": 117.236,
+            "max": 145.22,
+            "over4": 34.435,
+            "over10": 11.83
+          },
+          "greys": {
+            "mean": 0.153,
+            "p99": 2.233,
+            "max": 2.64,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.134,
+            "p99": 3.971,
+            "max": 129.535,
+            "over4": 0.985,
+            "over10": 0.274
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_st2084-p3d65_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 952360,
+      "sha256": "fad708ed404159bbfcbdfe18c85576f6bf7c98ae49e7da5e185b79e79eaab3a1",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/arri-logc4/arri-logc4_to_st2084-p3d65_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "ARRI LogC4",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 952657,
+      "sha256": "022235871e24214c56e54a6bb971e2abff92d62960e4d116ff35b6027bdeb84d",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     }
   ]

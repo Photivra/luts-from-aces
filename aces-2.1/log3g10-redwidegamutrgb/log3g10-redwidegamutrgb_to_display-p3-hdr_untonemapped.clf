@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProcessList compCLFversion="3" xmlns="http://www.smpte-ra.org/ns/2136-1/2024" id="urn:uuid:bfad7229-12e3-8c8d-4faf-bdcd1e54f728">
+    <Description>Log3G10 REDWideGamutRGB to Display P3 HDR - Display, Un-tone-mapped</Description>
+    <Description>Input: Log3G10 REDWideGamutRGB</Description>
+    <Description>Display: Display P3 HDR - Display</Description>
+    <Description>View: Un-tone-mapped</Description>
+    <Description>Config: studio-config-v5.0.0_aces-v2.1_ocio-v2.6</Description>
+    <Description>OpenColorIO: 2.6.0</Description>
+    <Description>Library: luts-from-aces 1.0.0</Description>
+    <Description>Not an official ACES or Academy product. The steps of the transform, not a baked table. Licence and notices: https://github.com/Photivra/luts-from-aces</Description>
+    <Log inBitDepth="32f" outBitDepth="32f" style="cameraLogToLin">
+        <LogParams base="10" linSideSlope="155.975327" linSideOffset="2.55975327" logSideSlope="0.224282" logSideOffset="0" linSideBreak="-0.01" />
+    </Log>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+  0.785058804068092  0.0838587565440846   0.131082439387823
+ 0.0231738348454756    1.08789754919233  -0.111071384037806
+-0.0737604353682082  -0.314590072290208    1.38835050765842
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+  0.938279849277255 -0.0044514458123614  0.0166275235867762
+  0.337368890787837   0.729521566690265 -0.0668904574781023
+0.00117395084968588 -0.00371070640205256     1.09159450631225
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+   2.49349691194143  -0.931383617919124  -0.402710784450717
+ -0.829488969561575    1.76266406031835  0.0236246858419436
+ 0.0358458302437845 -0.0761723892680418   0.956884524007688
+        </Array>
+    </Matrix>
+    <Exponent inBitDepth="32f" outBitDepth="32f" style="monCurveMirrorRev">
+        <ExponentParams exponent="2.4" offset="0.055" />
+    </Exponent>
+</ProcessList>

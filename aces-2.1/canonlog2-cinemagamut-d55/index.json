@@ -17,9 +17,66 @@
       "bytes": 970758,
       "sha256": "8185c1342bedeca4a33b3630fd5dbc60105a2dc311c4b44dc28c3335626c393a",
       "error": {
-        "mean": 1.197,
-        "p99": 9.133,
-        "max": 144.003
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.197,
+            "p99": 15.34,
+            "max": 144.003,
+            "over4": 12.143,
+            "over10": 2.159
+          },
+          "saturated": {
+            "mean": 3.522,
+            "p99": 62.916,
+            "max": 89.522,
+            "over4": 37.82,
+            "over10": 14.475
+          },
+          "greys": {
+            "mean": 0.745,
+            "p99": 2.114,
+            "max": 2.225,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 6.902,
+            "p99": 228.472,
+            "max": 823.285,
+            "over4": 39.908,
+            "over10": 23.607
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.766,
+            "p99": 25.914,
+            "max": 204.476,
+            "over4": 23.224,
+            "over10": 6.197
+          },
+          "saturated": {
+            "mean": 7.397,
+            "p99": 185.185,
+            "max": 303.367,
+            "over4": 48.855,
+            "over10": 30.605
+          },
+          "greys": {
+            "mean": 0.483,
+            "p99": 3.116,
+            "max": 3.223,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 8.472,
+            "p99": 243.079,
+            "max": 976.094,
+            "over4": 48.259,
+            "over10": 29.123
+          }
+        }
       }
     },
     {
@@ -29,12 +86,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Display P3 HDR - Display",
       "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
-      "bytes": 11535181,
-      "sha256": "cbd5d7c6a04c30d4677c953d304ab73f3cf5ebb23aaaa437377e2dfb341c482e",
+      "bytes": 11535209,
+      "sha256": "93f9569ccb5a079a03aef33414787da4ba3b7221d8b228948ff8bba8c87632cc",
       "error": {
-        "mean": 0.36,
-        "p99": 3.22,
-        "max": 153.804
+        "as-written": {
+          "typical": {
+            "mean": 0.36,
+            "p99": 5.408,
+            "max": 153.804,
+            "over4": 1.618,
+            "over10": 0.32
+          },
+          "saturated": {
+            "mean": 2.047,
+            "p99": 52.688,
+            "max": 71.624,
+            "over4": 15.76,
+            "over10": 9.265
+          },
+          "greys": {
+            "mean": 0.188,
+            "p99": 0.57,
+            "max": 0.643,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.452,
+            "p99": 115.57,
+            "max": 685.245,
+            "over4": 17.986,
+            "over10": 10.381
+          }
+        }
       }
     },
     {
@@ -47,9 +131,66 @@
       "bytes": 7415334,
       "sha256": "f4a86d0f7ad5bc81e87fad8c983c9ab3d7051dfd7fcff5caf4b322de85df8b89",
       "error": {
-        "mean": 0.36,
-        "p99": 3.22,
-        "max": 153.804
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.36,
+            "p99": 5.408,
+            "max": 153.804,
+            "over4": 1.618,
+            "over10": 0.32
+          },
+          "saturated": {
+            "mean": 2.047,
+            "p99": 52.688,
+            "max": 71.624,
+            "over4": 15.76,
+            "over10": 9.265
+          },
+          "greys": {
+            "mean": 0.188,
+            "p99": 0.57,
+            "max": 0.643,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.452,
+            "p99": 115.57,
+            "max": 685.244,
+            "over4": 17.986,
+            "over10": 10.381
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.539,
+            "p99": 8.369,
+            "max": 184.632,
+            "over4": 3.642,
+            "over10": 0.732
+          },
+          "saturated": {
+            "mean": 3.497,
+            "p99": 101.347,
+            "max": 176.674,
+            "over4": 25.48,
+            "over10": 11.94
+          },
+          "greys": {
+            "mean": 0.28,
+            "p99": 1.01,
+            "max": 1.036,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.041,
+            "p99": 124.467,
+            "max": 699.768,
+            "over4": 22.548,
+            "over10": 13.152
+          }
+        }
       }
     },
     {
@@ -62,9 +203,66 @@
       "bytes": 970758,
       "sha256": "2965b73bdd97908123b3a33f0395c91e5ed5a84020fb76975bfde08e4bc5a017",
       "error": {
-        "mean": 1.087,
-        "p99": 7.991,
-        "max": 53.904
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.087,
+            "p99": 10.323,
+            "max": 53.904,
+            "over4": 10.429,
+            "over10": 1.133
+          },
+          "saturated": {
+            "mean": 2.832,
+            "p99": 28.135,
+            "max": 86.632,
+            "over4": 30.375,
+            "over10": 13.455
+          },
+          "greys": {
+            "mean": 0.35,
+            "p99": 1.844,
+            "max": 2.135,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.209,
+            "p99": 23.514,
+            "max": 144.816,
+            "over4": 11.761,
+            "over10": 4.87
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.591,
+            "p99": 14.238,
+            "max": 106.459,
+            "over4": 23.73,
+            "over10": 4.086
+          },
+          "saturated": {
+            "mean": 5.047,
+            "p99": 88.915,
+            "max": 170.737,
+            "over4": 39.475,
+            "over10": 22.58
+          },
+          "greys": {
+            "mean": 0.371,
+            "p99": 2.805,
+            "max": 2.945,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.588,
+            "p99": 28.978,
+            "max": 163.572,
+            "over4": 16.926,
+            "over10": 6.952
+          }
+        }
       }
     },
     {
@@ -74,12 +272,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Display P3 HDR - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535185,
-      "sha256": "deb4d9c9c4ebb2c1af6901c1cbcee6e3ef0f5aefb6c8e18ae5e61b56d0892fdb",
+      "bytes": 11535213,
+      "sha256": "130732bc842fc5d1acb9260b588ba273d2553b973df7b779d493536c4e5eca00",
       "error": {
-        "mean": 0.305,
-        "p99": 2.616,
-        "max": 39.642
+        "as-written": {
+          "typical": {
+            "mean": 0.305,
+            "p99": 3.512,
+            "max": 39.642,
+            "over4": 0.63,
+            "over10": 0.041
+          },
+          "saturated": {
+            "mean": 1.318,
+            "p99": 17.209,
+            "max": 69.282,
+            "over4": 14.77,
+            "over10": 4.3
+          },
+          "greys": {
+            "mean": 0.086,
+            "p99": 0.476,
+            "max": 0.637,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.335,
+            "p99": 9.161,
+            "max": 87.042,
+            "over4": 3.3,
+            "over10": 0.846
+          }
+        }
       }
     },
     {
@@ -92,9 +317,150 @@
       "bytes": 7415334,
       "sha256": "d7d4d19d32f9c0cf126192cf79a35e00ddd21ec70ac249db1fc7f44ff2addd8c",
       "error": {
-        "mean": 0.305,
-        "p99": 2.616,
-        "max": 39.643
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.305,
+            "p99": 3.512,
+            "max": 39.643,
+            "over4": 0.63,
+            "over10": 0.041
+          },
+          "saturated": {
+            "mean": 1.318,
+            "p99": 17.209,
+            "max": 69.282,
+            "over4": 14.77,
+            "over10": 4.3
+          },
+          "greys": {
+            "mean": 0.086,
+            "p99": 0.476,
+            "max": 0.637,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.335,
+            "p99": 9.161,
+            "max": 87.042,
+            "over4": 3.3,
+            "over10": 0.846
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.467,
+            "p99": 5.135,
+            "max": 73.272,
+            "over4": 2.459,
+            "over10": 0.076
+          },
+          "saturated": {
+            "mean": 2.43,
+            "p99": 56.831,
+            "max": 112.392,
+            "over4": 22.51,
+            "over10": 6.585
+          },
+          "greys": {
+            "mean": 0.117,
+            "p99": 0.714,
+            "max": 0.734,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.467,
+            "p99": 11.415,
+            "max": 92.159,
+            "over4": 5.045,
+            "over10": 1.345
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3-hdr_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 HDR - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 62985,
+      "sha256": "acafccad47960e3e04628195ed6db67f615aa193ba86407776d24eb27d304682",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.003,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3-hdr_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 HDR - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 63282,
+      "sha256": "7cdc5576ab06c141763638ee5952567cf871f2214dffabd84946674f0ec2d6b2",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.003,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -107,9 +473,66 @@
       "bytes": 970748,
       "sha256": "b643f386ae5b8f48db31cba3d1d8f4fe3d34924eb6474885e117456d8af2c6f6",
       "error": {
-        "mean": 0.975,
-        "p99": 6.611,
-        "max": 80.854
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.975,
+            "p99": 9.055,
+            "max": 80.854,
+            "over4": 8.721,
+            "over10": 0.706
+          },
+          "saturated": {
+            "mean": 2.247,
+            "p99": 22.822,
+            "max": 109.887,
+            "over4": 31.615,
+            "over10": 9.89
+          },
+          "greys": {
+            "mean": 0.35,
+            "p99": 1.844,
+            "max": 2.135,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.798,
+            "p99": 59.801,
+            "max": 282.062,
+            "over4": 16.178,
+            "over10": 8.254
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.438,
+            "p99": 14.062,
+            "max": 108.028,
+            "over4": 20.891,
+            "over10": 3.067
+          },
+          "saturated": {
+            "mean": 4.217,
+            "p99": 84.744,
+            "max": 173.355,
+            "over4": 45.38,
+            "over10": 21.74
+          },
+          "greys": {
+            "mean": 0.369,
+            "p99": 2.897,
+            "max": 3.016,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.273,
+            "p99": 66.48,
+            "max": 357.453,
+            "over4": 21.627,
+            "over10": 10.814
+          }
+        }
       }
     },
     {
@@ -119,12 +542,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Display P3 - Display",
       "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
-      "bytes": 11535173,
-      "sha256": "ce37fb9951cf7f9c1ccde0317b7a6dcfa0705263d1be129ef32cd3802c439a0d",
+      "bytes": 11535201,
+      "sha256": "e49999959ca2a21d51bda396acf8f1e2f081089587b956ace99f527fb2857e4e",
       "error": {
-        "mean": 0.274,
-        "p99": 2.2,
-        "max": 54.461
+        "as-written": {
+          "typical": {
+            "mean": 0.274,
+            "p99": 3.096,
+            "max": 54.461,
+            "over4": 0.492,
+            "over10": 0.036
+          },
+          "saturated": {
+            "mean": 0.938,
+            "p99": 13.985,
+            "max": 55.97,
+            "over4": 10.205,
+            "over10": 3.955
+          },
+          "greys": {
+            "mean": 0.086,
+            "p99": 0.476,
+            "max": 0.637,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.571,
+            "p99": 25.86,
+            "max": 219.358,
+            "over4": 6.035,
+            "over10": 2.719
+          }
+        }
       }
     },
     {
@@ -137,9 +587,150 @@
       "bytes": 7415324,
       "sha256": "d7df772ea35b1f35aaf7475440b86f11a7d6122d82e1cb0bcc1b333acac96b13",
       "error": {
-        "mean": 0.274,
-        "p99": 2.2,
-        "max": 54.46
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.274,
+            "p99": 3.096,
+            "max": 54.46,
+            "over4": 0.492,
+            "over10": 0.036
+          },
+          "saturated": {
+            "mean": 0.938,
+            "p99": 13.985,
+            "max": 55.97,
+            "over4": 10.205,
+            "over10": 3.955
+          },
+          "greys": {
+            "mean": 0.086,
+            "p99": 0.476,
+            "max": 0.637,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.571,
+            "p99": 25.86,
+            "max": 219.358,
+            "over4": 6.035,
+            "over10": 2.719
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.417,
+            "p99": 4.696,
+            "max": 63.648,
+            "over4": 1.55,
+            "over10": 0.102
+          },
+          "saturated": {
+            "mean": 1.831,
+            "p99": 51.654,
+            "max": 84.149,
+            "over4": 16.955,
+            "over10": 5.755
+          },
+          "greys": {
+            "mean": 0.117,
+            "p99": 0.715,
+            "max": 0.734,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.742,
+            "p99": 29.853,
+            "max": 229.07,
+            "over4": 8.148,
+            "over10": 3.545
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 62977,
+      "sha256": "7fed0c9118a121b12c691f94c2791cdba622109639b10f73404e45c515e192f0",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.003,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_display-p3_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Display P3 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 63274,
+      "sha256": "39470199dbf32635f66c2f583c0d14c9b4e8f85e7e1451289cb176e659306e78",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.003,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -152,9 +743,66 @@
       "bytes": 970764,
       "sha256": "9dbf6e4bccaf96bb0bbdda91fe0654c2f9a890511b97998ce35ef638336bc1fe",
       "error": {
-        "mean": 1.289,
-        "p99": 9.214,
-        "max": 57.711
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.289,
+            "p99": 11.867,
+            "max": 57.711,
+            "over4": 14.965,
+            "over10": 2.034
+          },
+          "saturated": {
+            "mean": 4.284,
+            "p99": 55.709,
+            "max": 91.703,
+            "over4": 46.935,
+            "over10": 22.7
+          },
+          "greys": {
+            "mean": 0.313,
+            "p99": 0.84,
+            "max": 0.868,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.982,
+            "p99": 69.802,
+            "max": 270.99,
+            "over4": 17.374,
+            "over10": 8.956
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.991,
+            "p99": 16.432,
+            "max": 110.155,
+            "over4": 30.798,
+            "over10": 6.659
+          },
+          "saturated": {
+            "mean": 6.403,
+            "p99": 93.479,
+            "max": 173.171,
+            "over4": 52.01,
+            "over10": 32.445
+          },
+          "greys": {
+            "mean": 0.63,
+            "p99": 5.813,
+            "max": 6.003,
+            "over4": 9.204,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.495,
+            "p99": 76.245,
+            "max": 321.209,
+            "over4": 22.868,
+            "over10": 11.658
+          }
+        }
       }
     },
     {
@@ -164,12 +812,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Gamma 2.2 Rec.709 - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535189,
-      "sha256": "d4748823efe8c309e314183780ad68e2be71993ca9c609ef31b015cbc9748231",
+      "bytes": 11535217,
+      "sha256": "4b812d322525e5cff345a734b137b966c2035159c1bbf077bf39f47a95c5b9f1",
       "error": {
-        "mean": 0.401,
-        "p99": 3.114,
-        "max": 46.036
+        "as-written": {
+          "typical": {
+            "mean": 0.401,
+            "p99": 4.188,
+            "max": 46.036,
+            "over4": 1.185,
+            "over10": 0.04
+          },
+          "saturated": {
+            "mean": 2.391,
+            "p99": 44.251,
+            "max": 90.079,
+            "over4": 24.395,
+            "over10": 10.545
+          },
+          "greys": {
+            "mean": 0.079,
+            "p99": 0.212,
+            "max": 0.271,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.635,
+            "p99": 30.994,
+            "max": 213.204,
+            "over4": 6.549,
+            "over10": 3.026
+          }
+        }
       }
     },
     {
@@ -182,9 +857,150 @@
       "bytes": 7415340,
       "sha256": "a4deb93017fcdeb6801d26e75c2dd999b0f9669a8754aac23c9610fd61de2c00",
       "error": {
-        "mean": 0.401,
-        "p99": 3.114,
-        "max": 46.036
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.401,
+            "p99": 4.188,
+            "max": 46.036,
+            "over4": 1.185,
+            "over10": 0.04
+          },
+          "saturated": {
+            "mean": 2.391,
+            "p99": 44.251,
+            "max": 90.079,
+            "over4": 24.395,
+            "over10": 10.545
+          },
+          "greys": {
+            "mean": 0.079,
+            "p99": 0.212,
+            "max": 0.271,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.635,
+            "p99": 30.994,
+            "max": 213.204,
+            "over4": 6.549,
+            "over10": 3.026
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.655,
+            "p99": 6.061,
+            "max": 82.087,
+            "over4": 3.805,
+            "over10": 0.112
+          },
+          "saturated": {
+            "mean": 3.602,
+            "p99": 65.485,
+            "max": 126.887,
+            "over4": 34.945,
+            "over10": 16.915
+          },
+          "greys": {
+            "mean": 0.196,
+            "p99": 1.304,
+            "max": 1.341,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.824,
+            "p99": 35.4,
+            "max": 214.216,
+            "over4": 8.881,
+            "over10": 3.986
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g22-rec709_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 62973,
+      "sha256": "b255558f86dca028b1bbb3fdafe8f4bc902bccf0dd342ce40f8b973d41d15ff8",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.001,
+            "p99": 0.07,
+            "max": 0.413,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.005,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g22-rec709_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.2 Rec.709 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 63270,
+      "sha256": "74268ebc5bf8cb92c299d440c5dd4bbca8a3b57dd645e96d4646d8f2c400817e",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.001,
+            "p99": 0.07,
+            "max": 0.413,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.005,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -197,9 +1013,66 @@
       "bytes": 970760,
       "sha256": "5978792a41fa3eba8b2f06946ac53015b3b983372861e1bbdf86142a052b2c21",
       "error": {
-        "mean": 1.01,
-        "p99": 6.096,
-        "max": 87.963
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.01,
+            "p99": 8.353,
+            "max": 87.963,
+            "over4": 8.032,
+            "over10": 0.535
+          },
+          "saturated": {
+            "mean": 3.768,
+            "p99": 64.558,
+            "max": 159.481,
+            "over4": 45.18,
+            "over10": 16.59
+          },
+          "greys": {
+            "mean": 0.27,
+            "p99": 0.786,
+            "max": 0.983,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.03,
+            "p99": 80.131,
+            "max": 328.875,
+            "over4": 16.674,
+            "over10": 9.046
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.732,
+            "p99": 13.152,
+            "max": 128.734,
+            "over4": 20.572,
+            "over10": 2.412
+          },
+          "saturated": {
+            "mean": 5.958,
+            "p99": 115.703,
+            "max": 225.952,
+            "over4": 60.135,
+            "over10": 27.835
+          },
+          "greys": {
+            "mean": 0.536,
+            "p99": 3.27,
+            "max": 3.35,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.54,
+            "p99": 87.65,
+            "max": 411.371,
+            "over4": 22.108,
+            "over10": 11.607
+          }
+        }
       }
     },
     {
@@ -209,12 +1082,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Gamma 2.6 P3-D65 - Display",
       "view": "ACES 2.0 - SDR 100 nits (P3 D65)",
-      "bytes": 11534990,
-      "sha256": "d13f220731bf57b0af1db7093daaf05a157efb20be0f25fc7578375f2238f94e",
+      "bytes": 11535018,
+      "sha256": "b78c7ea3664c6cf6ba00f354de510f5a9e4e9174db75f9e04be9cd339c273d2e",
       "error": {
-        "mean": 0.358,
-        "p99": 2.221,
-        "max": 53.351
+        "as-written": {
+          "typical": {
+            "mean": 0.358,
+            "p99": 3.043,
+            "max": 53.351,
+            "over4": 0.453,
+            "over10": 0.04
+          },
+          "saturated": {
+            "mean": 2.25,
+            "p99": 60.519,
+            "max": 91.619,
+            "over4": 20.705,
+            "over10": 9.465
+          },
+          "greys": {
+            "mean": 0.073,
+            "p99": 0.335,
+            "max": 0.952,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.712,
+            "p99": 39.988,
+            "max": 288.983,
+            "over4": 6.704,
+            "over10": 3.507
+          }
+        }
       }
     },
     {
@@ -227,9 +1127,66 @@
       "bytes": 7415336,
       "sha256": "acee4eaad29f07c51ea3c9a3dcb49c22dda204eac699a5bc79659769ca1e71d2",
       "error": {
-        "mean": 0.358,
-        "p99": 2.221,
-        "max": 53.351
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.358,
+            "p99": 3.043,
+            "max": 53.351,
+            "over4": 0.453,
+            "over10": 0.04
+          },
+          "saturated": {
+            "mean": 2.25,
+            "p99": 60.519,
+            "max": 91.618,
+            "over4": 20.705,
+            "over10": 9.465
+          },
+          "greys": {
+            "mean": 0.073,
+            "p99": 0.335,
+            "max": 0.952,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.712,
+            "p99": 39.988,
+            "max": 288.983,
+            "over4": 6.704,
+            "over10": 3.507
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.598,
+            "p99": 4.408,
+            "max": 99.191,
+            "over4": 1.346,
+            "over10": 0.103
+          },
+          "saturated": {
+            "mean": 3.349,
+            "p99": 83.142,
+            "max": 123.28,
+            "over4": 26.885,
+            "over10": 11.14
+          },
+          "greys": {
+            "mean": 0.166,
+            "p99": 1.407,
+            "max": 1.624,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.904,
+            "p99": 44.149,
+            "max": 295.914,
+            "over4": 8.866,
+            "over10": 4.45
+          }
+        }
       }
     },
     {
@@ -242,9 +1199,66 @@
       "bytes": 970762,
       "sha256": "6ca3e4c99fd81202e77974319ddc4097b4e7e368125cde24b0f81860f47797cf",
       "error": {
-        "mean": 1.23,
-        "p99": 7.769,
-        "max": 65.06
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.23,
+            "p99": 9.929,
+            "max": 65.06,
+            "over4": 12.383,
+            "over10": 0.971
+          },
+          "saturated": {
+            "mean": 5.06,
+            "p99": 81.181,
+            "max": 131.346,
+            "over4": 47.935,
+            "over10": 19.005
+          },
+          "greys": {
+            "mean": 0.27,
+            "p99": 0.786,
+            "max": 0.983,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.148,
+            "p99": 23.662,
+            "max": 177.758,
+            "over4": 11.167,
+            "over10": 4.586
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.87,
+            "p99": 13.52,
+            "max": 132.444,
+            "over4": 28.59,
+            "over10": 3.627
+          },
+          "saturated": {
+            "mean": 7.765,
+            "p99": 131.21,
+            "max": 206.364,
+            "over4": 61.5,
+            "over10": 27.66
+          },
+          "greys": {
+            "mean": 0.471,
+            "p99": 3.086,
+            "max": 3.197,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.504,
+            "p99": 29.361,
+            "max": 184.148,
+            "over4": 16.16,
+            "over10": 6.459
+          }
+        }
       }
     },
     {
@@ -254,12 +1268,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Gamma 2.6 P3-D65 - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535189,
-      "sha256": "2ee2d05228087d026bb776337194f6eb798c8d1da6858d241f5528358f8d307c",
+      "bytes": 11535217,
+      "sha256": "2d38ec2706f0e0c0b1597ba1ab856d9416b39d326546247f07ae2575c89cbf76",
       "error": {
-        "mean": 0.403,
-        "p99": 2.666,
-        "max": 50.013
+        "as-written": {
+          "typical": {
+            "mean": 0.403,
+            "p99": 3.461,
+            "max": 50.013,
+            "over4": 0.588,
+            "over10": 0.059
+          },
+          "saturated": {
+            "mean": 3.205,
+            "p99": 73.062,
+            "max": 127.659,
+            "over4": 23.245,
+            "over10": 9.22
+          },
+          "greys": {
+            "mean": 0.073,
+            "p99": 0.335,
+            "max": 0.952,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.33,
+            "p99": 9.064,
+            "max": 133.267,
+            "over4": 3.13,
+            "over10": 0.837
+          }
+        }
       }
     },
     {
@@ -272,9 +1313,150 @@
       "bytes": 7415338,
       "sha256": "bdb47ab0e08dfcdaf53f2a96bdab85c73348c1ab5b4bfc208243aa8a5485d1ce",
       "error": {
-        "mean": 0.403,
-        "p99": 2.666,
-        "max": 50.012
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.403,
+            "p99": 3.461,
+            "max": 50.012,
+            "over4": 0.588,
+            "over10": 0.059
+          },
+          "saturated": {
+            "mean": 3.205,
+            "p99": 73.062,
+            "max": 127.659,
+            "over4": 23.245,
+            "over10": 9.22
+          },
+          "greys": {
+            "mean": 0.073,
+            "p99": 0.335,
+            "max": 0.952,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.33,
+            "p99": 9.064,
+            "max": 133.267,
+            "over4": 3.13,
+            "over10": 0.837
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.626,
+            "p99": 4.96,
+            "max": 119.079,
+            "over4": 2.283,
+            "over10": 0.099
+          },
+          "saturated": {
+            "mean": 4.671,
+            "p99": 103.308,
+            "max": 177.389,
+            "over4": 32.71,
+            "over10": 11.05
+          },
+          "greys": {
+            "mean": 0.156,
+            "p99": 1.071,
+            "max": 1.485,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.455,
+            "p99": 11.326,
+            "max": 138.664,
+            "over4": 4.78,
+            "over10": 1.285
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g26-p3d65_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 62971,
+      "sha256": "beedfa5f8243548efa183cc7629a92993d88e7ae83ecc3d9d25c1cb4edf12865",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 1.998,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.007,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_g26-p3d65_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Gamma 2.6 P3-D65 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 63268,
+      "sha256": "1a67dafa70f581f06228b4d001a9c435e8bff03cb0cf990e835ceec318e16448",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 1.998,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.007,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -287,9 +1469,66 @@
       "bytes": 971106,
       "sha256": "2e08449cc5298ffad808eecb741772d694abb8a927558109bfef671646b95164",
       "error": {
-        "mean": 0.752,
-        "p99": 4.343,
-        "max": 53.106
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.752,
+            "p99": 6.598,
+            "max": 53.106,
+            "over4": 3.245,
+            "over10": 0.326
+          },
+          "saturated": {
+            "mean": 1.706,
+            "p99": 21.016,
+            "max": 29.342,
+            "over4": 19.26,
+            "over10": 3.545
+          },
+          "greys": {
+            "mean": 0.346,
+            "p99": 1.091,
+            "max": 1.223,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.597,
+            "p99": 39.87,
+            "max": 287.247,
+            "over4": 18.043,
+            "over10": 8.05
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.006,
+            "p99": 10.545,
+            "max": 83.464,
+            "over4": 8.41,
+            "over10": 1.157
+          },
+          "saturated": {
+            "mean": 3.528,
+            "p99": 76.55,
+            "max": 118.878,
+            "over4": 40.67,
+            "over10": 14.435
+          },
+          "greys": {
+            "mean": 0.297,
+            "p99": 2.409,
+            "max": 2.688,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.027,
+            "p99": 49.05,
+            "max": 347.123,
+            "over4": 23.551,
+            "over10": 10.554
+          }
+        }
       }
     },
     {
@@ -299,12 +1538,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.2100-HLG - Display",
       "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
-      "bytes": 12283003,
-      "sha256": "e0c771292b95d96048819e91002c3e68db4882e0c024f253b70c84f1b5c756ff",
+      "bytes": 12283031,
+      "sha256": "eb5710f1c0f6f81764eccdd794314a1b99e3ee1e881992d12c52b86523945a13",
       "error": {
-        "mean": 0.218,
-        "p99": 1.483,
-        "max": 44.52
+        "as-written": {
+          "typical": {
+            "mean": 0.218,
+            "p99": 2.217,
+            "max": 44.52,
+            "over4": 0.182,
+            "over10": 0.023
+          },
+          "saturated": {
+            "mean": 0.788,
+            "p99": 15.306,
+            "max": 21.063,
+            "over4": 6.55,
+            "over10": 2.085
+          },
+          "greys": {
+            "mean": 0.089,
+            "p99": 0.284,
+            "max": 0.326,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.479,
+            "p99": 14.903,
+            "max": 198.232,
+            "over4": 5.644,
+            "over10": 1.899
+          }
+        }
       }
     },
     {
@@ -317,9 +1583,66 @@
       "bytes": 7418194,
       "sha256": "002d8006d711ecc28a6bcbee8a46cfb54aabdbec76296e264b30a62cf468cc75",
       "error": {
-        "mean": 0.218,
-        "p99": 1.483,
-        "max": 44.521
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.218,
+            "p99": 2.217,
+            "max": 44.521,
+            "over4": 0.182,
+            "over10": 0.023
+          },
+          "saturated": {
+            "mean": 0.788,
+            "p99": 15.306,
+            "max": 21.063,
+            "over4": 6.55,
+            "over10": 2.085
+          },
+          "greys": {
+            "mean": 0.089,
+            "p99": 0.284,
+            "max": 0.326,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.479,
+            "p99": 14.904,
+            "max": 198.232,
+            "over4": 5.644,
+            "over10": 1.899
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.304,
+            "p99": 3.302,
+            "max": 56.119,
+            "over4": 0.605,
+            "over10": 0.059
+          },
+          "saturated": {
+            "mean": 1.402,
+            "p99": 35.835,
+            "max": 59.196,
+            "over4": 11.655,
+            "over10": 4.32
+          },
+          "greys": {
+            "mean": 0.101,
+            "p99": 0.71,
+            "max": 0.83,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.635,
+            "p99": 19.622,
+            "max": 216.5,
+            "over4": 7.851,
+            "over10": 2.814
+          }
+        }
       }
     },
     {
@@ -332,9 +1655,66 @@
       "bytes": 971104,
       "sha256": "e5dd893d6b8df95e99d71d1b2e0200869b5db7cc8e6ef60796d382ee834d36ec",
       "error": {
-        "mean": 0.792,
-        "p99": 3.986,
-        "max": 34.136
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.792,
+            "p99": 5.097,
+            "max": 34.136,
+            "over4": 2.784,
+            "over10": 0.111
+          },
+          "saturated": {
+            "mean": 1.944,
+            "p99": 14.944,
+            "max": 17.584,
+            "over4": 35.87,
+            "over10": 3.44
+          },
+          "greys": {
+            "mean": 0.157,
+            "p99": 1.83,
+            "max": 2.037,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.978,
+            "p99": 30.199,
+            "max": 204.568,
+            "over4": 11.516,
+            "over10": 4.366
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.027,
+            "p99": 7.499,
+            "max": 63.358,
+            "over4": 7.291,
+            "over10": 0.36
+          },
+          "saturated": {
+            "mean": 3.416,
+            "p99": 59.803,
+            "max": 75.216,
+            "over4": 55.135,
+            "over10": 15.945
+          },
+          "greys": {
+            "mean": 0.325,
+            "p99": 2.153,
+            "max": 2.217,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.283,
+            "p99": 36.546,
+            "max": 203.847,
+            "over4": 15.786,
+            "over10": 6.387
+          }
+        }
       }
     },
     {
@@ -344,12 +1724,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
-      "bytes": 12283016,
-      "sha256": "40d138300dc4a11ba17c68b6b95e280c58da744935581d4d55257cc57eba3063",
+      "bytes": 12283044,
+      "sha256": "b65168d5f0f37b46acbb8ba8b15f269a851723af8d9aedaa209430ab8aa8741b",
       "error": {
-        "mean": 0.231,
-        "p99": 1.49,
-        "max": 30.977
+        "as-written": {
+          "typical": {
+            "mean": 0.231,
+            "p99": 1.955,
+            "max": 30.977,
+            "over4": 0.139,
+            "over10": 0.021
+          },
+          "saturated": {
+            "mean": 0.87,
+            "p99": 12.099,
+            "max": 13.998,
+            "over4": 7.01,
+            "over10": 1.835
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.481,
+            "max": 0.832,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.306,
+            "p99": 11.266,
+            "max": 172.579,
+            "over4": 3.412,
+            "over10": 1.136
+          }
+        }
       }
     },
     {
@@ -362,9 +1769,66 @@
       "bytes": 7418192,
       "sha256": "93eaeb29bf0ec98153009b261b082ae334e03d68961b76ea8040e9620f0d593d",
       "error": {
-        "mean": 0.231,
-        "p99": 1.49,
-        "max": 30.977
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.231,
+            "p99": 1.954,
+            "max": 30.977,
+            "over4": 0.139,
+            "over10": 0.021
+          },
+          "saturated": {
+            "mean": 0.87,
+            "p99": 12.098,
+            "max": 13.998,
+            "over4": 7.01,
+            "over10": 1.835
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.481,
+            "max": 0.832,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.307,
+            "p99": 11.266,
+            "max": 172.578,
+            "over4": 3.412,
+            "over10": 1.136
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.314,
+            "p99": 2.661,
+            "max": 39.507,
+            "over4": 0.325,
+            "over10": 0.03
+          },
+          "saturated": {
+            "mean": 1.42,
+            "p99": 31.026,
+            "max": 40.063,
+            "over4": 14.085,
+            "over10": 4.26
+          },
+          "greys": {
+            "mean": 0.1,
+            "p99": 0.677,
+            "max": 0.838,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.424,
+            "p99": 16.206,
+            "max": 158.014,
+            "over4": 5.226,
+            "over10": 1.788
+          }
+        }
       }
     },
     {
@@ -377,9 +1841,66 @@
       "bytes": 970756,
       "sha256": "06699979475cc6ab2d718f6ceeed5e6770d1838a2477447502706f689c43f93e",
       "error": {
-        "mean": 0.696,
-        "p99": 3.264,
-        "max": 162.018
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.696,
+            "p99": 4.564,
+            "max": 162.018,
+            "over4": 1.439,
+            "over10": 0.203
+          },
+          "saturated": {
+            "mean": 1.576,
+            "p99": 20.618,
+            "max": 57.178,
+            "over4": 23.125,
+            "over10": 1.535
+          },
+          "greys": {
+            "mean": 0.157,
+            "p99": 1.83,
+            "max": 2.037,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 4.362,
+            "p99": 185.282,
+            "max": 413.744,
+            "over4": 23.945,
+            "over10": 16.484
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.885,
+            "p99": 9.171,
+            "max": 171.549,
+            "over4": 4.984,
+            "over10": 0.872
+          },
+          "saturated": {
+            "mean": 2.722,
+            "p99": 50.694,
+            "max": 71.402,
+            "over4": 44.855,
+            "over10": 16.61
+          },
+          "greys": {
+            "mean": 0.309,
+            "p99": 1.964,
+            "max": 2.201,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 5.027,
+            "p99": 192.522,
+            "max": 516.328,
+            "over4": 28.995,
+            "over10": 19.656
+          }
+        }
       }
     },
     {
@@ -389,12 +1910,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 1000 nits (Rec.2020)",
-      "bytes": 11535174,
-      "sha256": "8242f5d4efcf41c863dacba3671d221dfa4fcad2b6e61a864aba73e77c554cff",
+      "bytes": 11535202,
+      "sha256": "a0ea25200db83c1a3b551f43a2eb33dd090d239345c65265bd94968ae3be995d",
       "error": {
-        "mean": 0.198,
-        "p99": 1.174,
-        "max": 44.726
+        "as-written": {
+          "typical": {
+            "mean": 0.198,
+            "p99": 1.569,
+            "max": 44.726,
+            "over4": 0.099,
+            "over10": 0.017
+          },
+          "saturated": {
+            "mean": 0.605,
+            "p99": 7.178,
+            "max": 38.099,
+            "over4": 1.205,
+            "over10": 0.815
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.481,
+            "max": 0.832,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.545,
+            "p99": 98.241,
+            "max": 421.014,
+            "over4": 11.073,
+            "over10": 6.997
+          }
+        }
       }
     },
     {
@@ -407,9 +1955,66 @@
       "bytes": 7415332,
       "sha256": "52d88755cf364f988dfd37afed11698678653c2474543bb2bb946efc0d8addbd",
       "error": {
-        "mean": 0.198,
-        "p99": 1.174,
-        "max": 44.725
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.198,
+            "p99": 1.569,
+            "max": 44.725,
+            "over4": 0.099,
+            "over10": 0.017
+          },
+          "saturated": {
+            "mean": 0.605,
+            "p99": 7.178,
+            "max": 38.099,
+            "over4": 1.205,
+            "over10": 0.815
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.481,
+            "max": 0.832,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.545,
+            "p99": 98.241,
+            "max": 421.014,
+            "over4": 11.072,
+            "over10": 6.997
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.27,
+            "p99": 2.302,
+            "max": 79.508,
+            "over4": 0.274,
+            "over10": 0.076
+          },
+          "saturated": {
+            "mean": 0.866,
+            "p99": 12.937,
+            "max": 36.976,
+            "over4": 4.6,
+            "over10": 1.55
+          },
+          "greys": {
+            "mean": 0.097,
+            "p99": 0.579,
+            "max": 0.704,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.846,
+            "p99": 104.107,
+            "max": 435.639,
+            "over4": 13.684,
+            "over10": 8.672
+          }
+        }
       }
     },
     {
@@ -422,9 +2027,66 @@
       "bytes": 971220,
       "sha256": "7544a267a1f076fdaf2130db666196444b13f25bd191fd5e10737764c63f06b4",
       "error": {
-        "mean": 0.759,
-        "p99": 3.977,
-        "max": 40.678
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.759,
+            "p99": 5.066,
+            "max": 40.678,
+            "over4": 2.782,
+            "over10": 0.089
+          },
+          "saturated": {
+            "mean": 1.845,
+            "p99": 15.144,
+            "max": 17.92,
+            "over4": 34.56,
+            "over10": 2.035
+          },
+          "greys": {
+            "mean": 0.152,
+            "p99": 1.878,
+            "max": 2.099,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.197,
+            "p99": 41.486,
+            "max": 314.225,
+            "over4": 13.693,
+            "over10": 5.609
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.985,
+            "p99": 7.307,
+            "max": 56.5,
+            "over4": 7.029,
+            "over10": 0.339
+          },
+          "saturated": {
+            "mean": 3.239,
+            "p99": 59.692,
+            "max": 75.594,
+            "over4": 56.425,
+            "over10": 13.215
+          },
+          "greys": {
+            "mean": 0.305,
+            "p99": 2.286,
+            "max": 2.364,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.54,
+            "p99": 47.845,
+            "max": 333.874,
+            "over4": 18.31,
+            "over10": 7.876
+          }
+        }
       }
     },
     {
@@ -434,12 +2096,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
-      "bytes": 12283017,
-      "sha256": "ec696df615116735a6f27b3ea8e37700c19c3f9e2847c26eb68b62346bde2b85",
+      "bytes": 12283045,
+      "sha256": "a094044c2925d57a1aff07ef693712c90e34a5571e0b84caac4ac45d8757c94c",
       "error": {
-        "mean": 0.22,
-        "p99": 1.458,
-        "max": 29.365
+        "as-written": {
+          "typical": {
+            "mean": 0.22,
+            "p99": 1.878,
+            "max": 29.365,
+            "over4": 0.093,
+            "over10": 0.017
+          },
+          "saturated": {
+            "mean": 0.779,
+            "p99": 12.175,
+            "max": 14.062,
+            "over4": 3.07,
+            "over10": 1.86
+          },
+          "greys": {
+            "mean": 0.04,
+            "p99": 0.509,
+            "max": 0.872,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.388,
+            "p99": 13.838,
+            "max": 229.576,
+            "over4": 4.43,
+            "over10": 1.474
+          }
+        }
       }
     },
     {
@@ -452,9 +2141,66 @@
       "bytes": 7419110,
       "sha256": "4757fb40c27bbd71e494e7342e081798d9409d76eab55613a883c733262f2d99",
       "error": {
-        "mean": 0.22,
-        "p99": 1.458,
-        "max": 29.365
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.22,
+            "p99": 1.878,
+            "max": 29.365,
+            "over4": 0.093,
+            "over10": 0.017
+          },
+          "saturated": {
+            "mean": 0.779,
+            "p99": 12.175,
+            "max": 14.061,
+            "over4": 3.07,
+            "over10": 1.86
+          },
+          "greys": {
+            "mean": 0.04,
+            "p99": 0.509,
+            "max": 0.872,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.388,
+            "p99": 13.838,
+            "max": 229.576,
+            "over4": 4.43,
+            "over10": 1.474
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.297,
+            "p99": 2.541,
+            "max": 35.447,
+            "over4": 0.237,
+            "over10": 0.031
+          },
+          "saturated": {
+            "mean": 1.223,
+            "p99": 28.552,
+            "max": 38.974,
+            "over4": 7.835,
+            "over10": 3.07
+          },
+          "greys": {
+            "mean": 0.095,
+            "p99": 0.728,
+            "max": 0.924,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.529,
+            "p99": 20.59,
+            "max": 235.959,
+            "over4": 6.493,
+            "over10": 2.313
+          }
+        }
       }
     },
     {
@@ -467,9 +2213,66 @@
       "bytes": 970756,
       "sha256": "dcebad4c56b6ded9f3899139f8214be691c5209d30aab9f4579d321d382e081b",
       "error": {
-        "mean": 0.67,
-        "p99": 3.275,
-        "max": 152.848
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.67,
+            "p99": 4.468,
+            "max": 152.848,
+            "over4": 1.397,
+            "over10": 0.192
+          },
+          "saturated": {
+            "mean": 1.544,
+            "p99": 18.962,
+            "max": 64.155,
+            "over4": 22.48,
+            "over10": 1.44
+          },
+          "greys": {
+            "mean": 0.152,
+            "p99": 1.878,
+            "max": 2.099,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 6.203,
+            "p99": 239.238,
+            "max": 491.257,
+            "over4": 27.851,
+            "over10": 19.779
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.855,
+            "p99": 9.416,
+            "max": 164.588,
+            "over4": 4.881,
+            "over10": 0.902
+          },
+          "saturated": {
+            "mean": 2.713,
+            "p99": 51.071,
+            "max": 71.257,
+            "over4": 45.19,
+            "over10": 16.575
+          },
+          "greys": {
+            "mean": 0.288,
+            "p99": 2.082,
+            "max": 2.329,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 7.004,
+            "p99": 245.915,
+            "max": 494.624,
+            "over4": 33.287,
+            "over10": 23.444
+          }
+        }
       }
     },
     {
@@ -479,12 +2282,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 2000 nits (Rec.2020)",
-      "bytes": 11535185,
-      "sha256": "1730ebeed35f48b1b9c904fda724d1475ac504547698ff46ca4db8b4b50dfb6b",
+      "bytes": 11535213,
+      "sha256": "e7f4d4230fef3c2d1326114ab3e259a0a831d726155dd5b9a45714fbac6556cb",
       "error": {
-        "mean": 0.191,
-        "p99": 1.151,
-        "max": 44.279
+        "as-written": {
+          "typical": {
+            "mean": 0.191,
+            "p99": 1.496,
+            "max": 44.279,
+            "over4": 0.1,
+            "over10": 0.021
+          },
+          "saturated": {
+            "mean": 0.592,
+            "p99": 4.679,
+            "max": 44.301,
+            "over4": 1.125,
+            "over10": 0.735
+          },
+          "greys": {
+            "mean": 0.04,
+            "p99": 0.509,
+            "max": 0.872,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.499,
+            "p99": 150.597,
+            "max": 393.322,
+            "over4": 13.131,
+            "over10": 8.315
+          }
+        }
       }
     },
     {
@@ -497,9 +2327,66 @@
       "bytes": 7415332,
       "sha256": "71385ec5cd98d79c30aee77f8f079feeb93b610e7bb7b5e4ab987f5615225dd1",
       "error": {
-        "mean": 0.191,
-        "p99": 1.151,
-        "max": 44.279
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.191,
+            "p99": 1.496,
+            "max": 44.279,
+            "over4": 0.1,
+            "over10": 0.021
+          },
+          "saturated": {
+            "mean": 0.592,
+            "p99": 4.679,
+            "max": 44.301,
+            "over4": 1.125,
+            "over10": 0.735
+          },
+          "greys": {
+            "mean": 0.04,
+            "p99": 0.509,
+            "max": 0.872,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.499,
+            "p99": 150.596,
+            "max": 393.322,
+            "over4": 13.131,
+            "over10": 8.315
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.26,
+            "p99": 2.224,
+            "max": 74.22,
+            "over4": 0.285,
+            "over10": 0.084
+          },
+          "saturated": {
+            "mean": 0.863,
+            "p99": 14.81,
+            "max": 41.588,
+            "over4": 4.64,
+            "over10": 1.92
+          },
+          "greys": {
+            "mean": 0.092,
+            "p99": 0.6,
+            "max": 0.751,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.875,
+            "p99": 154.525,
+            "max": 413.647,
+            "over4": 16.07,
+            "over10": 10.373
+          }
+        }
       }
     },
     {
@@ -512,9 +2399,66 @@
       "bytes": 971286,
       "sha256": "5c42fa139931068afe7861b5be59c9591fca41a01e8d6bec16d6abfb86a705a4",
       "error": {
-        "mean": 0.793,
-        "p99": 4.025,
-        "max": 42.29
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.793,
+            "p99": 5.005,
+            "max": 42.29,
+            "over4": 2.889,
+            "over10": 0.073
+          },
+          "saturated": {
+            "mean": 1.787,
+            "p99": 15.722,
+            "max": 22.638,
+            "over4": 29.875,
+            "over10": 1.85
+          },
+          "greys": {
+            "mean": 0.144,
+            "p99": 1.93,
+            "max": 2.152,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.398,
+            "p99": 53.46,
+            "max": 423.514,
+            "over4": 15.391,
+            "over10": 6.737
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.042,
+            "p99": 6.948,
+            "max": 40.994,
+            "over4": 7.535,
+            "over10": 0.287
+          },
+          "saturated": {
+            "mean": 2.92,
+            "p99": 39.761,
+            "max": 64.672,
+            "over4": 57.225,
+            "over10": 10.53
+          },
+          "greys": {
+            "mean": 0.364,
+            "p99": 2.46,
+            "max": 2.552,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.774,
+            "p99": 59.823,
+            "max": 430.187,
+            "over4": 20.221,
+            "over10": 9.326
+          }
+        }
       }
     },
     {
@@ -524,12 +2468,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
-      "bytes": 12283017,
-      "sha256": "98d396235c64bd300b76be8f7198432178e5d978c4444b95e9175e7499c1d179",
+      "bytes": 12283045,
+      "sha256": "d0776c96220793676d3da0e1107d9e583f158e8dfa0b617a308fce62914b5464",
       "error": {
-        "mean": 0.233,
-        "p99": 1.502,
-        "max": 21.351
+        "as-written": {
+          "typical": {
+            "mean": 0.233,
+            "p99": 1.902,
+            "max": 21.351,
+            "over4": 0.04,
+            "over10": 0.005
+          },
+          "saturated": {
+            "mean": 0.705,
+            "p99": 7.1,
+            "max": 15.274,
+            "over4": 2.975,
+            "over10": 0.68
+          },
+          "greys": {
+            "mean": 0.038,
+            "p99": 0.527,
+            "max": 0.908,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.47,
+            "p99": 18.927,
+            "max": 288.6,
+            "over4": 4.889,
+            "over10": 1.791
+          }
+        }
       }
     },
     {
@@ -542,9 +2513,66 @@
       "bytes": 7419695,
       "sha256": "040bf32950f5953d679b24a96c538c5dcb298bbf2c781ccc315702b6776f069b",
       "error": {
-        "mean": 0.233,
-        "p99": 1.502,
-        "max": 21.351
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.233,
+            "p99": 1.902,
+            "max": 21.351,
+            "over4": 0.04,
+            "over10": 0.005
+          },
+          "saturated": {
+            "mean": 0.705,
+            "p99": 7.1,
+            "max": 15.274,
+            "over4": 2.975,
+            "over10": 0.68
+          },
+          "greys": {
+            "mean": 0.038,
+            "p99": 0.527,
+            "max": 0.908,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.47,
+            "p99": 18.927,
+            "max": 288.6,
+            "over4": 4.889,
+            "over10": 1.791
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.315,
+            "p99": 2.465,
+            "max": 24.068,
+            "over4": 0.143,
+            "over10": 0.013
+          },
+          "saturated": {
+            "mean": 1.02,
+            "p99": 14.537,
+            "max": 28.577,
+            "over4": 4.505,
+            "over10": 1.48
+          },
+          "greys": {
+            "mean": 0.108,
+            "p99": 0.773,
+            "max": 0.961,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.625,
+            "p99": 26.973,
+            "max": 302.648,
+            "over4": 6.94,
+            "over10": 2.777
+          }
+        }
       }
     },
     {
@@ -557,9 +2585,66 @@
       "bytes": 970756,
       "sha256": "61761e1537c328f7887e996ffda7bf19db2484af8ac380b0085f892de05db673",
       "error": {
-        "mean": 0.691,
-        "p99": 3.308,
-        "max": 155.739
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.691,
+            "p99": 4.267,
+            "max": 155.739,
+            "over4": 1.27,
+            "over10": 0.116
+          },
+          "saturated": {
+            "mean": 1.361,
+            "p99": 8.023,
+            "max": 12.597,
+            "over4": 20.685,
+            "over10": 0.23
+          },
+          "greys": {
+            "mean": 0.144,
+            "p99": 1.93,
+            "max": 2.152,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 8.407,
+            "p99": 300.146,
+            "max": 521.125,
+            "over4": 31.773,
+            "over10": 22.398
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.885,
+            "p99": 8.398,
+            "max": 159.346,
+            "over4": 4.909,
+            "over10": 0.737
+          },
+          "saturated": {
+            "mean": 2.597,
+            "p99": 45.576,
+            "max": 69.932,
+            "over4": 43.21,
+            "over10": 14.55
+          },
+          "greys": {
+            "mean": 0.346,
+            "p99": 2.289,
+            "max": 2.552,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 9.344,
+            "p99": 308.256,
+            "max": 533.033,
+            "over4": 37.387,
+            "over10": 26.379
+          }
+        }
       }
     },
     {
@@ -569,12 +2654,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 4000 nits (Rec.2020)",
-      "bytes": 11535188,
-      "sha256": "3352379617e49128e6d78f7ec92358128a56f23376a36cbca255403f6c061ec2",
+      "bytes": 11535216,
+      "sha256": "8878287bb16e1e065340b0a17ac73bc8397f4c5e77b0319160e69fc38cc406cd",
       "error": {
-        "mean": 0.204,
-        "p99": 1.209,
-        "max": 29.976
+        "as-written": {
+          "typical": {
+            "mean": 0.204,
+            "p99": 1.538,
+            "max": 29.976,
+            "over4": 0.032,
+            "over10": 0.006
+          },
+          "saturated": {
+            "mean": 0.533,
+            "p99": 4.121,
+            "max": 18.747,
+            "over4": 1.345,
+            "over10": 0.395
+          },
+          "greys": {
+            "mean": 0.038,
+            "p99": 0.527,
+            "max": 0.908,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.843,
+            "p99": 223.721,
+            "max": 512.782,
+            "over4": 14.848,
+            "over10": 10.264
+          }
+        }
       }
     },
     {
@@ -587,9 +2699,66 @@
       "bytes": 7415332,
       "sha256": "f57b29b09cade925fc87e11a910e341910b74131393c9de671db472dfd3cd22e",
       "error": {
-        "mean": 0.204,
-        "p99": 1.21,
-        "max": 29.976
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.204,
+            "p99": 1.538,
+            "max": 29.976,
+            "over4": 0.032,
+            "over10": 0.006
+          },
+          "saturated": {
+            "mean": 0.533,
+            "p99": 4.122,
+            "max": 18.746,
+            "over4": 1.345,
+            "over10": 0.395
+          },
+          "greys": {
+            "mean": 0.038,
+            "p99": 0.527,
+            "max": 0.908,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.843,
+            "p99": 223.721,
+            "max": 512.782,
+            "over4": 14.848,
+            "over10": 10.264
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.275,
+            "p99": 2.143,
+            "max": 68.422,
+            "over4": 0.154,
+            "over10": 0.026
+          },
+          "saturated": {
+            "mean": 0.813,
+            "p99": 9.267,
+            "max": 48.918,
+            "over4": 4.315,
+            "over10": 0.9
+          },
+          "greys": {
+            "mean": 0.105,
+            "p99": 0.628,
+            "max": 0.806,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 4.28,
+            "p99": 225.999,
+            "max": 512.748,
+            "over4": 17.879,
+            "over10": 12.478
+          }
+        }
       }
     },
     {
@@ -602,9 +2771,66 @@
       "bytes": 971001,
       "sha256": "1a09f26ddcf6762b27288c33ec30c3d09272baed9aade1b15177f27d7d2d905b",
       "error": {
-        "mean": 0.803,
-        "p99": 3.945,
-        "max": 27.771
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.803,
+            "p99": 5.196,
+            "max": 27.771,
+            "over4": 2.625,
+            "over10": 0.136
+          },
+          "saturated": {
+            "mean": 2.145,
+            "p99": 18.94,
+            "max": 26.427,
+            "over4": 35.685,
+            "over10": 7.84
+          },
+          "greys": {
+            "mean": 0.159,
+            "p99": 1.766,
+            "max": 1.973,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.809,
+            "p99": 23.937,
+            "max": 145.577,
+            "over4": 9.483,
+            "over10": 3.223
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.033,
+            "p99": 7.61,
+            "max": 62.183,
+            "over4": 6.977,
+            "over10": 0.394
+          },
+          "saturated": {
+            "mean": 3.604,
+            "p99": 59.39,
+            "max": 74.918,
+            "over4": 53.19,
+            "over10": 17.605
+          },
+          "greys": {
+            "mean": 0.32,
+            "p99": 2.04,
+            "max": 2.107,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.064,
+            "p99": 30.028,
+            "max": 167.464,
+            "over4": 13.106,
+            "over10": 4.797
+          }
+        }
       }
     },
     {
@@ -614,12 +2840,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
-      "bytes": 12283015,
-      "sha256": "dc9a34958a0007b49fd6f6e8a00f87faec75ea0a76c4391d86ff6e82244f2e87",
+      "bytes": 12283043,
+      "sha256": "3b0d393b5152937eff678447ccc63c4537196a19110eb31cdd88df23fba2186c",
       "error": {
-        "mean": 0.233,
-        "p99": 1.47,
-        "max": 28.387
+        "as-written": {
+          "typical": {
+            "mean": 0.233,
+            "p99": 1.979,
+            "max": 28.387,
+            "over4": 0.149,
+            "over10": 0.02
+          },
+          "saturated": {
+            "mean": 0.97,
+            "p99": 12.52,
+            "max": 13.861,
+            "over4": 11.565,
+            "over10": 2.25
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.454,
+            "max": 0.793,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.253,
+            "p99": 8.908,
+            "max": 136.656,
+            "over4": 2.597,
+            "over10": 0.859
+          }
+        }
       }
     },
     {
@@ -632,9 +2885,66 @@
       "bytes": 7417351,
       "sha256": "afddb3feb87383765809e939daae214d99db154049f80703987dd14e15f468ca",
       "error": {
-        "mean": 0.233,
-        "p99": 1.47,
-        "max": 28.388
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.233,
+            "p99": 1.979,
+            "max": 28.388,
+            "over4": 0.149,
+            "over10": 0.02
+          },
+          "saturated": {
+            "mean": 0.97,
+            "p99": 12.52,
+            "max": 13.861,
+            "over4": 11.565,
+            "over10": 2.25
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.454,
+            "max": 0.794,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.253,
+            "p99": 8.908,
+            "max": 136.656,
+            "over4": 2.598,
+            "over10": 0.859
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.317,
+            "p99": 2.761,
+            "max": 41.205,
+            "over4": 0.372,
+            "over10": 0.032
+          },
+          "saturated": {
+            "mean": 1.579,
+            "p99": 32.808,
+            "max": 40.206,
+            "over4": 16.635,
+            "over10": 6.735
+          },
+          "greys": {
+            "mean": 0.097,
+            "p99": 0.641,
+            "max": 0.763,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.348,
+            "p99": 12.758,
+            "max": 138.803,
+            "over4": 4.02,
+            "over10": 1.389
+          }
+        }
       }
     },
     {
@@ -647,9 +2957,66 @@
       "bytes": 970754,
       "sha256": "9476d084e5db072cb7f600811b17d86b2233b4e175582129f07ee353c79695b4",
       "error": {
-        "mean": 0.71,
-        "p99": 3.25,
-        "max": 167.671
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.71,
+            "p99": 4.702,
+            "max": 167.671,
+            "over4": 1.483,
+            "over10": 0.234
+          },
+          "saturated": {
+            "mean": 1.69,
+            "p99": 33.592,
+            "max": 99.81,
+            "over4": 25.43,
+            "over10": 2.03
+          },
+          "greys": {
+            "mean": 0.159,
+            "p99": 1.766,
+            "max": 1.973,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.067,
+            "p99": 130.179,
+            "max": 433.396,
+            "over4": 19.509,
+            "over10": 12.5
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.899,
+            "p99": 9.231,
+            "max": 177.24,
+            "over4": 5.113,
+            "over10": 0.899
+          },
+          "saturated": {
+            "mean": 2.823,
+            "p99": 54.971,
+            "max": 105.611,
+            "over4": 44.47,
+            "over10": 16.8
+          },
+          "greys": {
+            "mean": 0.305,
+            "p99": 1.995,
+            "max": 2.054,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.589,
+            "p99": 135.855,
+            "max": 434.829,
+            "over4": 23.984,
+            "over10": 15.189
+          }
+        }
       }
     },
     {
@@ -659,12 +3026,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - HDR 500 nits (Rec.2020)",
-      "bytes": 11534999,
-      "sha256": "9c6b047427ddcaeab2b9f73af0feff82870edd465f6bfe666b0945c642588ade",
+      "bytes": 11535027,
+      "sha256": "298eece51101591d22e7d74890443c76206d0c030b21a95f51e08efcd5a5f79b",
       "error": {
-        "mean": 0.2,
-        "p99": 1.183,
-        "max": 70.189
+        "as-written": {
+          "typical": {
+            "mean": 0.2,
+            "p99": 1.626,
+            "max": 70.189,
+            "over4": 0.112,
+            "over10": 0.029
+          },
+          "saturated": {
+            "mean": 0.682,
+            "p99": 21.676,
+            "max": 59.496,
+            "over4": 2.465,
+            "over10": 1.57
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.454,
+            "max": 0.793,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.142,
+            "p99": 77.789,
+            "max": 318.995,
+            "over4": 8.759,
+            "over10": 5.569
+          }
+        }
       }
     },
     {
@@ -677,9 +3071,66 @@
       "bytes": 7415330,
       "sha256": "b8ef98738686e1cc98ac5450e0e52aa99a5fca452d279e075a345597f5f38910",
       "error": {
-        "mean": 0.2,
-        "p99": 1.183,
-        "max": 70.189
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.2,
+            "p99": 1.626,
+            "max": 70.189,
+            "over4": 0.112,
+            "over10": 0.029
+          },
+          "saturated": {
+            "mean": 0.682,
+            "p99": 21.676,
+            "max": 59.496,
+            "over4": 2.465,
+            "over10": 1.57
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.454,
+            "max": 0.794,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.142,
+            "p99": 77.789,
+            "max": 318.994,
+            "over4": 8.759,
+            "over10": 5.569
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.274,
+            "p99": 2.381,
+            "max": 82.821,
+            "over4": 0.304,
+            "over10": 0.088
+          },
+          "saturated": {
+            "mean": 0.896,
+            "p99": 18.486,
+            "max": 58.733,
+            "over4": 5.405,
+            "over10": 1.42
+          },
+          "greys": {
+            "mean": 0.094,
+            "p99": 0.627,
+            "max": 0.655,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.377,
+            "p99": 82.576,
+            "max": 331.976,
+            "over4": 10.931,
+            "over10": 6.873
+          }
+        }
       }
     },
     {
@@ -692,9 +3143,66 @@
       "bytes": 970752,
       "sha256": "f08fa503b6b5a831d30a45ae5bd8cf9965a5e8fe1c10da7fdb4acd863374a321",
       "error": {
-        "mean": 0.902,
-        "p99": 4.112,
-        "max": 30.941
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.902,
+            "p99": 4.875,
+            "max": 30.941,
+            "over4": 2.644,
+            "over10": 0.109
+          },
+          "saturated": {
+            "mean": 2.322,
+            "p99": 32.483,
+            "max": 38.799,
+            "over4": 31.075,
+            "over10": 7.235
+          },
+          "greys": {
+            "mean": 0.156,
+            "p99": 1.672,
+            "max": 1.862,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.377,
+            "p99": 7.805,
+            "max": 52.068,
+            "over4": 3.21,
+            "over10": 0.64
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.164,
+            "p99": 6.707,
+            "max": 47.872,
+            "over4": 8.294,
+            "over10": 0.206
+          },
+          "saturated": {
+            "mean": 3.393,
+            "p99": 48.701,
+            "max": 69.809,
+            "over4": 41.26,
+            "over10": 12.905
+          },
+          "greys": {
+            "mean": 0.268,
+            "p99": 1.915,
+            "max": 2.016,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.499,
+            "p99": 10.316,
+            "max": 68.157,
+            "over4": 4.815,
+            "over10": 1.052
+          }
+        }
       }
     },
     {
@@ -704,12 +3212,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.2100-PQ - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535194,
-      "sha256": "ff4c8701fe94495c0fca8cb828b39ad34551decdb3bb3d9c59eb090eb485c687",
+      "bytes": 11535222,
+      "sha256": "b596ba24d231cd451c28351aaf6a016dc04a331c9722f7dcd132da42c1ddd30b",
       "error": {
-        "mean": 0.258,
-        "p99": 1.51,
-        "max": 19.046
+        "as-written": {
+          "typical": {
+            "mean": 0.258,
+            "p99": 1.856,
+            "max": 19.046,
+            "over4": 0.088,
+            "over10": 0.011
+          },
+          "saturated": {
+            "mean": 1.149,
+            "p99": 18.192,
+            "max": 23.35,
+            "over4": 12.6,
+            "over10": 3.465
+          },
+          "greys": {
+            "mean": 0.04,
+            "p99": 0.414,
+            "max": 0.734,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.107,
+            "p99": 2.799,
+            "max": 32.915,
+            "over4": 0.602,
+            "over10": 0.124
+          }
+        }
       }
     },
     {
@@ -722,9 +3257,150 @@
       "bytes": 7415328,
       "sha256": "01a0eed1cfc1449f62de992df8f8faa19929c30a74ba8813746cdb7df4f4334e",
       "error": {
-        "mean": 0.258,
-        "p99": 1.51,
-        "max": 19.046
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.258,
+            "p99": 1.856,
+            "max": 19.046,
+            "over4": 0.088,
+            "over10": 0.011
+          },
+          "saturated": {
+            "mean": 1.149,
+            "p99": 18.192,
+            "max": 23.35,
+            "over4": 12.595,
+            "over10": 3.465
+          },
+          "greys": {
+            "mean": 0.04,
+            "p99": 0.414,
+            "max": 0.734,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.107,
+            "p99": 2.799,
+            "max": 32.915,
+            "over4": 0.602,
+            "over10": 0.124
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.352,
+            "p99": 2.531,
+            "max": 35.002,
+            "over4": 0.201,
+            "over10": 0.017
+          },
+          "saturated": {
+            "mean": 1.698,
+            "p99": 28.99,
+            "max": 42.922,
+            "over4": 17.195,
+            "over10": 6.55
+          },
+          "greys": {
+            "mean": 0.074,
+            "p99": 0.592,
+            "max": 0.662,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.149,
+            "p99": 3.951,
+            "max": 34.653,
+            "over4": 0.985,
+            "over10": 0.188
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 1013250,
+      "sha256": "973bacc893812c22b2703cd69582e79ef2a494b24aabf7a5d66684856c8dd491",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.003,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec2100-pq_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.2100-PQ - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 1013547,
+      "sha256": "fc13ab6a48f516063e877d35e3bfbb321c1166f1c4262cce374702eb843eb436",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.003,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -737,9 +3413,66 @@
       "bytes": 970762,
       "sha256": "c05a67b9686e5e41fe8c0524d8efeb48ad2a94b10e62b1653c3582aea9316b88",
       "error": {
-        "mean": 1.349,
-        "p99": 9.348,
-        "max": 66.647
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.349,
+            "p99": 11.965,
+            "max": 66.647,
+            "over4": 16.709,
+            "over10": 2.127
+          },
+          "saturated": {
+            "mean": 4.822,
+            "p99": 69.521,
+            "max": 103.606,
+            "over4": 50.88,
+            "over10": 25.34
+          },
+          "greys": {
+            "mean": 0.289,
+            "p99": 0.799,
+            "max": 0.834,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.082,
+            "p99": 79.297,
+            "max": 298.163,
+            "over4": 17.63,
+            "over10": 9.226
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.172,
+            "p99": 16.43,
+            "max": 123.297,
+            "over4": 34.584,
+            "over10": 7.013
+          },
+          "saturated": {
+            "mean": 7.063,
+            "p99": 106.277,
+            "max": 192.272,
+            "over4": 57.625,
+            "over10": 35.665
+          },
+          "greys": {
+            "mean": 0.763,
+            "p99": 6.843,
+            "max": 7.086,
+            "over4": 13.013,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.605,
+            "p99": 85.553,
+            "max": 347.24,
+            "over4": 23.091,
+            "over10": 11.868
+          }
+        }
       }
     },
     {
@@ -749,12 +3482,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "Rec.1886 Rec.709 - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535187,
-      "sha256": "9962fcaf0143872444b45febe7858ba3fa1ad9742d7b72b58e5212ba03db9f7c",
+      "bytes": 11535215,
+      "sha256": "eedb2ab443d02ea30497e166c9aa1389a9baf2e180c8f1dce19685a9056c4646",
       "error": {
-        "mean": 0.443,
-        "p99": 3.179,
-        "max": 52.58
+        "as-written": {
+          "typical": {
+            "mean": 0.443,
+            "p99": 4.257,
+            "max": 52.58,
+            "over4": 1.259,
+            "over10": 0.051
+          },
+          "saturated": {
+            "mean": 2.859,
+            "p99": 57.075,
+            "max": 107.539,
+            "over4": 30.42,
+            "over10": 14.08
+          },
+          "greys": {
+            "mean": 0.074,
+            "p99": 0.209,
+            "max": 0.535,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.69,
+            "p99": 36.829,
+            "max": 242.434,
+            "over4": 6.767,
+            "over10": 3.395
+          }
+        }
       }
     },
     {
@@ -767,9 +3527,150 @@
       "bytes": 7415338,
       "sha256": "c07d2e26a13001e4ebc4e07a8953b4ad3d1df2e5083a7f7724ac4a4759ef23d0",
       "error": {
-        "mean": 0.443,
-        "p99": 3.179,
-        "max": 52.58
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.443,
+            "p99": 4.256,
+            "max": 52.58,
+            "over4": 1.258,
+            "over10": 0.051
+          },
+          "saturated": {
+            "mean": 2.859,
+            "p99": 57.075,
+            "max": 107.538,
+            "over4": 30.42,
+            "over10": 14.08
+          },
+          "greys": {
+            "mean": 0.074,
+            "p99": 0.209,
+            "max": 0.535,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.69,
+            "p99": 36.829,
+            "max": 242.433,
+            "over4": 6.767,
+            "over10": 3.395
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.736,
+            "p99": 6.103,
+            "max": 95.241,
+            "over4": 4.093,
+            "over10": 0.124
+          },
+          "saturated": {
+            "mean": 4.155,
+            "p99": 76.165,
+            "max": 147.064,
+            "over4": 40.85,
+            "over10": 20.305
+          },
+          "greys": {
+            "mean": 0.234,
+            "p99": 1.537,
+            "max": 1.577,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.887,
+            "p99": 41.513,
+            "max": 243.476,
+            "over4": 9.162,
+            "over10": 4.373
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec709_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 62971,
+      "sha256": "c80a18a2aae8ba180d5a28e87eed3535f7740229721e669792f5f2f10472f3d0",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.001,
+            "p99": 0.132,
+            "max": 0.84,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.006,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_rec709_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "Rec.1886 Rec.709 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 63268,
+      "sha256": "b41c3311296967e054dbb1409d6f5ccb6436adf207d31e4118f7e87bfd30b049",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.001,
+            "p99": 0.132,
+            "max": 0.84,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.006,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -782,9 +3683,66 @@
       "bytes": 970738,
       "sha256": "0cab5fe89e8914246d88a7a5dea387d612c13d0adca82d1e741ed615af25662b",
       "error": {
-        "mean": 1.345,
-        "p99": 10.04,
-        "max": 65.096
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.345,
+            "p99": 12.819,
+            "max": 65.096,
+            "over4": 18.024,
+            "over10": 2.638
+          },
+          "saturated": {
+            "mean": 3.366,
+            "p99": 30.382,
+            "max": 87.312,
+            "over4": 36.84,
+            "over10": 19.03
+          },
+          "greys": {
+            "mean": 0.349,
+            "p99": 1.844,
+            "max": 2.135,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.967,
+            "p99": 66.32,
+            "max": 283.618,
+            "over4": 17.432,
+            "over10": 8.966
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 2.047,
+            "p99": 17.626,
+            "max": 106.491,
+            "over4": 35.143,
+            "over10": 8.444
+          },
+          "saturated": {
+            "mean": 5.642,
+            "p99": 88.297,
+            "max": 168.651,
+            "over4": 43.96,
+            "over10": 29.43
+          },
+          "greys": {
+            "mean": 0.648,
+            "p99": 7.217,
+            "max": 7.466,
+            "over4": 11.841,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.469,
+            "p99": 73.654,
+            "max": 319.783,
+            "over4": 22.904,
+            "over10": 11.694
+          }
+        }
       }
     },
     {
@@ -794,12 +3752,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "sRGB - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535163,
-      "sha256": "6cbb1e9b0dd3c00a1403287b4d21d1fffba33bcef6c21b66dc6fefb67c8f9981",
+      "bytes": 11535191,
+      "sha256": "e249338c35d15b70f21d24bb87ebbc1fa823457ff050d9a78b3f772fadc7d8a2",
       "error": {
-        "mean": 0.383,
-        "p99": 3.301,
-        "max": 49.63
+        "as-written": {
+          "typical": {
+            "mean": 0.383,
+            "p99": 4.453,
+            "max": 49.63,
+            "over4": 1.46,
+            "over10": 0.05
+          },
+          "saturated": {
+            "mean": 1.567,
+            "p99": 17.764,
+            "max": 69.469,
+            "over4": 18.545,
+            "over10": 8.445
+          },
+          "greys": {
+            "mean": 0.086,
+            "p99": 0.476,
+            "max": 0.637,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.6,
+            "p99": 27.035,
+            "max": 199.502,
+            "over4": 6.397,
+            "over10": 2.987
+          }
+        }
       }
     },
     {
@@ -812,9 +3797,150 @@
       "bytes": 7415314,
       "sha256": "d9df9b2f0a2f23f9e359d94b3624c4e72df1b1e0574ce2eb3cc2d40f6e632d21",
       "error": {
-        "mean": 0.383,
-        "p99": 3.301,
-        "max": 49.63
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.383,
+            "p99": 4.453,
+            "max": 49.63,
+            "over4": 1.46,
+            "over10": 0.05
+          },
+          "saturated": {
+            "mean": 1.567,
+            "p99": 17.764,
+            "max": 69.47,
+            "over4": 18.545,
+            "over10": 8.445
+          },
+          "greys": {
+            "mean": 0.086,
+            "p99": 0.476,
+            "max": 0.637,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.6,
+            "p99": 27.035,
+            "max": 199.502,
+            "over4": 6.397,
+            "over10": 2.987
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.609,
+            "p99": 6.48,
+            "max": 72.552,
+            "over4": 4.638,
+            "over10": 0.149
+          },
+          "saturated": {
+            "mean": 2.766,
+            "p99": 56.524,
+            "max": 111.404,
+            "over4": 27.845,
+            "over10": 14.255
+          },
+          "greys": {
+            "mean": 0.193,
+            "p99": 1.621,
+            "max": 1.663,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.782,
+            "p99": 31.878,
+            "max": 205.6,
+            "over4": 8.672,
+            "over10": 3.856
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_srgb_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "sRGB - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 62965,
+      "sha256": "125bb97a89232da094f1fe15ead9dc61de49d2bec62bcd4715b39f9df1141d5f",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.006,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_srgb_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "sRGB - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 63262,
+      "sha256": "bd4b1ab8b44dd3a9ac98f33a31bc1d4e4319a2623fc77601aa52ee3c39b2e603",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.001,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.006,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     },
     {
@@ -827,9 +3953,66 @@
       "bytes": 970756,
       "sha256": "9d27affe61ea44cee85dcc4599a1477f57d8dd6bfe7f294e59d9e412277d3036",
       "error": {
-        "mean": 1.155,
-        "p99": 7.378,
-        "max": 157.771
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.155,
+            "p99": 15.198,
+            "max": 157.771,
+            "over4": 9.702,
+            "over10": 1.857
+          },
+          "saturated": {
+            "mean": 5.18,
+            "p99": 111.202,
+            "max": 120.443,
+            "over4": 56.9,
+            "over10": 26.275
+          },
+          "greys": {
+            "mean": 0.157,
+            "p99": 1.83,
+            "max": 2.037,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.716,
+            "p99": 169.796,
+            "max": 444.609,
+            "over4": 22.792,
+            "over10": 15.561
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.67,
+            "p99": 24.604,
+            "max": 154.963,
+            "over4": 21.706,
+            "over10": 3.974
+          },
+          "saturated": {
+            "mean": 7.424,
+            "p99": 151.487,
+            "max": 209.936,
+            "over4": 69.3,
+            "over10": 37.55
+          },
+          "greys": {
+            "mean": 0.606,
+            "p99": 4.529,
+            "max": 5.088,
+            "over4": 2.466,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 4.467,
+            "p99": 173.743,
+            "max": 466.73,
+            "over4": 28.291,
+            "over10": 18.95
+          }
+        }
       }
     },
     {
@@ -839,12 +4022,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - HDR 1000 nits (P3 D65)",
-      "bytes": 11535001,
-      "sha256": "fd2d60b9ba4c41be9d7c0b9df4699e82f02bdd5968fb702394cedb188c0d0312",
+      "bytes": 11535029,
+      "sha256": "e6f9f73a123452a3c167516e09c8c91989b0168b8de57f7ab9293de464a1d62c",
       "error": {
-        "mean": 0.358,
-        "p99": 2.59,
-        "max": 146.575
+        "as-written": {
+          "typical": {
+            "mean": 0.358,
+            "p99": 5.717,
+            "max": 146.575,
+            "over4": 1.593,
+            "over10": 0.508
+          },
+          "saturated": {
+            "mean": 3.262,
+            "p99": 92.774,
+            "max": 96.254,
+            "over4": 28.625,
+            "over10": 17.18
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.481,
+            "max": 0.832,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.707,
+            "p99": 116.847,
+            "max": 427.409,
+            "over4": 11.338,
+            "over10": 7.39
+          }
+        }
       }
     },
     {
@@ -857,9 +4067,66 @@
       "bytes": 7415332,
       "sha256": "a53badb47fea6f6f1a1749762185977921e16121224fb6ca64582005ef222a66",
       "error": {
-        "mean": 0.358,
-        "p99": 2.59,
-        "max": 146.576
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.358,
+            "p99": 5.717,
+            "max": 146.576,
+            "over4": 1.592,
+            "over10": 0.508
+          },
+          "saturated": {
+            "mean": 3.262,
+            "p99": 92.774,
+            "max": 96.254,
+            "over4": 28.62,
+            "over10": 17.18
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.481,
+            "max": 0.832,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.707,
+            "p99": 116.847,
+            "max": 427.409,
+            "over4": 11.338,
+            "over10": 7.39
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.539,
+            "p99": 9.097,
+            "max": 150.646,
+            "over4": 3.018,
+            "over10": 0.897
+          },
+          "saturated": {
+            "mean": 4.17,
+            "p99": 104.124,
+            "max": 136.964,
+            "over4": 35.725,
+            "over10": 18.895
+          },
+          "greys": {
+            "mean": 0.17,
+            "p99": 0.995,
+            "max": 1.027,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.027,
+            "p99": 119.187,
+            "max": 431.521,
+            "over4": 14.163,
+            "over10": 9.2
+          }
+        }
       }
     },
     {
@@ -872,9 +4139,66 @@
       "bytes": 970754,
       "sha256": "5e5b4aee424d4da2437392936c7d01074df2c4edfaf2a7b3f9e3fb0d9f9629bb",
       "error": {
-        "mean": 0.784,
-        "p99": 4.085,
-        "max": 87.793
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.784,
+            "p99": 6.989,
+            "max": 87.793,
+            "over4": 2.92,
+            "over10": 0.481
+          },
+          "saturated": {
+            "mean": 3.347,
+            "p99": 65.55,
+            "max": 143.016,
+            "over4": 39.07,
+            "over10": 13.795
+          },
+          "greys": {
+            "mean": 0.14,
+            "p99": 1.309,
+            "max": 1.459,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.686,
+            "p99": 83.102,
+            "max": 271.18,
+            "over4": 14.165,
+            "over10": 8.409
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.082,
+            "p99": 11.659,
+            "max": 119.111,
+            "over4": 7.941,
+            "over10": 1.401
+          },
+          "saturated": {
+            "mean": 5.187,
+            "p99": 104.183,
+            "max": 184.402,
+            "over4": 51.525,
+            "over10": 24.365
+          },
+          "greys": {
+            "mean": 0.408,
+            "p99": 2.904,
+            "max": 3.009,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.044,
+            "p99": 86.898,
+            "max": 307.666,
+            "over4": 17.651,
+            "over10": 10.275
+          }
+        }
       }
     },
     {
@@ -884,12 +4208,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - HDR 108 nits (P3 D65)",
-      "bytes": 11535195,
-      "sha256": "ff2caf814df5e6dbe73e81d3ef4c99156344e113c4aa08086c841f1dc34c7e31",
+      "bytes": 11535223,
+      "sha256": "8ceb88f093f9eb7dfac76f3a6913c46b47e2d357c53d8d50f3a7d2ecd24c1404",
       "error": {
-        "mean": 0.23,
-        "p99": 1.43,
-        "max": 93.219
+        "as-written": {
+          "typical": {
+            "mean": 0.23,
+            "p99": 2.399,
+            "max": 93.219,
+            "over4": 0.458,
+            "over10": 0.079
+          },
+          "saturated": {
+            "mean": 2.051,
+            "p99": 59.527,
+            "max": 85.564,
+            "over4": 18.51,
+            "over10": 8.045
+          },
+          "greys": {
+            "mean": 0.036,
+            "p99": 0.307,
+            "max": 0.531,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.621,
+            "p99": 42.494,
+            "max": 254.995,
+            "over4": 6.306,
+            "over10": 3.709
+          }
+        }
       }
     },
     {
@@ -902,9 +4253,66 @@
       "bytes": 7415330,
       "sha256": "a6ddab55f5f2cff9f5c8bc4757629785550c6865288d705b24563bdb3f6c1e82",
       "error": {
-        "mean": 0.23,
-        "p99": 1.43,
-        "max": 93.219
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.23,
+            "p99": 2.399,
+            "max": 93.219,
+            "over4": 0.458,
+            "over10": 0.079
+          },
+          "saturated": {
+            "mean": 2.051,
+            "p99": 59.527,
+            "max": 85.564,
+            "over4": 18.51,
+            "over10": 8.045
+          },
+          "greys": {
+            "mean": 0.036,
+            "p99": 0.306,
+            "max": 0.531,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.621,
+            "p99": 42.494,
+            "max": 254.995,
+            "over4": 6.306,
+            "over10": 3.709
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.339,
+            "p99": 3.724,
+            "max": 110.274,
+            "over4": 0.878,
+            "over10": 0.184
+          },
+          "saturated": {
+            "mean": 2.961,
+            "p99": 75.867,
+            "max": 94.572,
+            "over4": 22.98,
+            "over10": 9.71
+          },
+          "greys": {
+            "mean": 0.115,
+            "p99": 0.72,
+            "max": 0.747,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.763,
+            "p99": 45.959,
+            "max": 267.14,
+            "over4": 7.976,
+            "over10": 4.509
+          }
+        }
       }
     },
     {
@@ -917,9 +4325,66 @@
       "bytes": 970756,
       "sha256": "f392cafb69e51f4b07eef81be48b18517392b4354cf1b4000214dcc407526438",
       "error": {
-        "mean": 1.16,
-        "p99": 8.363,
-        "max": 149.334
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.16,
+            "p99": 16.695,
+            "max": 149.334,
+            "over4": 10.564,
+            "over10": 2.292
+          },
+          "saturated": {
+            "mean": 5.062,
+            "p99": 130.112,
+            "max": 132.293,
+            "over4": 60.53,
+            "over10": 22.505
+          },
+          "greys": {
+            "mean": 0.152,
+            "p99": 1.878,
+            "max": 2.099,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 4.863,
+            "p99": 200.192,
+            "max": 542.74,
+            "over4": 26.437,
+            "over10": 17.451
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.703,
+            "p99": 25.684,
+            "max": 161.054,
+            "over4": 22.541,
+            "over10": 5.12
+          },
+          "saturated": {
+            "mean": 7.242,
+            "p99": 154.19,
+            "max": 214.45,
+            "over4": 72.935,
+            "over10": 38.02
+          },
+          "greys": {
+            "mean": 0.579,
+            "p99": 4.716,
+            "max": 5.327,
+            "over4": 1.758,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 5.782,
+            "p99": 204.882,
+            "max": 540.273,
+            "over4": 32.402,
+            "over10": 21.454
+          }
+        }
       }
     },
     {
@@ -929,12 +4394,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - HDR 2000 nits (P3 D65)",
-      "bytes": 11534591,
-      "sha256": "3a1816541d7c4af4b3f8bdcfab05ffa19bca0a81fb1b09d175f4db10fb938b91",
+      "bytes": 11534619,
+      "sha256": "3ca3d59058130e91f899fd8e79ca4fed1921211140c413544085102c5f09e215",
       "error": {
-        "mean": 0.355,
-        "p99": 2.669,
-        "max": 159.726
+        "as-written": {
+          "typical": {
+            "mean": 0.355,
+            "p99": 5.753,
+            "max": 159.726,
+            "over4": 1.709,
+            "over10": 0.473
+          },
+          "saturated": {
+            "mean": 2.941,
+            "p99": 109.164,
+            "max": 113.394,
+            "over4": 22.55,
+            "over10": 12.38
+          },
+          "greys": {
+            "mean": 0.04,
+            "p99": 0.509,
+            "max": 0.872,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.063,
+            "p99": 144.163,
+            "max": 454.477,
+            "over4": 12.69,
+            "over10": 8.509
+          }
+        }
       }
     },
     {
@@ -947,9 +4439,66 @@
       "bytes": 7415332,
       "sha256": "79774bb2046e0439bdd71a44b443d4da01f14b0b10b35994f82bb38ba9304804",
       "error": {
-        "mean": 0.355,
-        "p99": 2.669,
-        "max": 159.726
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.355,
+            "p99": 5.753,
+            "max": 159.726,
+            "over4": 1.709,
+            "over10": 0.473
+          },
+          "saturated": {
+            "mean": 2.941,
+            "p99": 109.164,
+            "max": 113.394,
+            "over4": 22.55,
+            "over10": 12.38
+          },
+          "greys": {
+            "mean": 0.04,
+            "p99": 0.509,
+            "max": 0.872,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.063,
+            "p99": 144.163,
+            "max": 454.477,
+            "over4": 12.69,
+            "over10": 8.509
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.543,
+            "p99": 9.716,
+            "max": 148.582,
+            "over4": 3.436,
+            "over10": 0.958
+          },
+          "saturated": {
+            "mean": 3.704,
+            "p99": 112.056,
+            "max": 138.539,
+            "over4": 32.19,
+            "over10": 13.94
+          },
+          "greys": {
+            "mean": 0.163,
+            "p99": 0.958,
+            "max": 1.06,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.483,
+            "p99": 147.869,
+            "max": 481.25,
+            "over4": 15.969,
+            "over10": 10.695
+          }
+        }
       }
     },
     {
@@ -962,9 +4511,66 @@
       "bytes": 970756,
       "sha256": "985ac6e9f31f9884beee80838fc1fbb6e3975ba61b061ad64d13ea37c4810a1a",
       "error": {
-        "mean": 1.248,
-        "p99": 9.117,
-        "max": 189.52
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.248,
+            "p99": 20.423,
+            "max": 189.52,
+            "over4": 11.793,
+            "over10": 2.649
+          },
+          "saturated": {
+            "mean": 4.936,
+            "p99": 122.273,
+            "max": 192.871,
+            "over4": 60.675,
+            "over10": 22.39
+          },
+          "greys": {
+            "mean": 0.144,
+            "p99": 1.93,
+            "max": 2.152,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 6.331,
+            "p99": 275.631,
+            "max": 513.355,
+            "over4": 27.282,
+            "over10": 19.297
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.855,
+            "p99": 29.485,
+            "max": 189.566,
+            "over4": 24.652,
+            "over10": 6.005
+          },
+          "saturated": {
+            "mean": 6.577,
+            "p99": 141.296,
+            "max": 197.92,
+            "over4": 73.72,
+            "over10": 40.23
+          },
+          "greys": {
+            "mean": 0.689,
+            "p99": 4.983,
+            "max": 5.62,
+            "over4": 3.223,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 7.358,
+            "p99": 277.143,
+            "max": 513.231,
+            "over4": 33.615,
+            "over10": 23.67
+          }
+        }
       }
     },
     {
@@ -974,12 +4580,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - HDR 4000 nits (P3 D65)",
-      "bytes": 11535001,
-      "sha256": "49385e4ac9fe9d2e84d2c5cbf5e7fb3b82a3e0c2e8b507a7414ce20460b2376f",
+      "bytes": 11535029,
+      "sha256": "67cbfdc60b6ae73fd54ce9f97c702ccdca652fb5f3b3815241eaf563b71b8400",
       "error": {
-        "mean": 0.382,
-        "p99": 2.824,
-        "max": 129.873
+        "as-written": {
+          "typical": {
+            "mean": 0.382,
+            "p99": 6.319,
+            "max": 129.873,
+            "over4": 1.896,
+            "over10": 0.579
+          },
+          "saturated": {
+            "mean": 2.522,
+            "p99": 81.075,
+            "max": 156.317,
+            "over4": 23.375,
+            "over10": 10.955
+          },
+          "greys": {
+            "mean": 0.038,
+            "p99": 0.527,
+            "max": 0.908,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.65,
+            "p99": 183.399,
+            "max": 477.571,
+            "over4": 14.516,
+            "over10": 9.538
+          }
+        }
       }
     },
     {
@@ -992,9 +4625,66 @@
       "bytes": 7415332,
       "sha256": "e7d1f805feb610291c04d45e28520c4fa28b15e52f0b12cedef7d5e0dfd2d1da",
       "error": {
-        "mean": 0.382,
-        "p99": 2.824,
-        "max": 129.873
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.382,
+            "p99": 6.319,
+            "max": 129.873,
+            "over4": 1.896,
+            "over10": 0.579
+          },
+          "saturated": {
+            "mean": 2.522,
+            "p99": 81.075,
+            "max": 156.317,
+            "over4": 23.375,
+            "over10": 10.955
+          },
+          "greys": {
+            "mean": 0.038,
+            "p99": 0.527,
+            "max": 0.908,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.65,
+            "p99": 183.398,
+            "max": 477.571,
+            "over4": 14.516,
+            "over10": 9.538
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.586,
+            "p99": 11.352,
+            "max": 127.669,
+            "over4": 3.919,
+            "over10": 1.172
+          },
+          "saturated": {
+            "mean": 3.323,
+            "p99": 75.258,
+            "max": 164.204,
+            "over4": 34.135,
+            "over10": 16.535
+          },
+          "greys": {
+            "mean": 0.189,
+            "p99": 1.068,
+            "max": 1.127,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.129,
+            "p99": 185.123,
+            "max": 477.283,
+            "over4": 18.108,
+            "over10": 12.055
+          }
+        }
       }
     },
     {
@@ -1007,9 +4697,66 @@
       "bytes": 970754,
       "sha256": "ce8e5f933a47ee2cce25e6222e9cd3834c1844fd151fbc023947bd46ce7880a1",
       "error": {
-        "mean": 1.097,
-        "p99": 6.336,
-        "max": 163.309
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.097,
+            "p99": 13.53,
+            "max": 163.309,
+            "over4": 7.417,
+            "over10": 1.502
+          },
+          "saturated": {
+            "mean": 4.771,
+            "p99": 114.562,
+            "max": 117.538,
+            "over4": 53.62,
+            "over10": 27.255
+          },
+          "greys": {
+            "mean": 0.159,
+            "p99": 1.766,
+            "max": 1.973,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 2.98,
+            "p99": 141.451,
+            "max": 372.062,
+            "over4": 19.678,
+            "over10": 12.989
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.552,
+            "p99": 20.958,
+            "max": 160.616,
+            "over4": 17.631,
+            "over10": 3.229
+          },
+          "saturated": {
+            "mean": 7.623,
+            "p99": 148.738,
+            "max": 203.297,
+            "over4": 64.79,
+            "over10": 35.42
+          },
+          "greys": {
+            "mean": 0.588,
+            "p99": 4.086,
+            "max": 4.318,
+            "over4": 1.782,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 3.582,
+            "p99": 146.154,
+            "max": 427.82,
+            "over4": 24.235,
+            "over10": 15.693
+          }
+        }
       }
     },
     {
@@ -1019,12 +4766,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - HDR 500 nits (P3 D65)",
-      "bytes": 11535192,
-      "sha256": "8cbed24679a72c69f10ffe423f8fddc4f001425869405fc2a9a963fbd60e2a86",
+      "bytes": 11535220,
+      "sha256": "17da01358b5f902e66c9a7f26d93a90da5726cb535499df8268ee08193d2d89a",
       "error": {
-        "mean": 0.337,
-        "p99": 2.227,
-        "max": 141.892
+        "as-written": {
+          "typical": {
+            "mean": 0.337,
+            "p99": 4.871,
+            "max": 141.892,
+            "over4": 1.255,
+            "over10": 0.417
+          },
+          "saturated": {
+            "mean": 2.948,
+            "p99": 94.35,
+            "max": 101.769,
+            "over4": 28.855,
+            "over10": 13.825
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.454,
+            "max": 0.793,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.115,
+            "p99": 78.359,
+            "max": 368.127,
+            "over4": 8.943,
+            "over10": 5.562
+          }
+        }
       }
     },
     {
@@ -1037,9 +4811,66 @@
       "bytes": 7415330,
       "sha256": "206cf76efda43f634d5448e68c2c1f077e34f9947ace36f82737b93d6446e863",
       "error": {
-        "mean": 0.337,
-        "p99": 2.226,
-        "max": 141.892
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.337,
+            "p99": 4.872,
+            "max": 141.892,
+            "over4": 1.255,
+            "over10": 0.417
+          },
+          "saturated": {
+            "mean": 2.948,
+            "p99": 94.35,
+            "max": 101.769,
+            "over4": 28.855,
+            "over10": 13.825
+          },
+          "greys": {
+            "mean": 0.041,
+            "p99": 0.454,
+            "max": 0.794,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.115,
+            "p99": 78.359,
+            "max": 368.127,
+            "over4": 8.944,
+            "over10": 5.562
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.502,
+            "p99": 7.821,
+            "max": 148.146,
+            "over4": 2.321,
+            "over10": 0.731
+          },
+          "saturated": {
+            "mean": 4.515,
+            "p99": 112.14,
+            "max": 133.909,
+            "over4": 34.605,
+            "over10": 18.175
+          },
+          "greys": {
+            "mean": 0.164,
+            "p99": 0.987,
+            "max": 1.025,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 1.362,
+            "p99": 81.015,
+            "max": 374.826,
+            "over4": 11.316,
+            "over10": 6.977
+          }
+        }
       }
     },
     {
@@ -1052,9 +4883,66 @@
       "bytes": 970756,
       "sha256": "26391dcf0e9c426c28d04e0fbc1bea17caf798d35cae10ab78f4d2d7a98416b7",
       "error": {
-        "mean": 1.064,
-        "p99": 5.097,
-        "max": 68.132
+        "tetrahedral": {
+          "typical": {
+            "mean": 1.064,
+            "p99": 6.523,
+            "max": 68.132,
+            "over4": 6.33,
+            "over10": 0.255
+          },
+          "saturated": {
+            "mean": 3.894,
+            "p99": 76.207,
+            "max": 112.058,
+            "over4": 37.05,
+            "over10": 10.395
+          },
+          "greys": {
+            "mean": 0.156,
+            "p99": 1.672,
+            "max": 1.862,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.54,
+            "p99": 13.201,
+            "max": 156.188,
+            "over4": 5.297,
+            "over10": 1.609
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 1.415,
+            "p99": 8.872,
+            "max": 109.623,
+            "over4": 14.998,
+            "over10": 0.604
+          },
+          "saturated": {
+            "mean": 5.777,
+            "p99": 110.634,
+            "max": 161.685,
+            "over4": 48.52,
+            "over10": 13.99
+          },
+          "greys": {
+            "mean": 0.453,
+            "p99": 3.25,
+            "max": 3.428,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.696,
+            "p99": 16.027,
+            "max": 157.068,
+            "over4": 7.32,
+            "over10": 2.219
+          }
+        }
       }
     },
     {
@@ -1064,12 +4952,39 @@
       "input": "CanonLog2 CinemaGamut D55",
       "display": "ST2084-P3-D65 - Display",
       "view": "ACES 2.0 - SDR 100 nits (Rec.709)",
-      "bytes": 11535198,
-      "sha256": "6189b59a723e84b70f0a2a380fa8b580e9ccb4b712055c1f69a81ee2c17d0dd6",
+      "bytes": 11535226,
+      "sha256": "c56f9c2d34496ebc1709ff4ef5dd32d918305d2edc425e1b102047c2fe379825",
       "error": {
-        "mean": 0.314,
-        "p99": 1.864,
-        "max": 48.852
+        "as-written": {
+          "typical": {
+            "mean": 0.314,
+            "p99": 2.358,
+            "max": 48.852,
+            "over4": 0.226,
+            "over10": 0.043
+          },
+          "saturated": {
+            "mean": 2.551,
+            "p99": 64.608,
+            "max": 113.466,
+            "over4": 14.4,
+            "over10": 8.225
+          },
+          "greys": {
+            "mean": 0.04,
+            "p99": 0.414,
+            "max": 0.734,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.166,
+            "p99": 4.837,
+            "max": 118.627,
+            "over4": 1.298,
+            "over10": 0.312
+          }
+        }
       }
     },
     {
@@ -1082,9 +4997,150 @@
       "bytes": 7415332,
       "sha256": "322c248d730185cc89c4c520cfae2ac6420232a1edd793d3c1c43890b2b4de8c",
       "error": {
-        "mean": 0.314,
-        "p99": 1.864,
-        "max": 48.852
+        "tetrahedral": {
+          "typical": {
+            "mean": 0.314,
+            "p99": 2.358,
+            "max": 48.852,
+            "over4": 0.226,
+            "over10": 0.043
+          },
+          "saturated": {
+            "mean": 2.551,
+            "p99": 64.608,
+            "max": 113.466,
+            "over4": 14.4,
+            "over10": 8.225
+          },
+          "greys": {
+            "mean": 0.04,
+            "p99": 0.414,
+            "max": 0.734,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.166,
+            "p99": 4.837,
+            "max": 118.626,
+            "over4": 1.298,
+            "over10": 0.312
+          }
+        },
+        "trilinear": {
+          "typical": {
+            "mean": 0.447,
+            "p99": 3.363,
+            "max": 102.919,
+            "over4": 0.537,
+            "over10": 0.069
+          },
+          "saturated": {
+            "mean": 3.646,
+            "p99": 90.727,
+            "max": 148.266,
+            "over4": 19.84,
+            "over10": 8.76
+          },
+          "greys": {
+            "mean": 0.13,
+            "p99": 0.88,
+            "max": 0.914,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.223,
+            "p99": 6.138,
+            "max": 120.342,
+            "over4": 1.901,
+            "over10": 0.464
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_untonemapped.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "Un-tone-mapped",
+      "bytes": 1013254,
+      "sha256": "6f19e855c36a071fc765fd03b20e99fa69de9e0ee24ab4924251713b26382fa6",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.165,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.007,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
+      }
+    },
+    {
+      "path": "aces-2.1/canonlog2-cinemagamut-d55/canonlog2-cinemagamut-d55_to_st2084-p3d65_video-colorimetric.clf",
+      "format": "clf",
+      "size": null,
+      "input": "CanonLog2 CinemaGamut D55",
+      "display": "ST2084-P3-D65 - Display",
+      "view": "Video (colorimetric)",
+      "bytes": 1013551,
+      "sha256": "4c48379bcb118e2fb847c09c1b4eebdc7ef9454a7fbfcf1a07a7d6f3a0520fd4",
+      "error": {
+        "as-written": {
+          "typical": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "saturated": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.165,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "greys": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "over4": 0.0,
+            "over10": 0.0
+          },
+          "cube": {
+            "mean": 0.0,
+            "p99": 0.0,
+            "max": 0.007,
+            "over4": 0.0,
+            "over10": 0.0
+          }
+        }
       }
     }
   ]

@@ -124,7 +124,7 @@ def check_rebuild(
     """
     problems = []
     for output in plan.outputs:
-        for variant in plan.variants:
+        for variant in build.variants_of(plan, output):
             name = build.file_name(source, output, variant)
             shown = f"{plan.folder}/{source.name}/{name}"
             path = root / plan.folder / source.name / name
