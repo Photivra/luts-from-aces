@@ -7,7 +7,7 @@
     <Description>Config: studio-config-v5.0.0_aces-v2.1_ocio-v2.6</Description>
     <Description>OpenColorIO: 2.6.0</Description>
     <Description>Library: luts-from-aces 1.0.0</Description>
-    <Description>Not an official ACES or Academy product. A baked approximation. Licence and notices: https://github.com/Photivra/luts-from-aces</Description>
+    <Description>Not an official ACES or Academy product. The steps of the transform, not a baked table. Licence and notices: https://github.com/Photivra/luts-from-aces</Description>
     <Log inBitDepth="32f" outBitDepth="32f" style="cameraLogToLin">
         <LogParams base="2.71828182845905" linSideSlope="1" linSideOffset="0.00549407243225781" logSideSlope="0.0869287606549122" logSideOffset="0.530013339229194" linSideBreak="0.005" />
     </Log>
