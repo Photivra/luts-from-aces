@@ -65,9 +65,14 @@ SAMPLE_SPACE = "Linear Rec.709 (sRGB)"
 
 #: The disclaimer every file carries.
 DISCLAIMER = (
-    "Not an official ACES or Academy product. A baked approximation. "
+    "Not an official ACES or Academy product. {kind} "
     "Licence and notices: https://github.com/Photivra/luts-from-aces"
 )
+
+#: What :data:`DISCLAIMER` says a file is: a baked table, or a direct CLF.
+BAKED_KIND = "A baked approximation."
+# No apostrophe: a CLF would write it as an XML entity.
+DIRECT_KIND = "The steps of the transform, not a baked table."
 
 
 class BuildError(Exception):
@@ -317,7 +322,11 @@ def title(source: Input, output: Output) -> str:
 
 
 def header_lines(plan: Plan, source: Input, output: Output) -> list[str]:
-    """Return the facts every file carries, one per line, without markup."""
+    """Return the facts every file carries, one per line, without markup.
+
+    The last line says what the file is: a baked table, or, for a direct
+    output, the transform's own steps.
+    """
     return [
         f"Input: {source.colorspace}",
         f"Display: {output.display}",
@@ -325,7 +334,7 @@ def header_lines(plan: Plan, source: Input, output: Output) -> list[str]:
         f"Config: {plan.config}",
         f"OpenColorIO: {ocio.__version__}",
         f"Library: luts-from-aces {plan.version}",
-        DISCLAIMER,
+        DISCLAIMER.format(kind=DIRECT_KIND if output.direct else BAKED_KIND),
     ]
 
 
@@ -386,8 +395,27 @@ def bake(config, plan: Plan, source: Input, output: Output, variant: Variant) ->
         metadata.addChildElement("Description", title(source, output))
         for line in header_lines(plan, source, output):
             metadata.addChildElement("Description", line)
-        return baker.bake()
+        return tetrahedral_clf(baker.bake())
     return cube_header(plan, source, output) + baker.bake()
+
+
+#: The start of a CLF's 3D table element, as OpenColorIO's baker writes it.
+CLF_TABLE = "<LUT3D "
+
+
+def tetrahedral_clf(text: str) -> str:
+    """Return a baked CLF whose 3D table asks for tetrahedral interpolation.
+
+    OpenColorIO's baker writes no ``interpolation`` attribute, and a reader then
+    uses trilinear, which is measurably less exact (docs/ACCURACY.md). CLF
+    allows ``interpolation="tetrahedral"`` on a ``LUT3D`` (ST 2136-1, the
+    Common LUT Format specification, LUT3D attributes).
+
+    :raises BuildError: when the text does not hold exactly one 3D table.
+    """
+    if text.count(CLF_TABLE) != 1:
+        raise BuildError("a baked CLF must hold exactly one LUT3D")
+    return text.replace(CLF_TABLE, CLF_TABLE + 'interpolation="tetrahedral" ')
 
 
 def sample_colors(config, plan: Plan, source: Input) -> numpy.ndarray:
@@ -417,33 +445,111 @@ def reference(config, source: Input, output: Output, samples: numpy.ndarray) -> 
     return values
 
 
-def through_file(path: Path, samples: numpy.ndarray) -> numpy.ndarray:
+#: The ways a ``.cube`` file is measured: an application picks the interpolation.
+CUBE_READS = {"tetrahedral": ocio.INTERP_TETRAHEDRAL, "trilinear": ocio.INTERP_LINEAR}
+
+#: The one way a CLF file is measured: the file itself says how it is read.
+CLF_READ = "as-written"
+
+#: The Rec.709 primaries and secondaries: the most saturated colors of the test range.
+SATURATED_HUES = ((1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (0, 1, 1), (1, 0, 1))
+
+#: The number of steps of the grey ramp.
+GREY_STEPS = 4096
+
+
+def test_sets(config, plan: Plan, source: Input) -> dict[str, numpy.ndarray]:
+    """Return the four sets of test colors of an input, encoded in its log format.
+
+    * ``typical``: :func:`sample_colors`, random Rec.709 colors over the
+      exposure range.
+    * ``saturated``: pure Rec.709 primaries and secondaries over the same
+      exposure range, the colors a 3D table follows worst.
+    * ``greys``: a ramp of equal code values from 0 to 1, the whole grey axis
+      of the file, below the camera's black and above its clipping included.
+    * ``cube``: random code values over the whole 0 to 1 cube, most of which no
+      camera records.
+    """
+    sampling = plan.sampling
+    generator = numpy.random.default_rng(sampling.seed + 1)
+    count = max(sampling.count // 10, 1)
+    hues = numpy.array(SATURATED_HUES, dtype=numpy.float64)[generator.integers(0, 6, count)]
+    stops = generator.uniform(-sampling.stops_under, sampling.stops_over, (count, 1))
+    saturated = (hues * 0.18 * 2.0**stops).astype(numpy.float32)
+    config.getProcessor(SAMPLE_SPACE, source.colorspace).getDefaultCPUProcessor().applyRGB(saturated)
+    ramp = numpy.linspace(0.0, 1.0, GREY_STEPS, dtype=numpy.float32)
+    return {
+        "typical": sample_colors(config, plan, source),
+        "saturated": numpy.clip(saturated, 0.0, 1.0),
+        "greys": numpy.repeat(ramp[:, None], 3, axis=1),
+        "cube": generator.random((max(sampling.count // 2, 1), 3), dtype=numpy.float32),
+    }
+
+
+def through_file(path: Path, samples: numpy.ndarray, interpolation=None) -> numpy.ndarray:
     """Return what a LUT file gives for the test colors.
 
-    The file is read back from disk and applied with tetrahedral interpolation,
-    so the measurement covers the file as written, header included.
+    The file is read back from disk, so the measurement covers the file as
+    written, header included.
+
+    :param interpolation: how a ``.cube`` table is interpolated, a value of
+        :data:`CUBE_READS`; ``None`` reads the file as it says itself (a CLF).
     """
     values = samples.copy()
     # OpenColorIO keeps files it has read by path; a file written again under
     # the same path would otherwise be measured from the old content.
     ocio.ClearAllCaches()
-    transform = ocio.FileTransform(str(path), interpolation=ocio.INTERP_TETRAHEDRAL)
+    if interpolation is None:
+        transform = ocio.FileTransform(str(path))
+    else:
+        transform = ocio.FileTransform(str(path), interpolation=interpolation)
     ocio.Config.CreateRaw().getProcessor(transform).getDefaultCPUProcessor().applyRGB(values)
     return values
 
 
 def error_statistics(measured: numpy.ndarray, expected: numpy.ndarray) -> dict[str, float]:
-    """Return the mean, 99th percentile and largest error in 10-bit code values.
+    """Return how far a file is from the reference, in 10-bit code values.
 
-    One code value is 1/1023 of the output range.
+    One code value is 1/1023 of the output range. A color's error is that of
+    its worst channel.
+
+    :returns: ``mean`` (over all channel values), ``p99`` (the 99th percentile
+        of the colors' errors), ``max`` (the largest), and ``over4`` and
+        ``over10`` (the percentage of colors more than 4 and 10 code values off).
     """
     difference = numpy.abs(measured.astype(numpy.float64) - expected.astype(numpy.float64))
     difference *= 1023.0
+    worst = difference.max(axis=1)
     return {
         "mean": round(float(difference.mean()), 3),
-        "p99": round(float(numpy.percentile(difference, 99)), 3),
-        "max": round(float(difference.max()), 3),
+        "p99": round(float(numpy.percentile(worst, 99)), 3),
+        "max": round(float(worst.max()), 3),
+        "over4": round(float((worst > 4.0).mean() * 100.0), 3),
+        "over10": round(float((worst > 10.0).mean() * 100.0), 3),
     }
+
+
+def measure(path: Path, variant: Variant, sets: dict, expected: dict) -> dict[str, dict]:
+    """Measure one file on every test set, in every way it is read.
+
+    :param sets: the test colors, from :func:`test_sets`.
+    :param expected: the reference for each set, from :func:`reference`.
+    :returns: per way of reading (:data:`CUBE_READS` for a ``.cube``,
+        :data:`CLF_READ` for a CLF), per set, :func:`error_statistics`.
+    """
+    reads = CUBE_READS if variant.format == "cube" else {CLF_READ: None}
+    return {
+        read: {
+            name: error_statistics(through_file(path, samples, interpolation), expected[name])
+            for name, samples in sets.items()
+        }
+        for read, interpolation in reads.items()
+    }
+
+
+def headline(error: dict[str, dict]) -> dict[str, float]:
+    """Return the statistics the limit applies to: the typical set, read at its best."""
+    return next(iter(error.values()))["typical"]
 
 
 def build_input(plan: Plan, config, source: Input, root: Path) -> list[dict]:
@@ -456,20 +562,22 @@ def build_input(plan: Plan, config, source: Input, root: Path) -> list[dict]:
     """
     folder = root / plan.folder / source.name
     folder.mkdir(parents=True, exist_ok=True)
-    samples = sample_colors(config, plan, source)
+    sets = test_sets(config, plan, source)
     entries = []
     for output in plan.outputs:
-        expected = reference(config, source, output, samples)
+        expected = {
+            name: reference(config, source, output, samples) for name, samples in sets.items()
+        }
         for variant in variants_of(plan, output):
             name = file_name(source, output, variant)
             data = bake(config, plan, source, output, variant).encode("utf-8")
             path = folder / name
             path.write_bytes(data)
-            error = error_statistics(through_file(path, samples), expected)
+            error = measure(path, variant, sets, expected)
             limit = plan.mean_limits[output.limits][limit_key(variant)]
-            if error["mean"] > limit:
+            if headline(error)["mean"] > limit:
                 raise BuildError(
-                    f"{name}: mean error {error['mean']} is over the {output.limits} limit "
+                    f"{name}: mean error {headline(error)['mean']} is over the {output.limits} limit "
                     f"{limit} for size {limit_key(variant)}"
                 )
             entries.append(
@@ -512,9 +620,29 @@ def write_text(path: Path, text: str) -> None:
     path.write_bytes(text.encode("utf-8"))
 
 
-def error_cell(error: dict[str, float]) -> str:
-    """Return a file's error as ``mean / 99th percentile / largest``."""
-    return f"{error['mean']:.2f} / {error['p99']:.2f} / {error['max']:.2f}"
+def error_cells(error: dict[str, dict]) -> list[str]:
+    """Return a file's table cells in its folder's ``README.md``.
+
+    The cells are: typical colors as mean / 99th percentile / largest; the share
+    of typical colors over 4 and over 10 code values; saturated colors as 99th
+    percentile and share over 10; the largest error on greys; and, for a
+    ``.cube``, the typical mean and the largest grey error with trilinear
+    interpolation.
+    """
+    best = next(iter(error.values()))
+    typical, saturated, greys = best["typical"], best["saturated"], best["greys"]
+    cells = [
+        f"{typical['mean']:.2f} / {typical['p99']:.2f} / {typical['max']:.2f}",
+        f"{typical['over4']:.2f}% / {typical['over10']:.2f}%",
+        f"{saturated['p99']:.2f} / {saturated['over10']:.2f}%",
+        f"{greys['max']:.2f}",
+    ]
+    if "trilinear" in error:
+        trilinear = error["trilinear"]
+        cells.append(f"{trilinear['typical']['mean']:.2f} / {trilinear['greys']['max']:.2f}")
+    else:
+        cells.append("")
+    return cells
 
 
 def folder_readme(plan: Plan, source: Input, entries: list[dict]) -> str:
@@ -525,19 +653,31 @@ def folder_readme(plan: Plan, source: Input, entries: list[dict]) -> str:
         f"LUT files that convert **{source.colorspace}** to each display and view of the "
         f"OpenColorIO config `{plan.config}`. Generated by `build.py`; do not edit.",
         "",
-        "Error is against OpenColorIO's live transform, in 10-bit code values, as mean / 99th "
-        "percentile / largest, on synthetic test colors with tetrahedral interpolation. "
-        "A baked LUT is an approximation. A file with no size holds the transform's own steps "
-        "instead of a baked cube (docs/ACCURACY.md).",
+        "Every number is an error against OpenColorIO's live transform, in 10-bit code values "
+        "(4 code values are one step of an 8-bit picture), on synthetic test colors. A color's "
+        "error is that of its worst channel. What the columns mean, and what was not measured, "
+        "is in [docs/ACCURACY.md](../../docs/ACCURACY.md); `index.json` has every number.",
         "",
-        "| File | Display | View | Format | Size | Error |",
-        "| --- | --- | --- | --- | --- | --- |",
+        "- **Typical**: random Rec.709 colors. Mean / 99th percentile / largest.",
+        "- **Over 4, over 10**: the share of typical colors more than 4 and 10 code values off.",
+        "- **Saturated**: pure Rec.709 primaries and secondaries, where a table is weakest. "
+        "99th percentile / share over 10.",
+        "- **Greys**: the largest error on the grey axis.",
+        "- **Trilinear**: a `.cube` read with trilinear interpolation instead of tetrahedral. "
+        "Typical mean / largest grey error. The other columns of a `.cube` are tetrahedral.",
+        "",
+        "A file with a size is a baked table, an approximation. A file marked direct is a CLF "
+        "that holds the transform's own steps instead of a table.",
+        "",
+        "| File | Display | View | Size | Typical | Over 4, over 10 | Saturated | Greys "
+        "| Trilinear |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     for entry in entries:
         name = entry["path"].rsplit("/", 1)[-1]
         lines.append(
             f"| [{name}]({name}) | {entry['display']} | {entry['view']} | "
-            f"{entry['format']} | {entry['size'] or 'direct'} | {error_cell(entry['error'])} |"
+            f"{entry['size'] or 'direct'} | " + " | ".join(error_cells(entry["error"])) + " |"
         )
     return "\n".join(lines) + "\n"
 
@@ -570,7 +710,11 @@ def root_index(plan: Plan, indexes: list[dict]) -> dict:
         "library": plan.version,
         "config": plan.config,
         "opencolorio": ocio.__version__,
-        "error_unit": "10-bit code values, against the live transform, tetrahedral interpolation",
+        "error_unit": "10-bit code values (1/1023 of the output range), against the live "
+        "transform; a color's error is that of its worst channel",
+        "error_layout": "error[read][set]: read is tetrahedral or trilinear for a .cube and "
+        "as-written for a CLF; set is typical, saturated, greys or cube; over4 and over10 are "
+        "the percentage of colors more than 4 and 10 code values off (docs/ACCURACY.md)",
         "inputs": [index["input"] for index in indexes],
         "files": [entry for index in indexes for entry in index["files"]],
     }

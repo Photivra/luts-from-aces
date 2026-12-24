@@ -271,8 +271,10 @@ def test_error_statistics():
     expected = numpy.zeros((100, 3), dtype=numpy.float32)
     measured = expected.copy()
     measured[0, 0] = 1.0
+    measured[1] = (0.0, 5.0 / 1023.0, 0.0)
+    measured[2] = (11.0 / 1023.0, 0.0, 5.0 / 1023.0)
     statistics = build.error_statistics(measured, expected)
-    assert statistics == {"mean": 3.41, "p99": 0.0, "max": 1023.0}
+    assert statistics == {"mean": 3.48, "p99": 21.12, "max": 1023.0, "over4": 3.0, "over10": 2.0}
 
 
 def test_a_baked_file_reads_back_close_to_the_live_transform(plan, config, built):
@@ -281,9 +283,9 @@ def test_a_baked_file_reads_back_close_to_the_live_transform(plan, config, built
     expected = build.reference(config, source, output, samples)
     for variant in plan.variants:
         path = built / "aces-2.1" / source.name / build.file_name(source, output, variant)
-        statistics = build.error_statistics(build.through_file(path, samples), expected)
+        result = build.error_statistics(build.through_file(path, samples), expected)
         # A 5-point cube is coarse, but it must be this transform and not another.
-        assert 0.0 < statistics["mean"] < 100.0
+        assert 0.0 < result["mean"] < 100.0
     other = built / "aces-2.1" / "arri-logc4" / "arri-logc4_to_srgb_untonemapped_5.cube"
     assert build.error_statistics(build.through_file(other, samples), expected)["mean"] > 100.0
 
@@ -330,7 +332,13 @@ def test_folder_index_lists_every_file_with_its_checksum(built):
         "sha256": hashlib.sha256(data).hexdigest(),
         "error": first["error"],
     }
-    assert set(first["error"]) == {"mean", "p99", "max"}
+    sets = {"typical", "saturated", "greys", "cube"}
+    assert set(first["error"]) == {"as-written"}
+    assert set(first["error"]["as-written"]) == sets
+    assert set(first["error"]["as-written"]["typical"]) == {"mean", "p99", "max", "over4", "over10"}
+    cube = next(entry for entry in index["files"] if entry["format"] == "cube")
+    assert list(cube["error"]) == ["tetrahedral", "trilinear"]
+    assert set(cube["error"]["trilinear"]) == sets
 
 
 def test_folder_readme_has_a_row_per_file(built):
@@ -342,17 +350,69 @@ def test_folder_readme_has_a_row_per_file(built):
     assert rows[0].startswith(
         "| [apple-log_to_g22-rec709_video-colorimetric.clf]"
         "(apple-log_to_g22-rec709_video-colorimetric.clf) | Gamma 2.2 Rec.709 - Display | "
-        "Video (colorimetric) | clf | direct | "
+        "Video (colorimetric) | direct | 0.00 / "
     )
     assert rows[1].startswith(
         "| [apple-log_to_rec709_aces2-sdr-100nit-rec709_5.clf]"
         "(apple-log_to_rec709_aces2-sdr-100nit-rec709_5.clf) | Rec.1886 Rec.709 - Display | "
-        "ACES 2.0 - SDR 100 nits (Rec.709) | clf | 5 | "
+        "ACES 2.0 - SDR 100 nits (Rec.709) | 5 | "
     )
 
 
-def test_error_cell():
-    assert build.error_cell({"mean": 1.0, "p99": 2.345, "max": 10.0}) == "1.00 / 2.35 / 10.00"
+def statistics(mean: float) -> dict[str, float]:
+    return {"mean": mean, "p99": 2.345, "max": 10.0, "over4": 1.5, "over10": 0.25}
+
+
+def test_error_cells():
+    sets = {"typical": statistics(1.0), "saturated": statistics(3.0), "greys": statistics(0.5)}
+    assert build.error_cells({"as-written": sets}) == [
+        "1.00 / 2.35 / 10.00",
+        "1.50% / 0.25%",
+        "2.35 / 0.25%",
+        "10.00",
+        "",
+    ]
+    other = {"typical": statistics(1.4), "greys": statistics(0.7)}
+    assert build.error_cells({"tetrahedral": sets, "trilinear": other})[4] == "1.40 / 10.00"
+    assert build.headline({"tetrahedral": sets, "trilinear": other}) == sets["typical"]
+
+
+def test_test_sets(plan, config):
+    sets = build.test_sets(config, plan, plan.inputs[0])
+    assert list(sets) == ["typical", "saturated", "greys", "cube"]
+    assert numpy.array_equal(sets["typical"], build.sample_colors(config, plan, plan.inputs[0]))
+    assert sets["saturated"].shape == (40, 3) and sets["cube"].shape == (200, 3)
+    greys = sets["greys"]
+    assert greys.shape == (4096, 3) and greys[0, 0] == 0.0 and greys[-1, 2] == 1.0
+    assert numpy.array_equal(greys[:, 0], greys[:, 1])
+    for samples in sets.values():
+        assert samples.dtype == numpy.float32
+        assert samples.min() >= 0.0 and samples.max() <= 1.0
+    again = build.test_sets(config, plan, plan.inputs[0])
+    assert all(numpy.array_equal(sets[name], again[name]) for name in sets)
+    # A saturated color is a pure primary or secondary in linear Rec.709.
+    linear = sets["saturated"].copy()
+    config.getProcessor(plan.inputs[0].colorspace, build.SAMPLE_SPACE).getDefaultCPUProcessor().applyRGB(linear)
+    assert (numpy.abs(linear).min(axis=1) < 1e-3).all()
+
+
+def test_a_cube_is_measured_both_ways_and_trilinear_differs(plan, config, built):
+    source, output = plan.inputs[0], plan.outputs[0]
+    path = built / "aces-2.1/apple-log/apple-log_to_rec709_aces2-sdr-100nit-rec709_5.cube"
+    sets = build.test_sets(config, plan, source)
+    expected = {name: build.reference(config, source, output, s) for name, s in sets.items()}
+    error = build.measure(path, plan.variants[0], sets, expected)
+    assert list(error) == ["tetrahedral", "trilinear"]
+    assert error["tetrahedral"]["typical"] != error["trilinear"]["typical"]
+
+
+def test_tetrahedral_clf(plan, built):
+    text = (built / "aces-2.1/apple-log/apple-log_to_rec709_aces2-sdr-100nit-rec709_5.clf").read_text()
+    assert text.count('<LUT3D interpolation="tetrahedral" ') == 1
+    with pytest.raises(build.BuildError, match="exactly one LUT3D"):
+        build.tetrahedral_clf("<ProcessList></ProcessList>")
+    with pytest.raises(build.BuildError, match="exactly one LUT3D"):
+        build.tetrahedral_clf("<LUT3D a><LUT3D b>")
 
 
 def test_root_index_joins_the_folders(built):
@@ -514,3 +574,11 @@ def test_naming_lines_without_a_direct_output(plan):
     baked_only = dataclasses.replace(plan, outputs=plan.outputs[:2])
     assert len(build.naming_lines(baked_only)) == 2
     assert len(build.naming_lines(plan)) == 3
+
+
+def test_a_direct_file_says_it_is_not_baked(plan):
+    baked = build.header_lines(plan, plan.inputs[0], plan.outputs[0])[-1]
+    direct = build.header_lines(plan, plan.inputs[0], plan.outputs[2])[-1]
+    assert "A baked approximation." in baked and "not a baked table" not in baked
+    assert "The steps of the transform, not a baked table." in direct
+    assert "baked approximation" not in direct
