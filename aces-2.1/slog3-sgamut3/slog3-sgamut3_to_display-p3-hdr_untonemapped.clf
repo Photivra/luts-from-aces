@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProcessList compCLFversion="3" xmlns="http://www.smpte-ra.org/ns/2136-1/2024" id="urn:uuid:0610eae2-a897-4746-93fd-c07e5d7176a4">
+    <Description>S-Log3 S-Gamut3 to Display P3 HDR - Display, Un-tone-mapped</Description>
+    <Description>Input: S-Log3 S-Gamut3</Description>
+    <Description>Display: Display P3 HDR - Display</Description>
+    <Description>View: Un-tone-mapped</Description>
+    <Description>Config: studio-config-v5.0.0_aces-v2.1_ocio-v2.6</Description>
+    <Description>OpenColorIO: 2.6.0</Description>
+    <Description>Library: luts-from-aces 1.0.0</Description>
+    <Description>Not an official ACES or Academy product. A baked approximation. Licence and notices: https://github.com/Photivra/luts-from-aces</Description>
+    <Log inBitDepth="32f" outBitDepth="32f" style="cameraLogToLin">
+        <LogParams base="10" linSideSlope="5.26315789473684" linSideOffset="0.0526315789473684" logSideSlope="0.255620723362659" logSideOffset="0.410557184750733" linSideBreak="0.01125" linearSlope="6.62194371177582" />
+    </Log>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+   0.75298259539984   0.143370216235557   0.103647188364603
+ 0.0217076974414429    1.01531883550528 -0.0370265329467195
+-0.00941605274963355  0.00337041785882367     1.00604563489081
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+  0.938279849277255 -0.0044514458123614  0.0166275235867762
+  0.337368890787837   0.729521566690265 -0.0668904574781023
+0.00117395084968588 -0.00371070640205256     1.09159450631225
+        </Array>
+    </Matrix>
+    <Matrix inBitDepth="32f" outBitDepth="32f">
+        <Array dim="3 3">
+   2.49349691194143  -0.931383617919124  -0.402710784450717
+ -0.829488969561575    1.76266406031835  0.0236246858419436
+ 0.0358458302437845 -0.0761723892680418   0.956884524007688
+        </Array>
+    </Matrix>
+    <Exponent inBitDepth="32f" outBitDepth="32f" style="monCurveMirrorRev">
+        <ExponentParams exponent="2.4" offset="0.055" />
+    </Exponent>
+</ProcessList>
